@@ -3,7 +3,7 @@
 A single-file static tool for Korean resellers sourcing from 1688: landed cost with duty and
 VAT, break-even price per marketplace, and a Chinese option / fibre-content translator.
 
-- Live: https://kimbongseop0610.github.io/2027-planner-generator/1688-margin-pro/
+- Live: https://rosybloomstudio.com/2027-planner-generator/1688-margin-pro/
 - Paid plan: https://rosybloom01.gumroad.com/l/1688-margin-pro (US$7 / month, license key)
 - Gumroad product id used by the in-page license check: `U0u0BNbHeEMqS_Ffd7dP-Q==`
 

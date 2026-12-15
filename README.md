@@ -1,7 +1,7 @@
 # 2027 Planner Generator — 웹툴 1호 (+ 2호 수록)
 
-**Live: https://kimbongseop0610.github.io/2027-planner-generator/** · 배포: GitHub Pages(`main` / root), 0원
-**2호: https://kimbongseop0610.github.io/2027-planner-generator/budget-calculator/** (`budget-calculator/index.html`)
+**Live: https://rosybloomstudio.com/2027-planner-generator/** · 배포: GitHub Pages(`main` / root), 0원
+**2호: https://rosybloomstudio.com/2027-planner-generator/budget-calculator/** (`budget-calculator/index.html`)
 
 무료 온라인 **2027 습관 트래커 & 주간 플래너 커스텀 생성기**. 방문자가 브라우저에서 월·습관·주 시작일·용지를 고르면
 A4/US Letter 인쇄용 페이지가 즉시 만들어지고, `Print / Save as PDF`로 저장할 수 있습니다.

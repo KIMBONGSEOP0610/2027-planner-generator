@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kimbongseop0610.github.io/2027-planner-generator/sitemap.xml
+Sitemap: https://rosybloomstudio.com/2027-planner-generator/sitemap.xml

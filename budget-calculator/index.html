@@ -1,0 +1,1243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1784227380756048">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1784227380756048" crossorigin="anonymous"></script>
+<title>2027 50/30/20 Budget Calculator — Free Monthly Budget &amp; Savings Goal Planner</title>
+<meta name="description" content="Split your take-home pay 50/30/20 in one screen. See what goes to needs, wants and savings, where each part usually goes, and how many months until your savings goal. Free, no sign-up, seven languages.">
+<meta name="theme-color" content="#f2f2ed">
+<meta property="og:type" content="website">
+<meta property="og:title" content="50/30/20 Budget Calculator — Free Monthly Budget &amp; Savings Goal Planner">
+<meta property="og:description" content="Enter your monthly take-home pay: needs, wants and savings, plus a month-by-month projection to your savings goal. Free, no sign-up.">
+<meta property="og:image" content="budget-preview.png">
+<meta property="og:url" content="https://kimbongseop0610.github.io/2027-planner-generator/budget-calculator/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23677a69'/%3E%3Cpath d='M8 11h16M8 11a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2M8 11V9a2 2 0 0 1 2-2h10' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='18' r='1.5' fill='%23fff'/%3E%3Ccircle cx='17' cy='18' r='1.5' fill='%23fff'/%3E%3Ccircle cx='22' cy='18' r='1.5' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#252522;
+    --muted:#878b81;
+    --accent:#677a69;
+    --accent-soft:#9eac9c;
+    --clay:#a4795f;
+    --gold:#b08b3e;
+    --line:#d5d9d1;
+    --hair:#e5e7e0;
+    --fill:#f6f7f3;
+    --paper:#ffffff;
+    --bg:#f2f2ed;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Times New Roman",serif;
+    --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR","Apple SD Gothic Neo",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word;
+  }
+  a{color:inherit}
+  .wrap{width:min(1180px,100% - 40px);margin:0 auto}
+
+  /* ---------- header ---------- */
+  .site-head{border-bottom:1px solid var(--hair);background:rgba(242,242,237,.92);backdrop-filter:blur(6px);position:sticky;top:0;z-index:20}
+  .site-head .wrap{display:flex;align-items:center;gap:14px;min-height:62px;flex-wrap:wrap}
+  .brand{font-family:var(--serif);font-size:19px;letter-spacing:.02em;text-decoration:none;display:flex;align-items:baseline;gap:8px}
+  .brand small{font-family:var(--sans);font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .head-right{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .lang-select{
+    width:auto;flex:0 0 auto;appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+    font:inherit;font-size:13px;padding:7px 30px 7px 11px;border-radius:999px;cursor:pointer;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 5 5-5' fill='none' stroke='%23878b81' stroke-width='1.4'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 11px center;
+  }
+  .btn{
+    font:inherit;font-size:14px;cursor:pointer;border-radius:999px;border:1px solid var(--ink);
+    background:var(--ink);color:#fff;padding:10px 20px;text-decoration:none;display:inline-flex;
+    align-items:center;justify-content:center;gap:8px;transition:.18s ease;
+  }
+  .btn:hover{background:#111;border-color:#111}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn.ghost:hover{background:#fff;border-color:var(--muted)}
+  .btn.accent{background:var(--accent);border-color:var(--accent)}
+  .btn.accent:hover{filter:brightness(.94)}
+  .btn.small{font-size:12.5px;padding:7px 14px}
+  .btn.buy{background:var(--accent);border-color:var(--accent);padding:13px 24px;font-size:15px}
+
+  /* ---------- hero ---------- */
+  .hero{padding:44px 0 22px;max-width:820px}
+  .eyebrow{
+    font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);
+    margin:0 0 14px;display:flex;align-items:center;gap:9px;
+  }
+  .eyebrow::after{content:"";height:1px;width:44px;background:var(--line)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(29px,4.3vw,47px);line-height:1.08;letter-spacing:-.015em;margin:0 0 16px}
+  .lede{font-size:17px;color:#4d4f48;margin:0;max-width:650px}
+  .hero .cross{margin:18px 0 0;font-size:13.5px;color:var(--muted)}
+  .hero .cross a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft)}
+
+  /* ---------- ads ---------- */
+  .ad-slot{display:none;margin:26px 0;text-align:center}
+  .ad-slot[data-show="1"]{display:block;border:1px dashed var(--line);border-radius:12px;background:#fafaf6;padding:18px;min-height:100px}
+  .ad-slot[data-show="1"]::before{content:attr(data-label);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#b3b7ac}
+
+  /* ---------- tool ---------- */
+  .tool{display:grid;grid-template-columns:352px minmax(0,1fr);gap:26px;align-items:start;padding:6px 0 10px}
+  .controls{position:sticky;top:78px;background:#fff;border:1px solid var(--hair);border-radius:16px;padding:20px;max-height:calc(100vh - 100px);overflow:auto}
+  .controls h2{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;font-weight:500}
+  .field{margin-bottom:17px}
+  .field > label,.field-label{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+  select,input[type=text],input[type=number]{
+    width:100%;font:inherit;font-size:14px;color:var(--ink);background:#fff;
+    border:1px solid var(--line);border-radius:9px;padding:9px 10px;
+  }
+  select{cursor:pointer}
+  .split input::-webkit-outer-spin-button,.split input::-webkit-inner-spin-button,
+  .money-field input::-webkit-outer-spin-button,.money-field input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+  .split input,.money-field input{-moz-appearance:textfield;appearance:textfield}
+  input:focus,select:focus,button:focus-visible{outline:2px solid var(--accent-soft);outline-offset:1px}
+  .hint{font-size:11.5px;color:#9a9e93;margin:5px 0 0;line-height:1.4}
+  .money-field{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fff}
+  .money-field .sym{padding:9px 0 9px 11px;font-size:14px;color:var(--muted);flex:0 0 auto;display:flex;align-items:center}
+  .money-field input{border:0;border-radius:0;padding-left:6px;font-size:16px;font-variant-numeric:tabular-nums}
+  .money-field:focus-within{outline:2px solid var(--accent-soft);outline-offset:-1px}
+  .split{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .split div{position:relative}
+  .split label{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+  .split .inp{display:flex;align-items:center;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+  .split input{border:0;border-radius:0;padding:7px 2px 7px 8px;font-size:14px;font-variant-numeric:tabular-nums}
+  .split .pc{font-size:11.5px;color:var(--muted);padding-right:7px}
+  .split .inp.needs{border-top:2px solid var(--accent)}
+  .split .inp.wants{border-top:2px solid var(--clay)}
+  .split .inp.savings{border-top:2px solid var(--gold)}
+  .warn{display:none;font-size:11.5px;color:#9a5b3e;background:#fdf3ee;border:1px solid #f0d8cb;border-radius:8px;padding:7px 9px;margin-top:9px;line-height:1.4}
+  .warn.on{display:block}
+  .linkbtn{background:none;border:0;padding:0;margin-top:9px;font:inherit;font-size:11.5px;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+  .controls-foot{display:flex;gap:7px;margin-top:14px;flex-wrap:nowrap}
+  .controls-foot .btn{flex:1 1 0;min-width:0;padding:8px 5px;font-size:12.5px;line-height:1.2;text-align:center;white-space:normal;overflow-wrap:break-word}
+
+  /* ---------- results ---------- */
+  .results{min-width:0;display:flex;flex-direction:column;gap:20px}
+  .panel{background:#fff;border:1px solid var(--hair);border-radius:16px;padding:22px}
+  .panel-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+  .panel-head h2{font-family:var(--serif);font-weight:400;font-size:21px;margin:0;letter-spacing:-.01em}
+  .panel-head .sub{font-size:13px;color:var(--muted);margin-left:auto;font-variant-numeric:tabular-nums}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .card{border:1px solid var(--hair);border-radius:12px;padding:14px 15px;background:#fbfbf8;position:relative;overflow:hidden}
+  .card::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:var(--accent)}
+  .card.wants::before{background:var(--clay)}
+  .card.savings::before{background:var(--gold)}
+  .card .tag{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+  .card strong{display:block;font-family:var(--serif);font-size:clamp(20px,2.4vw,27px);font-weight:400;letter-spacing:-.01em;font-variant-numeric:tabular-nums;line-height:1.15}
+  .card .pct{font-size:11.5px;color:var(--muted);display:block;margin-top:3px;font-variant-numeric:tabular-nums}
+  .card .day{font-size:11px;color:#a9ada2;display:block;margin-top:1px;font-variant-numeric:tabular-nums}
+  .bar{display:flex;height:34px;border-radius:9px;overflow:hidden;margin-top:16px;background:var(--fill)}
+  .bar span{display:grid;place-items:center;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#fff;min-width:0;transition:flex-grow .25s ease}
+  .bar .b-needs{background:var(--accent)}
+  .bar .b-wants{background:var(--clay)}
+  .bar .b-savings{background:var(--gold)}
+  .bar em{font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:clip}
+  .sum-foot{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:11px}
+  .sum-foot b{color:#4d4f48;font-weight:600;font-variant-numeric:tabular-nums}
+
+  .breakdown{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:4px}
+  .breakdown h3{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;font-weight:500}
+  .breakdown ul{list-style:none;margin:0;padding:0}
+  .breakdown li{display:flex;align-items:baseline;gap:6px;font-size:13px;padding:3.5px 0;border-bottom:1px dotted var(--hair)}
+  .breakdown li:last-child{border-bottom:0}
+  .breakdown li span:first-child{color:#4d4f48;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .breakdown li .dots{flex:1;border-bottom:1px dotted var(--line);transform:translateY(-3px);min-width:8px}
+  .breakdown li b{font-weight:500;font-variant-numeric:tabular-nums;color:var(--ink)}
+
+  /* goal */
+  .goal-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+  .goal-big{font-family:var(--serif);font-size:clamp(24px,3.2vw,34px);line-height:1.1;letter-spacing:-.01em;margin:0 0 4px}
+  .goal-sub{font-size:13px;color:var(--muted);margin:0}
+  .prog{height:9px;border-radius:999px;background:var(--fill);overflow:hidden;margin:14px 0 8px}
+  .prog i{display:block;height:100%;background:var(--accent);border-radius:999px;width:0;transition:width .3s ease}
+  .prog-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .stats{display:flex;flex-direction:column;gap:9px;margin:0}
+  .stat{display:flex;justify-content:space-between;gap:10px;font-size:13px;border-bottom:1px dotted var(--hair);padding-bottom:8px}
+  .stat:last-child{border-bottom:0;padding-bottom:0}
+  .stat span{color:var(--muted)}
+  .stat b{font-weight:500;font-variant-numeric:tabular-nums}
+  .whatif{font-size:12.5px;color:var(--accent);background:#f3f6f1;border:1px solid #e2e9dd;border-radius:9px;padding:9px 11px;margin:14px 0 0;line-height:1.45}
+  .goal-empty{font-size:13.5px;color:var(--muted);margin:0}
+  .mini{font-size:11.5px;color:#a9ada2;margin:12px 0 0;line-height:1.45}
+
+  /* upsell */
+  .upsell{margin:30px 0 6px;border:1px solid #d9e0d4;border-radius:18px;background:linear-gradient(180deg,#f7f9f4,#fff);padding:28px}
+  .upsell-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}
+  .upsell h2{font-family:var(--serif);font-weight:400;font-size:clamp(22px,3vw,30px);line-height:1.15;margin:0 0 12px;letter-spacing:-.01em}
+  .upsell p{margin:0 0 12px;color:#4d4f48}
+  .upsell ul{margin:0 0 18px;padding-left:18px;color:#4d4f48;font-size:14px}
+  .upsell li{margin-bottom:6px}
+  .buy-note{font-size:11.5px;color:var(--muted);margin:8px 0 0}
+
+  /* prose */
+  .prose{max-width:760px;padding:34px 0 10px}
+  .prose h2{font-family:var(--serif);font-weight:400;font-size:24px;margin:30px 0 10px;letter-spacing:-.01em}
+  .prose h3{font-size:15px;margin:20px 0 6px}
+  .prose p,.prose li{color:#4d4f48;font-size:14.5px}
+  .prose ul,.prose ol{padding-left:20px}
+  .prose table{width:100%;border-collapse:collapse;font-size:13.5px;margin:14px 0}
+  .prose th,.prose td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--hair)}
+  .prose th{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  .prose td:last-child,.prose th:last-child{text-align:right;font-variant-numeric:tabular-nums}
+  .cross-card{border:1px solid var(--hair);border-radius:14px;background:#fff;padding:18px 20px;margin:26px 0 0;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .cross-card p{margin:0;font-size:13.5px;color:#4d4f48}
+
+  /* footer */
+  .site-foot{border-top:1px solid var(--hair);margin-top:26px;padding:22px 0 40px;font-size:12.5px;color:var(--muted)}
+  .site-foot .wrap{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+  /* print */
+  .print-sheet{display:none}
+  @media print{
+    html,body{background:#fff !important;font-size:11pt}
+    .site-head,.hero,.controls,.ad-slot,.upsell,.prose,.site-foot,.tool,.cross-card{display:none !important}
+    .print-sheet{display:block !important;padding:0}
+    .print-sheet h1{font-size:26pt;margin:0 0 4pt}
+    .print-sheet .p-sub{font-size:9pt;color:#777;margin:0 0 18pt}
+    .print-sheet table{width:100%;border-collapse:collapse;margin:0 0 16pt}
+    .print-sheet th,.print-sheet td{border-bottom:.5pt solid #d5d9d1;padding:6pt 4pt;font-size:10.5pt;text-align:left}
+    .print-sheet th{font-size:8pt;letter-spacing:.14em;text-transform:uppercase;color:#878b81;font-weight:500}
+    .print-sheet td.n{text-align:right;font-variant-numeric:tabular-nums}
+    .print-sheet .p-goal{font-size:13pt;margin:0 0 6pt}
+    .print-sheet .p-foot{margin-top:18pt;font-size:8pt;color:#999;border-top:.5pt solid #e5e7e0;padding-top:6pt}
+  }
+
+  /* responsive */
+  @media (max-width:900px){
+    .tool{grid-template-columns:1fr}
+    .controls{position:static;max-height:none;order:-1}
+    .upsell-inner{grid-template-columns:1fr}
+    .goal-grid{grid-template-columns:1fr}
+    .breakdown{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:600px){
+    .wrap{width:calc(100% - 28px)}
+    .hero{padding:28px 0 16px}
+    .cards{grid-template-columns:1fr;gap:10px}
+    .card{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 10px;padding:12px 14px}
+    .card .tag{grid-row:1;margin:0}
+    .card strong{grid-row:2;font-size:22px}
+    .card .pct{grid-row:1;grid-column:2;margin:0;text-align:right}
+    .card .day{grid-row:2;grid-column:2;text-align:right}
+    .breakdown{grid-template-columns:1fr}
+    .panel{padding:18px 16px}
+    .bar span em{display:none}
+    .site-head .wrap{min-height:56px}
+    .head-right{gap:8px}
+    .head-right .btn{padding:6px 11px;font-size:11.5px}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../">RosyBloom Studio <small data-i18n="brandSub">free tools</small></a>
+    <div class="head-right">
+      <select id="lang" class="lang-select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="ko">한국어</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="de">Deutsch</option>
+        <option value="pt">Português</option>
+        <option value="ja">日本語</option>
+      </select>
+      <a class="btn ghost small" href="../1688-margin-pro/" data-i18n="toolMargin">1688 margin</a>
+      <a class="btn small accent" href="https://rosybloom01.gumroad.com/l/2027-notion-life-finance-os" target="_blank" rel="noopener" data-i18n="headCta">Life &amp; Finance OS — $15</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow" data-i18n="eyebrow">Free budget calculator</p>
+    <h1 data-i18n="h1">Split your paycheck 50/30/20 — and see when the goal lands</h1>
+    <p class="lede" data-i18n="lede">Type your monthly take-home pay. The calculator divides it into needs, wants and savings, shows where each part usually goes, and projects the month your savings goal is reached. Nothing leaves your browser.</p>
+    <p class="cross"><a href="../" data-i18n="crossTool">Also free: the 2027 planner generator →</a></p>
+  </section>
+
+  <div class="ad-slot" id="adTop" data-label="Ad slot · leaderboard 728×90"></div>
+
+  <section class="tool">
+    <aside class="controls" aria-label="Budget settings">
+      <h2 data-i18n="settings">Your numbers</h2>
+
+      <div class="field">
+        <label for="currency" data-i18n="currencyLabel">Currency</label>
+        <select id="currency"></select>
+      </div>
+
+      <div class="field">
+        <label for="income" data-i18n="incomeLabel">Monthly take-home pay</label>
+        <div class="money-field">
+          <span class="sym" id="sym">$</span>
+          <input type="number" id="income" min="0" step="50" inputmode="decimal" value="3500">
+        </div>
+        <p class="hint" data-i18n="incomeHint">After tax and deductions — what actually lands in your account.</p>
+      </div>
+
+      <div class="field">
+        <span class="field-label" data-i18n="splitLabel">Split</span>
+        <div class="split">
+          <div>
+            <label for="pNeeds" data-i18n="needsLabel">Needs</label>
+            <div class="inp needs"><input type="number" id="pNeeds" min="0" max="100" step="1" value="50"><span class="pc">%</span></div>
+          </div>
+          <div>
+            <label for="pWants" data-i18n="wantsLabel">Wants</label>
+            <div class="inp wants"><input type="number" id="pWants" min="0" max="100" step="1" value="30"><span class="pc">%</span></div>
+          </div>
+          <div>
+            <label for="pSavings" data-i18n="savingsLabel">Savings</label>
+            <div class="inp savings"><input type="number" id="pSavings" min="0" max="100" step="1" value="20"><span class="pc">%</span></div>
+          </div>
+        </div>
+        <p class="warn" id="splitWarn"></p>
+        <button class="linkbtn" id="resetSplit" type="button" data-i18n="resetSplit">Reset to 50/30/20</button>
+      </div>
+
+      <div class="field">
+        <span class="field-label" data-i18n="goalLabel">Savings goal</span>
+        <label for="goal" class="sr" style="position:absolute;left:-9999px" data-i18n="goalAmount">Goal amount</label>
+        <div class="money-field" style="margin-bottom:8px">
+          <span class="sym" id="sym2">$</span>
+          <input type="number" id="goal" min="0" step="100" inputmode="decimal" value="8400">
+        </div>
+        <div class="split" style="grid-template-columns:1fr 1fr">
+          <div>
+            <label for="saved" data-i18n="currentSaved">Already saved</label>
+            <div class="inp"><input type="number" id="saved" min="0" step="100" inputmode="decimal" value="0"></div>
+          </div>
+          <div>
+            <label for="rate" data-i18n="returnLabel">Return / yr</label>
+            <div class="inp"><input type="number" id="rate" min="0" max="20" step="0.5" inputmode="decimal" value="4"><span class="pc">%</span></div>
+          </div>
+        </div>
+        <p class="hint" data-i18n="returnHint">Use 0% for a plain savings account.</p>
+      </div>
+
+      <div class="controls-foot">
+        <button class="btn" id="copyBtn" type="button" data-i18n="copyBtn">Copy summary</button>
+        <button class="btn ghost" id="printBtn" type="button" data-i18n="printBtn">Print</button>
+        <button class="btn ghost" id="resetBtn" type="button" data-i18n="resetBtn">Reset</button>
+      </div>
+    </aside>
+
+    <div class="results">
+      <section class="panel" aria-labelledby="sumTitle">
+        <div class="panel-head">
+          <h2 id="sumTitle" data-i18n="resultEyebrow">Your monthly split</h2>
+          <span class="sub"><b id="rIncome">—</b> <span data-i18n="takeHome">take-home</span> · <span id="rYear"></span></span>
+        </div>
+
+        <div class="cards">
+          <article class="card needs">
+            <span class="tag" data-i18n="needsLabel">Needs</span>
+            <strong id="rNeeds">—</strong>
+            <span class="pct" id="rNeedsPct"></span>
+            <span class="day" id="rNeedsDay"></span>
+          </article>
+          <article class="card wants">
+            <span class="tag" data-i18n="wantsLabel">Wants</span>
+            <strong id="rWants">—</strong>
+            <span class="pct" id="rWantsPct"></span>
+            <span class="day" id="rWantsDay"></span>
+          </article>
+          <article class="card savings">
+            <span class="tag" data-i18n="savingsLabel">Savings</span>
+            <strong id="rSavings">—</strong>
+            <span class="pct" id="rSavingsPct"></span>
+            <span class="day" id="rSavingsDay"></span>
+          </article>
+        </div>
+
+        <div class="bar" role="img" aria-label="Needs, wants and savings shares">
+          <span class="b-needs" id="bNeeds"><em data-i18n="needsLabel">Needs</em></span>
+          <span class="b-wants" id="bWants"><em data-i18n="wantsLabel">Wants</em></span>
+          <span class="b-savings" id="bSavings"><em data-i18n="savingsLabel">Savings</em></span>
+        </div>
+        <div class="sum-foot">
+          <span><span data-i18n="spendPerDay">Spending money per day</span>: <b id="rSpendDay">—</b></span>
+          <span><span data-i18n="savePerYear">Saved in a year</span>: <b id="rSaveYear">—</b></span>
+        </div>
+      </section>
+
+      <div class="ad-slot" id="adMid" data-label="Ad slot · responsive 336×280"></div>
+
+      <section class="panel" aria-labelledby="bdTitle">
+        <div class="panel-head">
+          <h2 id="bdTitle" data-i18n="breakdownTitle">Where each part usually goes</h2>
+        </div>
+        <p class="mini" style="margin:-6px 0 12px" data-i18n="breakdownNote">Starting points, not rules — move the amounts to fit your life.</p>
+        <div class="breakdown">
+          <div>
+            <h3 data-i18n="needsLabel">Needs</h3>
+            <ul id="bdNeeds"></ul>
+          </div>
+          <div>
+            <h3 data-i18n="wantsLabel">Wants</h3>
+            <ul id="bdWants"></ul>
+          </div>
+          <div>
+            <h3 data-i18n="savingsLabel">Savings</h3>
+            <ul id="bdSavings"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="goalTitle">
+        <div class="panel-head">
+          <h2 id="goalTitle" data-i18n="goalTitle">When your goal lands</h2>
+          <span class="sub" id="goalTarget"></span>
+        </div>
+        <div class="goal-grid" id="goalBody">
+          <div>
+            <p class="goal-big" id="goalMonths" aria-live="polite">—</p>
+            <p class="goal-sub" id="goalDate"></p>
+            <div class="prog"><i id="goalProg"></i></div>
+            <div class="prog-meta"><span id="goalProgNow"></span><span id="goalProgEnd"></span></div>
+          </div>
+          <div>
+            <div class="stats">
+              <div class="stat"><span data-i18n="monthlyToGoal">Set aside each month</span><b id="goalMonthly">—</b></div>
+              <div class="stat"><span data-i18n="contributed">You put in</span><b id="goalContrib">—</b></div>
+              <div class="stat"><span data-i18n="growth">Growth earns</span><b id="goalGrowth">—</b></div>
+            </div>
+            <p class="whatif" id="goalWhatIf" hidden></p>
+          </div>
+        </div>
+        <p class="goal-empty" id="goalEmpty" data-i18n="goalEmpty" hidden>Add a goal amount to see the projection.</p>
+      </section>
+    </div>
+  </section>
+
+  <section class="upsell" aria-labelledby="upTitle">
+    <div class="upsell-inner">
+      <div>
+        <p class="eyebrow" data-i18n="upEyebrow">The full system</p>
+        <h2 id="upTitle" data-i18n="upTitle">2027 Minimalist Life &amp; Finance OS — Notion template</h2>
+        <p data-i18n="upBody">This calculator gives you the split. The template gives you the rest of the year: a monthly cashflow ledger that fills itself in, a goal tracker, a weekly review and a net-worth page — one quiet place instead of six apps.</p>
+      </div>
+      <div>
+        <ul>
+          <li data-i18n="upLi1">Monthly cashflow ledger + category rollups</li>
+          <li data-i18n="upLi2">Goal tracker, weekly review, habit grid</li>
+          <li data-i18n="upLi3">Net worth &amp; subscriptions pages</li>
+          <li data-i18n="upLi4">Duplicate once into your own Notion — yours forever</li>
+        </ul>
+        <p style="margin:0">
+          <a class="btn buy" href="https://rosybloom01.gumroad.com/l/2027-notion-life-finance-os" target="_blank" rel="noopener" data-i18n="upCta">Get the template — $15 →</a>
+        </p>
+        <p class="buy-note" data-i18n="upNote">Instant duplicate link · one-time $15 · Gumroad</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="ad-slot" id="adBottom" data-label="Ad slot · footer 970×250"></div>
+
+  <section class="prose">
+    <h2>How the 50/30/20 rule works</h2>
+    <p>Start from the money that actually arrives in your account — your take-home pay, after tax, pension and insurance. Split that number three ways: <strong>50% needs</strong>, <strong>30% wants</strong>, <strong>20% savings and debt payoff</strong>. It is popular because you only have to remember one number and one ratio; every purchase answers a single question, which bucket is this?</p>
+    <p>The rule was popularised by US senator Elizabeth Warren and her daughter Amelia Warren Tyagi in <em>All Your Worth</em> (2005). It was never a law of nature — it is a starting position that makes a budget legible enough to keep.</p>
+
+    <h2>Needs vs wants, without arguing with yourself</h2>
+    <table>
+      <tr><th>Bucket</th><th>Counts</th><th>Usually doesn't</th></tr>
+      <tr><td>Needs 50%</td><td>Rent or mortgage, utilities, groceries, transport to work, insurance, minimum debt payments, medication</td><td>A second car you could live without, a gym you don't use, the premium version of a phone plan</td></tr>
+      <tr><td>Wants 30%</td><td>Eating out, subscriptions, clothes beyond replacement, travel, hobbies, gifts</td><td>Anything you would keep paying for after losing your job</td></tr>
+      <tr><td>Savings 20%</td><td>Emergency fund, retirement, investing, extra debt payments, sinking funds for big purchases</td><td>Money you plan to spend this month</td></tr>
+    </table>
+    <p>An honest test: if your income stopped tomorrow, which lines would you cut within a week? Those were wants. The lines you would fight to keep are needs.</p>
+
+    <h2>What 50/30/20 looks like at different incomes</h2>
+    <p>Same ratio, different lives. The numbers below are what this calculator produces from monthly take-home pay.</p>
+    <table>
+      <tr><th>Monthly take-home</th><th>Needs 50%</th><th>Wants 30%</th><th>Savings 20%</th></tr>
+      <tr><td>$2,000</td><td class="n">$1,000</td><td class="n">$600</td><td class="n">$400</td></tr>
+      <tr><td>$3,500</td><td class="n">$1,750</td><td class="n">$1,050</td><td class="n">$700</td></tr>
+      <tr><td>$6,000</td><td class="n">$3,000</td><td class="n">$1,800</td><td class="n">$1,200</td></tr>
+      <tr><td>₩3,200,000</td><td class="n">₩1,600,000</td><td class="n">₩960,000</td><td class="n">₩640,000</td></tr>
+    </table>
+
+    <h2>When 50/30/20 doesn't fit</h2>
+    <p>In an expensive city, housing alone can pass 50% of take-home pay. Then the honest move is not to pretend — it is to move the ratio. Two common repairs:</p>
+    <ul>
+      <li><strong>60/20/20</strong> if rent is high and you want to protect savings.</li>
+      <li><strong>50/25/25</strong> if you are catching up on retirement or paying off debt.</li>
+      <li><strong>70/20/10</strong> for a few months after a job loss or a move, then step back.</li>
+    </ul>
+    <p>Change the three percentage boxes in the calculator and everything below updates. The projection uses the savings share, so you can see what a different split does to your date.</p>
+
+    <h2>How the savings goal projection works</h2>
+    <p>Each month the balance grows by your savings amount and by whatever return you entered, compounded monthly. At 0% it is simple division. At 4% it assumes a savings account or a cautious portfolio — that is a planning assumption, not a promise, and the real number will wobble.</p>
+    <p>The "save 5 points more" line shows the same goal with your savings share raised by five percentage points, so you can see the trade in months before you commit to it.</p>
+
+    <h2>Questions</h2>
+    <h3>Gross or net income?</h3>
+    <p>Net — take-home. Budgeting a salary before tax is how budgets get abandoned in the second week.</p>
+    <h3>Where does debt go?</h3>
+    <p>Minimum payments are a need; anything above the minimum is savings, because paying down a 20% card is the best return most people will ever get.</p>
+    <h3>Does this work for a household with two incomes?</h3>
+    <p>Yes. Add both take-home pays together and treat it as one number, or run the split per person and keep a shared pot for rent and groceries.</p>
+    <h3>Is anything I type sent anywhere?</h3>
+    <p>No. The page is a single HTML file, the calculation runs in your browser, and your last numbers are only stored in this browser's local storage so the page remembers them. There is no account, no email, no server.</p>
+    <h3>Can I print it?</h3>
+    <p>Yes — the Print button lays out a one-page summary of the split and the goal, with your numbers. Save it as a PDF from the print dialog if you want it on your phone.</p>
+
+    <div class="cross-card">
+      <p><strong>Need the planner too?</strong> The free 2027 habit tracker &amp; weekly planner generator makes a print-ready A4 / US Letter page in your browser.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn ghost small" href="../" target="_top">Open the planner generator →</a>
+        <a class="btn ghost small" href="../1688-margin-pro/" target="_top">1688 margin calculator →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2027 RosyBloom Studio</span>
+    <span>·</span>
+    <a href="https://rosybloom01.gumroad.com/l/2027-notion-life-finance-os" target="_blank" rel="noopener">2027 Minimalist Life &amp; Finance OS</a>
+    <span>·</span>
+    <a href="../">2027 Planner Generator</a>
+    <span>·</span>
+    <span data-i18n="footNote">Plain HTML, CSS and JavaScript. No trackers.</span>
+    <span>·</span>
+    <a href="https://kimbongseop0610.github.io/privacy/">개인정보처리방침</a>
+  </div>
+</footer>
+
+<!-- print-only summary -->
+<section class="print-sheet" id="printSheet">
+  <h1 data-i18n="printTitle">2027 Budget — 50/30/20</h1>
+  <p class="p-sub" id="pDate"></p>
+  <table>
+    <tr><th data-i18n="splitLabel">Split</th><th data-i18n="share">Share</th><th style="text-align:right" data-i18n="perMonth">Per month</th></tr>
+    <tr><td data-i18n="needsLabel">Needs</td><td id="pNeedsPct"></td><td class="n" id="pSheetNeeds"></td></tr>
+    <tr><td data-i18n="wantsLabel">Wants</td><td id="pWantsPct"></td><td class="n" id="pSheetWants"></td></tr>
+    <tr><td data-i18n="savingsLabel">Savings</td><td id="pSavingsPct"></td><td class="n" id="pSheetSavings"></td></tr>
+    <tr><td><strong data-i18n="incomeLabel">Monthly take-home pay</strong></td><td></td><td class="n"><strong id="pIncome"></strong></td></tr>
+  </table>
+  <p class="p-goal"><strong data-i18n="goalTitle">When your goal lands</strong> — <span id="pGoal"></span></p>
+  <p class="p-foot" data-i18n="printFoot">From the free 50/30/20 budget calculator · RosyBloom Studio</p>
+</section>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ── AdSense: fill in publisher + slot ids to switch ads on.
+        Leave client empty and the slots stay hidden (space reserved).
+        Add ?ads=preview to see the reserved slots. ── */
+  var ADS = { client: '', top: '', mid: '', bottom: '' };
+
+  var GUMROAD_LIST = 'https://rosybloom01.gumroad.com/l/2027-notion-life-finance-os';
+  var STORE = 'rosybloom-2027-budget-v1';
+
+  var CURRENCIES = ['USD','EUR','GBP','KRW','JPY','CAD','AUD','INR','BRL','MXN','CHF','SEK','SGD','AED'];
+
+  /* default take-home pay and goal per currency, only used until the visitor edits them */
+  var PRESET = {
+    USD: [3500, 8400], EUR: [3000, 7200], GBP: [2600, 6200], KRW: [3200000, 8000000],
+    JPY: [300000, 720000], CAD: [4200, 10000], AUD: [4800, 11500], INR: [85000, 200000],
+    BRL: [4500, 11000], MXN: [22000, 52000], CHF: [5500, 13000], SEK: [32000, 76000],
+    SGD: [4200, 10000], AED: [14000, 34000]
+  };
+
+  /* ── strings ── */
+  var L = {
+    en: {
+      locale:'en-US', brandSub:'free tools', headCta:'Life &amp; Finance OS — $15', langLabel:'Language',
+      eyebrow:'Free budget calculator',
+      h1:'Split your paycheck 50/30/20 — and see when the goal lands',
+      lede:'Type your monthly take-home pay. The calculator divides it into needs, wants and savings, shows where each part usually goes, and projects the month your savings goal is reached. Nothing leaves your browser.',
+      crossTool:'Also free: the 2027 planner generator →', toolMargin:'1688 margin',
+      settings:'Your numbers', currencyLabel:'Currency', incomeLabel:'Monthly take-home pay',
+      incomeHint:'After tax and deductions — what actually lands in your account.',
+      splitLabel:'Split', needsLabel:'Needs', wantsLabel:'Wants', savingsLabel:'Savings',
+      splitWarn:'The three shares add up to {n}% — they should total 100%.',
+      resetSplit:'Reset to 50/30/20', goalLabel:'Savings goal', goalAmount:'Goal amount',
+      currentSaved:'Already saved', returnLabel:'Return / yr', returnHint:'Use 0% for a plain savings account.',
+      copyBtn:'Copy summary', copiedBtn:'Copied', printBtn:'Print', resetBtn:'Reset',
+      resultEyebrow:'Your monthly split', takeHome:'take-home', perYear:'a year', perDay:'≈ {v} / day',
+      spendPerDay:'Left to spend per day', savePerYear:'Saved in a year',
+      breakdownTitle:'Where each part usually goes', breakdownNote:'Starting points, not rules — move the amounts to fit your life.',
+      catHousing:'Housing', catUtilities:'Utilities', catGroceries:'Groceries', catTransport:'Transport', catInsurance:'Insurance & health',
+      catDining:'Eating out', catSubscriptions:'Subscriptions', catShopping:'Clothes & shopping', catFun:'Fun & hobbies', catTravel:'Travel & gifts',
+      catEmergency:'Emergency fund', catRetirement:'Retirement', catGoalCat:'Big goal', catInvest:'Investing',
+      goalTitle:'When your goal lands', goalEmpty:'Add a goal amount to see the projection.',
+      goalNever:'At this rate the goal is never reached — raise the savings share or lower the goal.',
+      monthsTo:'{n} months', monthsTo1:'1 month',
+      dateLabel:'Reached around', monthlyToGoal:'Set aside each month', contributed:'You put in', growth:'Growth earns',
+      progress:'Progress', ofGoal:'of {v}',
+      whatIf:'Raising savings by 5 points: <b>{n} months earlier</b>.',
+      whatIfZero:'Raising savings by 5 points lands the goal on the same date.',
+      alreadyThere:'Your current savings already cover this goal.',
+      upEyebrow:'The full system', upTitle:'2027 Minimalist Life &amp; Finance OS — Notion template',
+      upBody:'This calculator gives you the split. The template gives you the rest of the year: a monthly cashflow ledger that fills itself in, a goal tracker, a weekly review and a net-worth page — one quiet place instead of six apps.',
+      upLi1:'Monthly cashflow ledger + category rollups', upLi2:'Goal tracker, weekly review, habit grid',
+      upLi3:'Net worth &amp; subscriptions pages', upLi4:'Duplicate once into your own Notion — yours forever',
+      upCta:'Get the template — $15 →', upNote:'Instant duplicate link · one-time $15 · Gumroad',
+      share:'Share', perMonth:'Per month', incomeLabel2:'Monthly take-home pay',
+      printTitle:'2027 Budget — 50/30/20',
+      printFoot:'From the free 50/30/20 budget calculator · RosyBloom Studio',
+      footNote:'Plain HTML, CSS and JavaScript. No trackers.'
+    },
+    ko: {
+      locale:'ko-KR', brandSub:'무료 도구', headCta:'Life &amp; Finance OS — $15', langLabel:'언어',
+      eyebrow:'무료 예산 계산기',
+      h1:'월급을 50/30/20으로 나누고, 목표 달성 시점까지 확인하세요',
+      lede:'월 실수령액을 입력하면 필수지출·자유소비·저축으로 자동으로 나뉘고, 각 항목이 보통 어디로 가는지와 저축 목표에 도달하는 달을 계산합니다. 입력한 값은 브라우저 밖으로 나가지 않습니다.',
+      crossTool:'무료 도구 더 보기: 2027 플래너 생성기 →', toolMargin:'1688 마진',
+      settings:'내 숫자', currencyLabel:'통화', incomeLabel:'월 실수령액',
+      incomeHint:'세금·4대보험을 뺀 뒤 통장에 실제로 들어오는 금액.',
+      splitLabel:'비율', needsLabel:'필수지출', wantsLabel:'자유소비', savingsLabel:'저축',
+      splitWarn:'세 비율의 합이 {n}%입니다. 100%가 되어야 합니다.',
+      resetSplit:'50/30/20으로 되돌리기', goalLabel:'저축 목표', goalAmount:'목표 금액',
+      currentSaved:'이미 모은 돈', returnLabel:'연 수익률', returnHint:'일반 예금이면 0%로 두세요.',
+      copyBtn:'복사', copiedBtn:'복사됨', printBtn:'인쇄', resetBtn:'초기화',
+      resultEyebrow:'이번 달 배분', takeHome:'실수령', perYear:'연', perDay:'하루 {v}',
+      spendPerDay:'하루 쓸 수 있는 돈', savePerYear:'1년 저축액',
+      breakdownTitle:'각 항목은 보통 어디로 갈까', breakdownNote:'출발점일 뿐입니다. 내 생활에 맞게 옮기세요.',
+      catHousing:'주거비', catUtilities:'공과금', catGroceries:'식비·장보기', catTransport:'교통비', catInsurance:'보험·의료',
+      catDining:'외식', catSubscriptions:'구독료', catShopping:'의류·쇼핑', catFun:'취미·여가', catTravel:'여행·선물',
+      catEmergency:'비상금', catRetirement:'노후·연금', catGoalCat:'큰 목표', catInvest:'투자',
+      goalTitle:'목표 달성 시점', goalEmpty:'목표 금액을 입력하면 예상 시점이 나옵니다.',
+      goalNever:'이 속도로는 목표에 닿지 않습니다. 저축 비율을 올리거나 목표를 낮춰 보세요.',
+      monthsTo:'{n}개월', monthsTo1:'1개월',
+      dateLabel:'달성 예상', monthlyToGoal:'매달 모으는 돈', contributed:'내가 넣는 돈', growth:'수익으로 늘어난 돈',
+      progress:'진행률', ofGoal:'/ {v}',
+      whatIf:'저축을 5%p 올리면 <b>{n}개월 빨라집니다</b>.',
+      whatIfZero:'저축을 5%p 올려도 시점은 같습니다.',
+      alreadyThere:'이미 모은 돈으로 목표를 채웠습니다.',
+      upEyebrow:'전체 시스템', upTitle:'2027 미니멀 라이프 &amp; 파이낸스 OS — 노션 템플릿',
+      upBody:'이 계산기는 배분만 알려 줍니다. 템플릿은 한 해 전체를 맡습니다. 매달 자동으로 채워지는 가계부, 목표 트래커, 주간 리뷰, 순자산 페이지까지 — 여섯 개 앱 대신 조용한 한 곳.',
+      upLi1:'월 가계부 + 카테고리 합계', upLi2:'목표 트래커·주간 리뷰·습관 격자',
+      upLi3:'순자산·구독 관리 페이지', upLi4:'내 노션에 한 번 복제하면 평생 내 것',
+      upCta:'템플릿 받기 — $15 →', upNote:'복제 링크 즉시 발송 · 1회 결제 $15 · Gumroad',
+      share:'비율', perMonth:'월 금액', incomeLabel2:'월 실수령액',
+      printTitle:'2027 예산 — 50/30/20',
+      printFoot:'무료 50/30/20 예산 계산기 · RosyBloom Studio',
+      footNote:'순수 HTML·CSS·JavaScript. 추적기 없음.'
+    },
+    es: {
+      locale:'es-ES', brandSub:'herramientas gratis', headCta:'Life &amp; Finance OS — 15 $', langLabel:'Idioma',
+      eyebrow:'Calculadora de presupuesto gratis',
+      h1:'Divide tu sueldo 50/30/20 y mira cuándo llegas a la meta',
+      lede:'Escribe tu sueldo neto mensual. La calculadora lo reparte entre necesidades, gustos y ahorro, muestra a dónde va cada parte y calcula el mes en que alcanzas tu objetivo. Nada sale de tu navegador.',
+      crossTool:'También gratis: el generador de planificadores 2027 →', toolMargin:'Margen 1688',
+      settings:'Tus números', currencyLabel:'Moneda', incomeLabel:'Sueldo neto mensual',
+      incomeHint:'Después de impuestos y cotizaciones: lo que llega a tu cuenta.',
+      splitLabel:'Reparto', needsLabel:'Necesidades', wantsLabel:'Gustos', savingsLabel:'Ahorro',
+      splitWarn:'Los tres porcentajes suman {n}% — deben sumar 100%.',
+      resetSplit:'Volver a 50/30/20', goalLabel:'Objetivo de ahorro', goalAmount:'Importe objetivo',
+      currentSaved:'Ya ahorrado', returnLabel:'Rentabilidad anual', returnHint:'Usa 0% para una cuenta de ahorro normal.',
+      copyBtn:'Copiar', copiedBtn:'Copiado', printBtn:'Imprimir', resetBtn:'Reiniciar',
+      resultEyebrow:'Tu reparto mensual', takeHome:'neto', perYear:'al año', perDay:'≈ {v} al día',
+      spendPerDay:'Para gastar al día', savePerYear:'Ahorrado en un año',
+      breakdownTitle:'A dónde suele ir cada parte', breakdownNote:'Puntos de partida, no reglas: ajusta a tu vida.',
+      catHousing:'Vivienda', catUtilities:'Suministros', catGroceries:'Compra y comida', catTransport:'Transporte', catInsurance:'Seguros y salud',
+      catDining:'Comer fuera', catSubscriptions:'Suscripciones', catShopping:'Ropa y compras', catFun:'Ocio y aficiones', catTravel:'Viajes y regalos',
+      catEmergency:'Fondo de emergencia', catRetirement:'Jubilación', catGoalCat:'Meta grande', catInvest:'Inversión',
+      goalTitle:'Cuándo llegas a la meta', goalEmpty:'Escribe un importe objetivo para ver la proyección.',
+      goalNever:'A este ritmo la meta no se alcanza: sube el ahorro o baja el objetivo.',
+      monthsTo:'{n} meses', monthsTo1:'1 mes',
+      dateLabel:'Alcanzado hacia', monthlyToGoal:'Apartar cada mes', contributed:'Tú aportas', growth:'Gana la rentabilidad',
+      progress:'Progreso', ofGoal:'de {v}',
+      whatIf:'Subir el ahorro 5 puntos: <b>{n} meses antes</b>.',
+      whatIfZero:'Subir el ahorro 5 puntos no cambia la fecha.',
+      alreadyThere:'Lo ahorrado ya cubre este objetivo.',
+      upEyebrow:'El sistema completo', upTitle:'2027 Minimalist Life &amp; Finance OS — plantilla Notion',
+      upBody:'La calculadora te da el reparto. La plantilla te da el resto del año: un libro de flujos mensual que se rellena solo, un seguimiento de metas, una revisión semanal y una página de patrimonio.',
+      upLi1:'Libro de flujos mensual + totales por categoría', upLi2:'Metas, revisión semanal, rejilla de hábitos',
+      upLi3:'Patrimonio y suscripciones', upLi4:'Duplica una vez en tu Notion — para siempre',
+      upCta:'Ver la plantilla — 15 $ →', upNote:'Enlace de duplicado inmediato · pago único de 15 $ · Gumroad',
+      share:'Parte', perMonth:'Al mes', incomeLabel2:'Sueldo neto mensual',
+      printTitle:'Presupuesto 2027 — 50/30/20',
+      printFoot:'De la calculadora gratuita 50/30/20 · RosyBloom Studio',
+      footNote:'HTML, CSS y JavaScript puros. Sin rastreadores.'
+    },
+    fr: {
+      locale:'fr-FR', brandSub:'outils gratuits', headCta:'Life &amp; Finance OS — 15 $', langLabel:'Langue',
+      eyebrow:'Calculateur de budget gratuit',
+      h1:'Répartissez votre salaire en 50/30/20 et voyez quand l’objectif tombe',
+      lede:'Entrez votre salaire net mensuel. Le calculateur le partage entre besoins, envies et épargne, montre où va chaque part et projette le mois où votre objectif est atteint. Rien ne quitte votre navigateur.',
+      crossTool:'Aussi gratuit : le générateur d’agendas 2027 →', toolMargin:'Marge 1688',
+      settings:'Vos chiffres', currencyLabel:'Devise', incomeLabel:'Salaire net mensuel',
+      incomeHint:'Après impôts et cotisations — ce qui arrive sur votre compte.',
+      splitLabel:'Répartition', needsLabel:'Besoins', wantsLabel:'Envies', savingsLabel:'Épargne',
+      splitWarn:'Les trois parts font {n} % — elles doivent faire 100 %.',
+      resetSplit:'Revenir à 50/30/20', goalLabel:'Objectif d’épargne', goalAmount:'Montant visé',
+      currentSaved:'Déjà épargné', returnLabel:'Rendement / an', returnHint:'Mettez 0 % pour un livret classique.',
+      copyBtn:'Copier', copiedBtn:'Copié', printBtn:'Imprimer', resetBtn:'Réinitialiser',
+      resultEyebrow:'Votre répartition mensuelle', takeHome:'net', perYear:'par an', perDay:'≈ {v} / jour',
+      spendPerDay:'À dépenser par jour', savePerYear:'Épargné en un an',
+      breakdownTitle:'Où va généralement chaque part', breakdownNote:'Des points de départ, pas des règles — adaptez-les.',
+      catHousing:'Logement', catUtilities:'Charges', catGroceries:'Courses et repas', catTransport:'Transports', catInsurance:'Assurance et santé',
+      catDining:'Restaurants', catSubscriptions:'Abonnements', catShopping:'Vêtements et achats', catFun:'Loisirs', catTravel:'Voyages et cadeaux',
+      catEmergency:'Épargne de précaution', catRetirement:'Retraite', catGoalCat:'Grand projet', catInvest:'Investissement',
+      goalTitle:'Quand l’objectif tombe', goalEmpty:'Entrez un montant visé pour voir la projection.',
+      goalNever:'À ce rythme l’objectif n’est jamais atteint — augmentez l’épargne ou baissez le montant.',
+      monthsTo:'{n} mois', monthsTo1:'1 mois',
+      dateLabel:'Atteint vers', monthlyToGoal:'Mis de côté chaque mois', contributed:'Vous mettez', growth:'Gagné par le rendement',
+      progress:'Progression', ofGoal:'sur {v}',
+      whatIf:'Épargner 5 points de plus : <b>{n} mois plus tôt</b>.',
+      whatIfZero:'Épargner 5 points de plus ne change pas la date.',
+      alreadyThere:'Votre épargne couvre déjà cet objectif.',
+      upEyebrow:'Le système complet', upTitle:'2027 Minimalist Life &amp; Finance OS — modèle Notion',
+      upBody:'Le calculateur donne la répartition. Le modèle donne le reste de l’année : un journal mensuel qui se remplit, un suivi d’objectifs, une revue hebdomadaire et une page de patrimoine.',
+      upLi1:'Journal de trésorerie mensuel + totaux par catégorie', upLi2:'Objectifs, revue hebdo, grille d’habitudes',
+      upLi3:'Patrimoine et abonnements', upLi4:'Dupliquez une fois dans votre Notion — à vie',
+      upCta:'Voir le modèle — 15 $ →', upNote:'Lien de duplication immédiat · 15 $ une fois · Gumroad',
+      share:'Part', perMonth:'Par mois', incomeLabel2:'Salaire net mensuel',
+      printTitle:'Budget 2027 — 50/30/20',
+      printFoot:'Du calculateur gratuit 50/30/20 · RosyBloom Studio',
+      footNote:'HTML, CSS et JavaScript purs. Aucun traceur.'
+    },
+    de: {
+      locale:'de-DE', brandSub:'kostenlose Tools', headCta:'Life &amp; Finance OS — 15 $', langLabel:'Sprache',
+      eyebrow:'Kostenloser Budgetrechner',
+      h1:'Gehalt in 50/30/20 teilen — und sehen, wann das Ziel erreicht ist',
+      lede:'Nettoeinkommen eintragen. Der Rechner teilt es in Fixkosten, Freizeit und Sparen, zeigt wohin jeder Teil meist geht und berechnet den Monat, in dem dein Sparziel erreicht ist. Nichts verlässt deinen Browser.',
+      crossTool:'Auch gratis: der 2027-Planner-Generator →', toolMargin:'1688-Marge',
+      settings:'Deine Zahlen', currencyLabel:'Währung', incomeLabel:'Monatliches Nettoeinkommen',
+      incomeHint:'Nach Steuern und Abgaben — was wirklich auf dem Konto landet.',
+      splitLabel:'Aufteilung', needsLabel:'Fixkosten', wantsLabel:'Freizeit', savingsLabel:'Sparen',
+      splitWarn:'Die drei Anteile ergeben {n} % — sie sollten 100 % ergeben.',
+      resetSplit:'Zurück auf 50/30/20', goalLabel:'Sparziel', goalAmount:'Zielbetrag',
+      currentSaved:'Bereits gespart', returnLabel:'Rendite / Jahr', returnHint:'Bei einem normalen Sparkonto 0 % eintragen.',
+      copyBtn:'Kopieren', copiedBtn:'Kopiert', printBtn:'Drucken', resetBtn:'Zurücksetzen',
+      resultEyebrow:'Deine Monatsaufteilung', takeHome:'netto', perYear:'pro Jahr', perDay:'≈ {v} / Tag',
+      spendPerDay:'Täglich verfügbar', savePerYear:'In einem Jahr gespart',
+      breakdownTitle:'Wohin die Teile meist gehen', breakdownNote:'Startwerte, keine Regeln — passe sie an dein Leben an.',
+      catHousing:'Wohnen', catUtilities:'Nebenkosten', catGroceries:'Lebensmittel', catTransport:'Mobilität', catInsurance:'Versicherung & Gesundheit',
+      catDining:'Auswärts essen', catSubscriptions:'Abos', catShopping:'Kleidung & Shopping', catFun:'Freizeit & Hobbys', catTravel:'Reisen & Geschenke',
+      catEmergency:'Notgroschen', catRetirement:'Altersvorsorge', catGoalCat:'Großes Ziel', catInvest:'Investieren',
+      goalTitle:'Wann das Ziel erreicht ist', goalEmpty:'Zielbetrag eingeben, um die Prognose zu sehen.',
+      goalNever:'Bei diesem Tempo wird das Ziel nie erreicht — Sparquote erhöhen oder Ziel senken.',
+      monthsTo:'{n} Monate', monthsTo1:'1 Monat',
+      dateLabel:'Erreicht etwa', monthlyToGoal:'Monatlich zurücklegen', contributed:'Du zahlst ein', growth:'Rendite bringt',
+      progress:'Fortschritt', ofGoal:'von {v}',
+      whatIf:'5 Punkte mehr sparen: <b>{n} Monate früher</b>.',
+      whatIfZero:'5 Punkte mehr sparen ändert das Datum nicht.',
+      alreadyThere:'Dein Erspartes deckt dieses Ziel bereits.',
+      upEyebrow:'Das komplette System', upTitle:'2027 Minimalist Life &amp; Finance OS — Notion-Vorlage',
+      upBody:'Der Rechner liefert die Aufteilung. Die Vorlage liefert den Rest des Jahres: ein monatliches Haushaltsbuch, Zieltracker, Wochenreview und eine Vermögensseite.',
+      upLi1:'Monatliches Haushaltsbuch + Kategoriesummen', upLi2:'Ziele, Wochenreview, Habit-Raster',
+      upLi3:'Vermögen & Abos', upLi4:'Einmal in dein Notion duplizieren — für immer',
+      upCta:'Vorlage ansehen — 15 $ →', upNote:'Sofortiger Duplizier-Link · einmalig 15 $ · Gumroad',
+      share:'Anteil', perMonth:'Pro Monat', incomeLabel2:'Monatliches Nettoeinkommen',
+      printTitle:'Budget 2027 — 50/30/20',
+      printFoot:'Aus dem kostenlosen 50/30/20-Budgetrechner · RosyBloom Studio',
+      footNote:'Reines HTML, CSS und JavaScript. Keine Tracker.'
+    },
+    pt: {
+      locale:'pt-BR', brandSub:'ferramentas grátis', headCta:'Life &amp; Finance OS — US$ 15', langLabel:'Idioma',
+      eyebrow:'Calculadora de orçamento grátis',
+      h1:'Divida o salário em 50/30/20 e veja quando a meta chega',
+      lede:'Digite seu salário líquido mensal. A calculadora divide em necessidades, desejos e poupança, mostra para onde cada parte costuma ir e projeta o mês em que sua meta é atingida. Nada sai do seu navegador.',
+      crossTool:'Também grátis: o gerador de planners 2027 →', toolMargin:'Margem 1688',
+      settings:'Seus números', currencyLabel:'Moeda', incomeLabel:'Salário líquido mensal',
+      incomeHint:'Depois de impostos e descontos — o que cai na conta.',
+      splitLabel:'Divisão', needsLabel:'Necessidades', wantsLabel:'Desejos', savingsLabel:'Poupança',
+      splitWarn:'As três partes somam {n}% — precisam somar 100%.',
+      resetSplit:'Voltar para 50/30/20', goalLabel:'Meta de poupança', goalAmount:'Valor da meta',
+      currentSaved:'Já guardado', returnLabel:'Rendimento / ano', returnHint:'Use 0% para uma poupança comum.',
+      copyBtn:'Copiar', copiedBtn:'Copiado', printBtn:'Imprimir', resetBtn:'Limpar',
+      resultEyebrow:'Sua divisão mensal', takeHome:'líquido', perYear:'por ano', perDay:'≈ {v} / dia',
+      spendPerDay:'Para gastar por dia', savePerYear:'Poupado em um ano',
+      breakdownTitle:'Para onde cada parte costuma ir', breakdownNote:'Pontos de partida, não regras — ajuste à sua vida.',
+      catHousing:'Moradia', catUtilities:'Contas de casa', catGroceries:'Mercado e comida', catTransport:'Transporte', catInsurance:'Seguros e saúde',
+      catDining:'Comer fora', catSubscriptions:'Assinaturas', catShopping:'Roupas e compras', catFun:'Lazer e hobbies', catTravel:'Viagens e presentes',
+      catEmergency:'Reserva de emergência', catRetirement:'Aposentadoria', catGoalCat:'Meta grande', catInvest:'Investimentos',
+      goalTitle:'Quando a meta chega', goalEmpty:'Digite um valor de meta para ver a projeção.',
+      goalNever:'Nesse ritmo a meta não é atingida — aumente a poupança ou reduza o valor.',
+      monthsTo:'{n} meses', monthsTo1:'1 mês',
+      dateLabel:'Alcançada em', monthlyToGoal:'Guardar por mês', contributed:'Você aporta', growth:'O rendimento soma',
+      progress:'Progresso', ofGoal:'de {v}',
+      whatIf:'Poupar 5 pontos a mais: <b>{n} meses antes</b>.',
+      whatIfZero:'Poupar 5 pontos a mais não muda a data.',
+      alreadyThere:'O que você já guardou cobre esta meta.',
+      upEyebrow:'O sistema completo', upTitle:'2027 Minimalist Life &amp; Finance OS — template Notion',
+      upBody:'A calculadora dá a divisão. O template dá o resto do ano: um livro-caixa mensal que se preenche, acompanhamento de metas, revisão semanal e uma página de patrimônio.',
+      upLi1:'Livro-caixa mensal + totais por categoria', upLi2:'Metas, revisão semanal, grade de hábitos',
+      upLi3:'Patrimônio e assinaturas', upLi4:'Duplique uma vez no seu Notion — para sempre',
+      upCta:'Ver o template — US$ 15 →', upNote:'Link de duplicação imediato · US$ 15 uma vez · Gumroad',
+      share:'Parte', perMonth:'Por mês', incomeLabel2:'Salário líquido mensal',
+      printTitle:'Orçamento 2027 — 50/30/20',
+      printFoot:'Da calculadora grátis 50/30/20 · RosyBloom Studio',
+      footNote:'HTML, CSS e JavaScript puros. Sem rastreadores.'
+    },
+    ja: {
+      locale:'ja-JP', brandSub:'無料ツール', headCta:'Life &amp; Finance OS — $15', langLabel:'言語',
+      eyebrow:'無料の家計計算ツール',
+      h1:'給料を50/30/20に分けて、目標に届く月を見る',
+      lede:'月の手取り額を入力すると、必需・自由・貯蓄に自動で分かれ、それぞれの内訳の目安と、貯蓄目標に届く月を計算します。入力した値はブラウザの外に出ません。',
+      crossTool:'無料でもう一つ: 2027プランナー作成ツール →', toolMargin:'1688利益',
+      settings:'入力', currencyLabel:'通貨', incomeLabel:'月の手取り額',
+      incomeHint:'税金と社会保険を引いた、口座に実際に入る額。',
+      splitLabel:'割合', needsLabel:'必需', wantsLabel:'自由', savingsLabel:'貯蓄',
+      splitWarn:'3つの割合の合計が{n}%です。100%にしてください。',
+      resetSplit:'50/30/20に戻す', goalLabel:'貯蓄目標', goalAmount:'目標金額',
+      currentSaved:'すでに貯めた額', returnLabel:'年利', returnHint:'普通預金なら0%に。',
+      copyBtn:'要約をコピー', copiedBtn:'コピーしました', printBtn:'印刷', resetBtn:'リセット',
+      resultEyebrow:'今月の配分', takeHome:'手取り', perYear:'年', perDay:'1日 {v}',
+      spendPerDay:'1日に使える額', savePerYear:'1年で貯まる額',
+      breakdownTitle:'それぞれの内訳の目安', breakdownNote:'あくまで出発点。生活に合わせて動かしてください。',
+      catHousing:'住居費', catUtilities:'水道光熱費', catGroceries:'食費・日用品', catTransport:'交通費', catInsurance:'保険・医療',
+      catDining:'外食', catSubscriptions:'サブスク', catShopping:'衣類・買い物', catFun:'趣味・娯楽', catTravel:'旅行・贈り物',
+      catEmergency:'生活防衛資金', catRetirement:'老後資金', catGoalCat:'大きな目標', catInvest:'投資',
+      goalTitle:'目標に届く時期', goalEmpty:'目標金額を入れると予測が出ます。',
+      goalNever:'このペースでは目標に届きません。貯蓄の割合を上げるか目標を下げてください。',
+      monthsTo:'{n}か月', monthsTo1:'1か月',
+      dateLabel:'到達の目安', monthlyToGoal:'毎月の貯蓄額', contributed:'自分で入れる額', growth:'運用で増える額',
+      progress:'進捗', ofGoal:'/ {v}',
+      whatIf:'貯蓄を5ポイント上げると<b>{n}か月早まります</b>。',
+      whatIfZero:'貯蓄を5ポイント上げても時期は変わりません。',
+      alreadyThere:'すでに貯めた額で目標を満たしています。',
+      upEyebrow:'全体の仕組み', upTitle:'2027 Minimalist Life &amp; Finance OS — Notionテンプレート',
+      upBody:'この計算ツールは配分だけ。テンプレートは一年分を担当します。毎月自動で埋まる家計簿、目標トラッカー、週次レビュー、純資産ページまで。',
+      upLi1:'月次家計簿＋カテゴリ集計', upLi2:'目標・週次レビュー・習慣グリッド',
+      upLi3:'純資産・サブスク管理', upLi4:'自分のNotionに一度複製すれば一生使える',
+      upCta:'テンプレートを見る — $15 →', upNote:'複製リンクをすぐ配信 · 買い切り$15 · Gumroad',
+      share:'割合', perMonth:'月額', incomeLabel2:'月の手取り額',
+      printTitle:'2027年 家計 — 50/30/20',
+      printFoot:'無料の50/30/20家計計算ツールより · RosyBloom Studio',
+      footNote:'HTML・CSS・JavaScriptのみ。トラッカーなし。'
+    }
+  };
+
+  var CUR_LANG = { ko:'ko', ja:'ja', es:'es', fr:'fr', de:'de', pt:'pt' };
+
+  /* ── state helpers ── */
+  var lang = 'en', locale = 'en-US', cur = 'USD';
+  var curTouched = false, incomeTouched = false, goalTouched = false;
+
+  function $(id) { return document.getElementById(id); }
+  function langKey(l) { return L[l] ? l : 'en'; }
+  function t(k) {
+    var d = L[langKey(lang)];
+    return (d && d[k] != null) ? d[k] : (L.en[k] != null ? L.en[k] : k);
+  }
+  function numOf(id) {
+    var el = $(id); if (!el) return 0;
+    var v = parseFloat(el.value);
+    return isFinite(v) ? v : 0;
+  }
+  function fmt(v, decimals) {
+    var d = (decimals == null) ? 0 : decimals;
+    try {
+      return new Intl.NumberFormat(locale, {
+        style: 'currency', currency: cur, currencyDisplay: 'narrowSymbol',
+        minimumFractionDigits: d, maximumFractionDigits: d
+      }).format(v);
+    } catch (e) {
+      return cur + ' ' + Math.round(v).toLocaleString();
+    }
+  }
+  function symbol() {
+    try {
+      var parts = new Intl.NumberFormat(locale, { style: 'currency', currency: cur, currencyDisplay: 'narrowSymbol' }).formatToParts(0);
+      for (var i = 0; i < parts.length; i++) if (parts[i].type === 'currency') return parts[i].value;
+    } catch (e) {}
+    return cur;
+  }
+  function roundNice(v) {
+    if (v <= 0) return 0;
+    var mag = Math.pow(10, Math.floor(Math.log10(v)) - 1);
+    return Math.round(v / mag) * mag;
+  }
+  function monthedDate(months) {
+    var d = new Date();
+    d.setDate(1);
+    d.setMonth(d.getMonth() + months);
+    try {
+      return new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric' }).format(d);
+    } catch (e) {
+      return d.getFullYear() + '-' + (d.getMonth() + 1);
+    }
+  }
+
+  /* CORE-START — pure projection maths (tested separately) */
+  function project(monthly, saved, target, annualRate) {
+    var out = { months: 0, never: false, contributed: 0, growth: 0, balance: saved };
+    if (!(target > 0)) { out.never = true; out.none = true; return out; }
+    if (saved >= target) { out.months = 0; out.contributed = 0; out.growth = 0; out.balance = saved; return out; }
+    var r = Math.max(0, annualRate) / 100 / 12;
+    var bal = saved, months = 0, contrib = 0;
+    if (!(monthly > 0) && r <= 0) { out.never = true; return out; }
+    while (bal < target && months < 1200) {
+      bal = bal * (1 + r) + monthly;
+      contrib += monthly;
+      months += 1;
+    }
+    out.months = months; out.contributed = contrib; out.balance = bal;
+    out.growth = bal - saved - contrib;
+    if (bal < target) out.never = true;
+    return out;
+  }
+  /* CORE-END */
+
+  /* ── rendering ── */
+  var CATS = {
+    needs: [['catHousing', 25], ['catUtilities', 5], ['catGroceries', 8], ['catTransport', 5], ['catInsurance', 7]],
+    wants: [['catDining', 8], ['catSubscriptions', 4], ['catShopping', 6], ['catFun', 7], ['catTravel', 5]],
+    savings: [['catEmergency', 5], ['catRetirement', 7], ['catGoalCat', 5], ['catInvest', 3]]
+  };
+  var BASE = { needs: 50, wants: 30, savings: 20 };
+
+  function listFor(key, income, share, base) {
+    var ul = $('bd' + key.charAt(0).toUpperCase() + key.slice(1));
+    if (!ul) return;
+    var scale = base > 0 ? (share / base) : 0;
+    var html = '';
+    for (var i = 0; i < CATS[key].length; i++) {
+      var name = t(CATS[key][i][0]);
+      var amt = income * (CATS[key][i][1] / 100) * scale;
+      html += '<li><span>' + name + '</span><span class="dots"></span><b>' + fmt(amt) + '</b></li>';
+    }
+    ul.innerHTML = html;
+  }
+
+  var lastSummary = '';
+
+  function render() {
+    locale = t('locale') || 'en-US';
+    var income = Math.max(0, numOf('income'));
+    var pn = Math.max(0, numOf('pNeeds'));
+    var pw = Math.max(0, numOf('pWants'));
+    var ps = Math.max(0, numOf('pSavings'));
+    var total = pn + pw + ps;
+
+    var aN = income * pn / 100, aW = income * pw / 100, aS = income * ps / 100;
+
+    /* headline numbers */
+    $('rIncome').textContent = fmt(income);
+    $('rYear').textContent = fmt(income * 12) + ' ' + t('perYear');
+    $('rNeeds').textContent = fmt(aN);
+    $('rWants').textContent = fmt(aW);
+    $('rSavings').textContent = fmt(aS);
+    $('rNeedsPct').textContent = pn + '%';
+    $('rWantsPct').textContent = pw + '%';
+    $('rSavingsPct').textContent = ps + '%';
+    $('rNeedsDay').textContent = t('perDay').replace('{v}', fmt(aN / 30.4));
+    $('rWantsDay').textContent = t('perDay').replace('{v}', fmt(aW / 30.4));
+    $('rSavingsDay').textContent = t('perDay').replace('{v}', fmt(aS / 30.4));
+    $('rSpendDay').textContent = fmt((aN + aW) / 30.4);
+    $('rSaveYear').textContent = fmt(aS * 12);
+
+    /* bar */
+    var tb = total > 0 ? total : 1;
+    $('bNeeds').style.flexGrow = (pn / tb);
+    $('bWants').style.flexGrow = (pw / tb);
+    $('bSavings').style.flexGrow = (ps / tb);
+
+    /* split warning */
+    var warn = $('splitWarn');
+    if (Math.abs(total - 100) > 0.5) {
+      warn.textContent = t('splitWarn').replace('{n}', Math.round(total * 10) / 10);
+      warn.classList.add('on');
+    } else { warn.classList.remove('on'); }
+
+    /* breakdown */
+    listFor('needs', income, pn, BASE.needs);
+    listFor('wants', income, pw, BASE.wants);
+    listFor('savings', income, ps, BASE.savings);
+
+    /* goal */
+    var target = Math.max(0, numOf('goal'));
+    var saved = Math.max(0, numOf('saved'));
+    var rate = Math.min(20, Math.max(0, numOf('rate')));
+    var r = project(aS, saved, target, rate);
+
+    $('goalTarget').textContent = target > 0 ? fmt(target) : '';
+    var body = $('goalBody'), empty = $('goalEmpty'), whatif = $('goalWhatIf');
+
+    if (!(target > 0)) {
+      body.hidden = true; empty.hidden = false;
+      $('goalMonths').textContent = '—'; $('goalDate').textContent = '';
+    } else {
+      body.hidden = false; empty.hidden = true;
+      if (r.months === 0) {
+        $('goalMonths').textContent = t('alreadyThere');
+        $('goalDate').textContent = '';
+      } else if (r.never) {
+        $('goalMonths').textContent = '—';
+        $('goalDate').textContent = t('goalNever');
+      } else {
+        $('goalMonths').textContent = r.months === 1 ? t('monthsTo1') : t('monthsTo').replace('{n}', r.months);
+        $('goalDate').textContent = t('dateLabel') + ' · ' + monthedDate(r.months);
+      }
+      $('goalMonthly').textContent = fmt(aS);
+      $('goalContrib').textContent = fmt(r.contributed || 0);
+      $('goalGrowth').textContent = (r.growth > 0 ? '+' : '') + fmt(r.growth || 0);
+      var pct = target > 0 ? Math.min(1, saved / target) : 0;
+      $('goalProg').style.width = (pct * 100) + '%';
+      $('goalProgNow').textContent = fmt(saved);
+      $('goalProgEnd').textContent = t('ofGoal').replace('{v}', fmt(target));
+
+      /* what-if: five points more into savings */
+      var more = project(aS + income * 0.05, saved, target, rate);
+      if (r.months > 0 && !r.never && !more.never && more.months < r.months) {
+        whatif.innerHTML = t('whatIf').replace('{n}', r.months - more.months);
+        whatif.hidden = false;
+      } else if (r.months > 0 && !r.never && !more.never) {
+        whatif.innerHTML = t('whatIfZero');
+        whatif.hidden = false;
+      } else {
+        whatif.hidden = true;
+      }
+    }
+
+    /* print sheet */
+    $('pDate').textContent = new Date().toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric' });
+    $('pIncome').textContent = fmt(income);
+    $('pSheetNeeds').textContent = fmt(aN); $('pNeedsPct').textContent = pn + '%';
+    $('pSheetWants').textContent = fmt(aW); $('pWantsPct').textContent = pw + '%';
+    $('pSheetSavings').textContent = fmt(aS); $('pSavingsPct').textContent = ps + '%';
+    $('pGoal').textContent = (target > 0)
+      ? (r.months === 0 ? t('alreadyThere')
+        : (r.never ? t('goalNever')
+          : t('monthsTo').replace('{n}', r.months) + ' · ' + monthedDate(r.months) + ' · ' + fmt(target)))
+      : '—';
+
+    /* summary text for copy */
+    var lines = [
+      t('printTitle'),
+      '',
+      t('incomeLabel') + ': ' + fmt(income) + ' / mo',
+      t('needsLabel') + ' ' + pn + '%: ' + fmt(aN),
+      t('wantsLabel') + ' ' + pw + '%: ' + fmt(aW),
+      t('savingsLabel') + ' ' + ps + '%: ' + fmt(aS)
+    ];
+    if (target > 0) {
+      lines.push('');
+      lines.push(t('goalLabel') + ': ' + fmt(target) + (saved > 0 ? ' (' + t('currentSaved') + ' ' + fmt(saved) + ')' : ''));
+      if (r.months === 0) lines.push(t('alreadyThere'));
+      else if (r.never) lines.push(t('goalNever'));
+      else lines.push(t('monthsTo').replace('{n}', r.months) + ' — ' + t('dateLabel') + ' ' + monthedDate(r.months));
+    }
+    lines.push('');
+    lines.push('RosyBloom Studio · 50/30/20 budget calculator');
+    lastSummary = lines.join('\n');
+
+    save();
+  }
+
+  /* ── persistence ── */
+  function save() {
+    try {
+      localStorage.setItem(STORE, JSON.stringify({
+        lang: lang, cur: cur, income: $('income').value,
+        pn: $('pNeeds').value, pw: $('pWants').value, ps: $('pSavings').value,
+        goal: $('goal').value, saved: $('saved').value, rate: $('rate').value
+      }));
+    } catch (e) {}
+  }
+  function load() {
+    var raw = null;
+    try { raw = localStorage.getItem(STORE); } catch (e) {}
+    if (!raw) return null;
+    try { return JSON.parse(raw); } catch (e) { return null; }
+  }
+
+  /* ── language ── */
+  function applyLang(l) {
+    lang = langKey(l);
+    var d = L[lang];
+    locale = d.locale || 'en-US';
+    document.documentElement.lang = lang;
+    document.title = (lang === 'ko')
+      ? '2027 50/30/20 예산 계산기 — 무료 월 예산·저축 목표 계산'
+      : (lang === 'ja')
+        ? '2027 50/30/20 家計計算ツール — 無料の月予算・貯蓄目標シミュレーター'
+        : (lang === 'es')
+          ? 'Calculadora de presupuesto 50/30/20 2027 — gratis'
+          : (lang === 'fr')
+            ? 'Calculateur de budget 50/30/20 2027 — gratuit'
+            : (lang === 'de')
+              ? '50/30/20 Budgetrechner 2027 — kostenlos'
+              : (lang === 'pt')
+                ? 'Calculadora de orçamento 50/30/20 2027 — grátis'
+                : '2027 50/30/20 Budget Calculator — Free Monthly Budget & Savings Goal Planner';
+    var nodes = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < nodes.length; i++) {
+      var k = nodes[i].getAttribute('data-i18n');
+      var v = d[k] != null ? d[k] : L.en[k];
+      if (v != null) nodes[i].innerHTML = v;
+    }
+    $('lang').value = lang;
+    buildCurrencies();
+    render();
+  }
+
+  /* ── currency ── */
+  function buildCurrencies() {
+    var sel = $('currency');
+    var html = '';
+    for (var i = 0; i < CURRENCIES.length; i++) {
+      var c = CURRENCIES[i], sym = '';
+      try {
+        var parts = new Intl.NumberFormat(locale, { style: 'currency', currency: c, currencyDisplay: 'narrowSymbol' }).formatToParts(0);
+        for (var j = 0; j < parts.length; j++) if (parts[j].type === 'currency') sym = parts[j].value;
+      } catch (e) { sym = ''; }
+      html += '<option value="' + c + '">' + c + (sym ? ' · ' + sym : '') + '</option>';
+    }
+    sel.innerHTML = html;
+    sel.value = cur;
+    $('sym').textContent = symbol();
+    $('sym2').textContent = symbol();
+  }
+
+  function setCurrency(c, keepValues) {
+    cur = c;
+    if (!keepValues) {
+      var p = PRESET[c] || PRESET.USD;
+      if (!incomeTouched) { $('income').value = p[0]; }
+      if (!goalTouched) { $('goal').value = p[1]; }
+    }
+    $('sym').textContent = symbol();
+    $('sym2').textContent = symbol();
+    render();
+  }
+
+  /* ── ads ── */
+  function initAds() {
+    var preview = /[?&]ads=preview/.test(location.search);
+    var slots = [{ id: 'adTop', slot: ADS.top }, { id: 'adMid', slot: ADS.mid }, { id: 'adBottom', slot: ADS.bottom }];
+    if (!ADS.client) {
+      if (preview) for (var i = 0; i < slots.length; i++) { var el = $(slots[i].id); if (el) el.setAttribute('data-show', '1'); }
+      return;
+    }
+    var s = document.createElement('script');
+    s.async = true; s.crossOrigin = 'anonymous';
+    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(ADS.client);
+    document.head.appendChild(s);
+    for (var k = 0; k < slots.length; k++) {
+      (function (item) {
+        var box = $(item.id); if (!box) return;
+        box.setAttribute('data-show', '1');
+        box.innerHTML = '<ins class="adsbygoogle" style="display:block" data-ad-client="' + ADS.client +
+          '" data-ad-slot="' + item.slot + '" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+        try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+      })(slots[k]);
+    }
+  }
+
+  /* ── wiring ── */
+  function bind() {
+    var tangle = ['income', 'pNeeds', 'pWants', 'pSavings', 'goal', 'saved', 'rate'];
+    for (var i = 0; i < tangle.length; i++) {
+      (function (id) {
+        var el = $(id);
+        el.addEventListener('input', function () {
+          if (id === 'income') incomeTouched = true;
+          if (id === 'goal') goalTouched = true;
+          render();
+        });
+      })(tangle[i]);
+    }
+
+    $('lang').addEventListener('change', function () {
+      var l = this.value;
+      var wasTouched = incomeTouched || goalTouched;
+      /* when switching language, offer the matching currency only if the visitor never chose one */
+      if (!curTouched) {
+        var guess = { ko: 'KRW', ja: 'JPY', es: 'EUR', fr: 'EUR', de: 'EUR', pt: 'BRL', en: 'USD' }[l] || 'USD';
+        cur = guess;
+      }
+      applyLang(l);
+      if (!wasTouched) {
+        var p = PRESET[cur] || PRESET.USD;
+        $('income').value = p[0];
+        $('goal').value = p[1];
+        $('sym').textContent = symbol(); $('sym2').textContent = symbol();
+        render();
+      }
+    });
+
+    $('currency').addEventListener('change', function () { curTouched = true; setCurrency(this.value, false); });
+
+    $('resetSplit').addEventListener('click', function () {
+      $('pNeeds').value = 50; $('pWants').value = 30; $('pSavings').value = 20;
+      render();
+    });
+
+    $('copyBtn').addEventListener('click', function () {
+      var btn = this, old = t('copyBtn');
+      function done() { btn.textContent = t('copiedBtn'); setTimeout(function () { btn.textContent = t('copyBtn'); }, 1600); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lastSummary).then(done, function () { fallbackCopy(); });
+      } else { fallbackCopy(); }
+      function fallbackCopy() {
+        var ta = document.createElement('textarea');
+        ta.value = lastSummary; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) { alert(old); }
+        document.body.removeChild(ta);
+      }
+    });
+
+    $('printBtn').addEventListener('click', function () { render(); setTimeout(function () { window.print(); }, 60); });
+
+    $('resetBtn').addEventListener('click', function () {
+      incomeTouched = false; goalTouched = false; curTouched = false;
+      var p = PRESET[cur] || PRESET.USD;
+      $('income').value = p[0]; $('goal').value = p[1]; $('saved').value = 0; $('rate').value = 4;
+      $('pNeeds').value = 50; $('pWants').value = 30; $('pSavings').value = 20;
+      render();
+    });
+  }
+
+  /* ── boot ── */
+  function boot() {
+    var st = load();
+    var browserLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+    var startLang = L[browserLang] ? browserLang : 'en';
+
+    if (st) {
+      cur = st.cur && PRESET[st.cur] ? st.cur : 'USD';
+      startLang = L[st.lang] ? st.lang : startLang;
+      incomeTouched = true; goalTouched = true; curTouched = true;
+    } else {
+      cur = { ko: 'KRW', ja: 'JPY', es: 'EUR', fr: 'EUR', de: 'EUR', pt: 'BRL' }[startLang] || 'USD';
+    }
+
+    lang = startLang; locale = (L[lang] && L[lang].locale) || 'en-US';
+    buildCurrencies();
+
+    if (st) {
+      $('income').value = st.income != null ? st.income : $('income').value;
+      $('pNeeds').value = st.pn != null ? st.pn : 50;
+      $('pWants').value = st.pw != null ? st.pw : 30;
+      $('pSavings').value = st.ps != null ? st.ps : 20;
+      $('goal').value = st.goal != null ? st.goal : 0;
+      $('saved').value = st.saved != null ? st.saved : 0;
+      $('rate').value = st.rate != null ? st.rate : 4;
+    } else {
+      var p = PRESET[cur] || PRESET.USD;
+      $('income').value = p[0];
+      $('goal').value = p[1];
+      $('saved').value = 0;
+      $('rate').value = 4;
+    }
+
+    bind();
+    initAds();
+    applyLang(startLang);
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
+</body>
+</html>

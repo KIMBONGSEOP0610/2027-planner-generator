@@ -1,0 +1,1905 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proforma Invoice, Commercial Invoice &amp; Packing List Generator — Free (PI · CI · PL)</title>
+<meta name="description" content="Fill one item list and get a Proforma Invoice, Commercial Invoice and Packing List at once — HS codes, Incoterms, T/T or L/C terms, net/gross weight and CBM totals. Print or save as A4 PDF. Free, no signup.">
+<meta name="keywords" content="proforma invoice generator, commercial invoice template, packing list generator, PI CI PL, incoterms invoice, HS code invoice, export documents, freight CBM calculator">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f4f4ef">
+<meta name="google-adsense-account" content="ca-pub-1784227380756048">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1784227380756048" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://kimbongseop0610.github.io/2027-planner-generator/trade-docs-generator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RosyBloom Tools">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="PI · CI · Packing List Generator — three trade documents from one entry">
+<meta property="og:description" content="Proforma Invoice, Commercial Invoice and Packing List, generated together with HS codes, Incoterms, net/gross weight and CBM totals. A4 print or PDF. Free.">
+<meta property="og:image" content="https://kimbongseop0610.github.io/2027-planner-generator/trade-docs-generator/trade-docs-preview.png">
+<meta property="og:url" content="https://kimbongseop0610.github.io/2027-planner-generator/trade-docs-generator/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PI · CI · Packing List Generator — free">
+<meta name="twitter:description" content="One item list → Proforma Invoice + Commercial Invoice + Packing List, ready to print as A4 PDF.">
+<meta name="twitter:image" content="https://kimbongseop0610.github.io/2027-planner-generator/trade-docs-generator/trade-docs-preview.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "TradeDocs — Proforma Invoice, Commercial Invoice & Packing List Generator",
+  "url": "https://kimbongseop0610.github.io/2027-planner-generator/trade-docs-generator/",
+  "description": "Enter items, quantities, unit prices, HS codes, Incoterms, payment terms, carton weights and CBM once, and generate a Proforma Invoice, Commercial Invoice and Packing List together, ready to print on A4 or save as PDF. English, Korean and Chinese labels, USD/EUR/CNY/KRW.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": ["en", "ko", "zh"],
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "featureList": [
+    "Proforma Invoice, Commercial Invoice and Packing List generated together",
+    "HS codes, Incoterms (EXW/FOB/CFR/CIF/DAP/DDP) and payment terms (T/T, L/C)",
+    "Net weight, gross weight, carton count and CBM totals",
+    "Amount in words, bank details and company seal for the Pro tier",
+    "A4 print and PDF, English / Korean / Chinese labels, USD/EUR/CNY/KRW"
+  ],
+  "publisher": {"@type": "Organization", "name": "RosyBloom Studio", "url": "https://rosybloom01.gumroad.com/"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "RosyBloom Tools", "item": "https://kimbongseop0610.github.io/2027-planner-generator/"},
+    {"@type": "ListItem", "position": 2, "name": "Trade Documents Generator", "item": "https://kimbongseop0610.github.io/2027-planner-generator/trade-docs-generator/"}
+  ]
+}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6b57'/%3E%3Cpath d='M10 8h12v16l-6-3.4L10 24z' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linejoin='round'/%3E%3Cpath d='M13 13h6M13 17h6' stroke='%23fff' stroke-width='1.5' stroke-linecap='round' opacity='.8'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#1f221e;
+    --muted:#79807a;
+    --accent:#2f6b57;
+    --accent-soft:#8fb3a4;
+    --amber:#a8792a;
+    --danger:#9c4a34;
+    --line:#d7dbd3;
+    --hair:#e6e8e1;
+    --fill:#f7f8f4;
+    --paper:#fff;
+    --bg:#f4f4ef;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Times New Roman",serif;
+    --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+  a{color:inherit}
+  .wrap{width:min(1240px,100% - 32px);margin:0 auto}
+  .num{font-variant-numeric:tabular-nums}
+  .muted{color:var(--muted)}
+
+  /* header */
+  .site-head{border-bottom:1px solid var(--hair);background:rgba(244,244,239,.95);backdrop-filter:blur(6px);position:sticky;top:0;z-index:30}
+  .site-head .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
+  .brand{font-family:var(--serif);font-size:18.5px;letter-spacing:.01em;text-decoration:none;display:flex;align-items:baseline;gap:8px}
+  .brand small{font-family:var(--sans);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .head-right{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .head-link{font-size:12.5px;color:var(--muted);text-decoration:none;padding:6px 2px;white-space:nowrap}
+  .head-link:hover{color:var(--ink)}
+  .lang-seg{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+  .lang-seg button{font:inherit;font-size:11.5px;border:0;background:transparent;color:#5d635a;padding:6px 11px;cursor:pointer;line-height:1}
+  .lang-seg button[aria-pressed="true"]{background:var(--accent);color:#fff}
+  .btn{font:inherit;font-size:14px;cursor:pointer;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:10px 20px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.18s ease;line-height:1.2}
+  .btn:hover{background:#111;border-color:#111}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn.ghost:hover{background:#fff;border-color:var(--muted)}
+  .btn.accent{background:var(--accent);border-color:var(--accent)}
+  .btn.accent:hover{filter:brightness(.94)}
+  .btn.small{font-size:12.5px;padding:7px 13px}
+  .btn.tiny{font-size:11.5px;padding:5px 10px}
+  .btn[disabled]{opacity:.45;cursor:not-allowed}
+
+  /* hero */
+  .hero{padding:38px 0 14px;max-width:900px}
+  .eyebrow{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin:0 0 13px;display:flex;align-items:center;gap:9px}
+  .eyebrow::after{content:"";height:1px;width:42px;background:var(--line)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4.1vw,44px);line-height:1.1;letter-spacing:-.015em;margin:0 0 14px}
+  .lede{font-size:16.5px;color:#4c5049;margin:0;max-width:690px}
+  .hero-tags{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0;padding:0;list-style:none}
+  .hero-tags li{font-size:11.5px;color:var(--accent);background:#eaf1ec;border:1px solid #d5e3da;border-radius:999px;padding:4px 11px}
+
+  /* ads */
+  .ad-slot{display:none;margin:22px 0;text-align:center}
+  .ad-slot[data-show="1"]{display:block;border:1px dashed var(--line);border-radius:12px;background:#fafaf6;padding:16px;min-height:96px}
+  .ad-slot[data-show="1"]::before{content:attr(data-label);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#b3b7ac}
+
+  /* layout */
+  .tool{display:grid;grid-template-columns:390px minmax(0,1fr);gap:22px;align-items:start;padding:6px 0 30px}
+  .controls{background:#fff;border:1px solid var(--hair);border-radius:16px;padding:16px 16px 6px;position:sticky;top:72px;max-height:calc(100vh - 92px);overflow:auto}
+  .controls h3{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:500;display:flex;align-items:center;gap:8px}
+  .controls h3::after{content:"";flex:1;height:1px;background:var(--hair)}
+  .grp{margin:0 0 16px}
+  .fld{margin:0 0 8px}
+  .fld label{display:block;font-size:11px;color:#6b7169;margin:0 0 3px;letter-spacing:.01em}
+  .fld input,.fld select,.fld textarea{width:100%;font:inherit;font-size:13px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:#fdfdfb;color:var(--ink)}
+  .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(47,107,87,.10)}
+  .fld textarea{resize:vertical;min-height:56px;line-height:1.45}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .hint{font-size:11px;color:#8b918a;margin:6px 0 0;line-height:1.5}
+  .mini-h{font-size:11px;font-weight:600;color:#4c5049;margin:0 0 6px;display:flex;align-items:center;gap:6px}
+  .mini-h .lock{font-size:10px;color:var(--amber);border:1px solid #ecdcbb;background:#fdf7e9;border-radius:999px;padding:1px 6px;cursor:pointer}
+  .preset-bar{display:flex;gap:6px;align-items:center;margin:0 0 8px;flex-wrap:wrap}
+  .preset-bar select{flex:1;min-width:120px;font:inherit;font-size:12px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fdfdfb}
+  .preset-bar .btn{white-space:nowrap}
+
+  /* items */
+  .items-head{display:grid;grid-template-columns:1fr 58px 54px 54px;gap:5px;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;color:#9aa096;margin:0 0 4px;padding:0 2px}
+  .item{border:1px solid var(--hair);border-radius:10px;padding:8px 8px 6px;margin:0 0 8px;background:#fcfcfa;position:relative}
+  .item .del{position:absolute;top:6px;right:6px;border:0;background:transparent;color:#b9bdb5;font-size:15px;cursor:pointer;line-height:1;padding:2px 4px}
+  .item .del:hover{color:var(--danger)}
+  .item input{font-size:12.5px;padding:6px 7px}
+  .item .fld label{font-size:9.5px;letter-spacing:.05em;text-transform:uppercase;color:#9aa096;margin-bottom:2px}
+  .item .g5{display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr;gap:5px}
+  .totline{display:flex;justify-content:space-between;gap:8px;font-size:12px;padding:6px 2px;border-top:1px solid var(--hair)}
+  .totline b{font-variant-numeric:tabular-nums}
+  .totline.big{font-size:13.5px;border-top:1px solid var(--line);padding-top:8px;margin-top:2px}
+  .totline .k{color:#6b7169}
+
+  /* docs panel */
+  .docs{min-width:0}
+  .docs-head{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:0 0 12px}
+  .docs-head>div{min-width:0}
+  .docs-head h2{font-family:var(--serif);font-weight:400;font-size:23px;margin:0;letter-spacing:-.01em}
+  .docs-head p{margin:0;font-size:12.5px;color:var(--muted)}
+  .tabs{display:flex;gap:6px;margin:0 0 10px;flex-wrap:wrap}
+  .tabs button{font:inherit;font-size:12.5px;cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;color:#5d635a;display:inline-flex;align-items:center;gap:7px}
+  .tabs button[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+  .tabs button .dot{width:6px;height:6px;border-radius:50%;background:var(--accent-soft)}
+  .tabs button[aria-selected="true"] .dot{background:#9fd3bd}
+  .docs-bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 10px}
+  .docs-bar .spacer{flex:1}
+  .stage{background:#e9e9e2;border:1px solid var(--hair);border-radius:14px;padding:14px;overflow:hidden;position:relative}
+  .zoom{transform-origin:top left}
+  .zoom-inner{display:flex;gap:18px}
+  .doc-sheet{width:794px;min-height:1123px;background:#fff;box-shadow:0 6px 22px rgba(31,34,30,.13);padding:44px 46px 30px;font-family:"Helvetica Neue",Helvetica,Arial,"Noto Sans KR","Malgun Gothic",sans-serif;font-size:10.5px;line-height:1.45;color:#1a1c19;position:relative;display:none;flex:0 0 auto;word-break:normal}
+  .doc-sheet.active{display:block}
+  .doc-sheet.en{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+  .doc-sheet.zh{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC","WenQuanYi Zen Hei",sans-serif}
+  .doc-sheet table{width:100%;border-collapse:collapse}
+  .doc-sheet .d-title{font-size:19px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 2px;font-weight:700}
+  .doc-sheet .d-sub{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#6d736b;margin:0}
+  .doc-sheet .d-top{display:flex;justify-content:space-between;gap:20px;padding-bottom:12px;border-bottom:2px solid #1a1c19}
+  .doc-sheet .seller{font-size:11.5px;font-weight:700;margin:0 0 2px}
+  .doc-sheet .addr{font-size:9.5px;color:#3d413c;margin:0;line-height:1.5}
+  .doc-sheet .d-meta{width:auto;min-width:240px;font-size:9.5px}
+  .doc-sheet .d-meta td{padding:1.5px 0;vertical-align:top}
+  .doc-sheet .d-meta td:first-child{color:#6d736b;padding-right:10px;white-space:nowrap}
+  .doc-sheet .parties{display:flex;gap:22px;margin:12px 0 0}
+  .doc-sheet .party{flex:1;min-width:0}
+  .doc-sheet .p-label{font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:#6d736b;margin:0 0 3px}
+  .doc-sheet .p-name{font-size:11px;font-weight:700;margin:0 0 2px}
+  .doc-sheet .items{margin:14px 0 0}
+  .doc-sheet .items th{font-size:8.5px;letter-spacing:.06em;text-transform:uppercase;color:#4c514a;text-align:left;border-top:1px solid #1a1c19;border-bottom:1px solid #1a1c19;padding:5px 4px;font-weight:600}
+  .doc-sheet .items td{border-bottom:1px solid #dfe1da;padding:5px 4px;vertical-align:top;font-size:10px}
+  .doc-sheet .items td.r,.doc-sheet .items th.r{text-align:right;font-variant-numeric:tabular-nums}
+  .doc-sheet .items td.c,.doc-sheet .items th.c{text-align:center}
+  .doc-sheet .items tbody tr:nth-child(even) td{background:#fbfbf7}
+  .doc-sheet .items tr.total td{border-top:1px solid #1a1c19;border-bottom:0;font-weight:700;background:#fff;padding-top:6px}
+  .doc-sheet .sums{margin:10px 0 0;display:flex;justify-content:flex-end}
+  .doc-sheet .sums table{width:auto;min-width:290px;font-size:10px}
+  .doc-sheet .sums td{padding:2.5px 0}
+  .doc-sheet .sums td:first-child{color:#4c514a;padding-right:20px}
+  .doc-sheet .sums td:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .doc-sheet .sums tr.grand td{border-top:1px solid #1a1c19;font-weight:700;font-size:11.5px;padding-top:6px}
+  .doc-sheet .words{margin:10px 0 0;font-size:9.5px;padding:7px 9px;background:#f5f6f1;border-left:2px solid #2f6b57}
+  .doc-sheet .words b{letter-spacing:.04em}
+  .doc-sheet .blocks{display:flex;gap:18px;margin:14px 0 0}
+  .doc-sheet .blk{flex:1;min-width:0;font-size:9.5px}
+  .doc-sheet .blk .p-label{margin-bottom:4px}
+  .doc-sheet .blk p{margin:0;line-height:1.55;white-space:pre-wrap}
+  .doc-sheet .decl{margin:12px 0 0;font-size:9px;color:#3d413c;line-height:1.5}
+  .doc-sheet .sign{display:flex;justify-content:space-between;gap:20px;margin:20px 0 0;align-items:flex-end}
+  .doc-sheet .sign .who{font-size:9.5px}
+  .doc-sheet .sign .line{width:210px;border-top:1px solid #1a1c19;padding-top:4px;font-size:8.5px;color:#6d736b;text-align:center}
+  .doc-sheet .seal{max-height:84px;max-width:150px;object-fit:contain;display:block;margin:0 0 4px}
+  .doc-sheet .wm{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-size:7.5px;color:#a7aca2;letter-spacing:.06em}
+  .doc-sheet .pgnum{position:absolute;right:46px;bottom:14px;font-size:8px;color:#a7aca2}
+  .doc-sheet .pl-summary{display:flex;gap:10px;margin:12px 0 0}
+  .doc-sheet .pl-summary div{flex:1;border:1px solid #dfe1da;border-radius:4px;padding:6px 8px}
+  .doc-sheet .pl-summary .k{font-size:8px;letter-spacing:.1em;text-transform:uppercase;color:#6d736b;display:block}
+  .doc-sheet .pl-summary .v{font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums}
+
+  /* pro */
+  .pro-sec{padding:34px 0 10px;border-top:1px solid var(--hair);margin-top:20px}
+  .sec-head{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin:0 0 16px}
+  .sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(21px,2.4vw,27px);margin:0;letter-spacing:-.01em}
+  .sec-head p{margin:0;font-size:13.5px;color:var(--muted);max-width:620px}
+  .sec-num{font-size:10.5px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;white-space:nowrap;display:inline-block}
+  .pro-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .pro-card{background:#fff;border:1px solid var(--hair);border-radius:16px;padding:20px}
+  .pro-card.feature{background:linear-gradient(180deg,#fbfdfa,#fff);border-color:#cfe0d6}
+  .price-line{display:flex;align-items:baseline;gap:7px;margin:0 0 6px}
+  .price-line .p{font-family:var(--serif);font-size:32px;letter-spacing:-.02em}
+  .price-line .per{font-size:12px;color:var(--muted)}
+  .pro-list{list-style:none;margin:12px 0 16px;padding:0;font-size:12.5px}
+  .pro-list li{display:flex;gap:8px;padding:4px 0;align-items:flex-start}
+  .pro-list .ck{color:var(--accent);font-weight:700}
+  .pro-list li.free{color:var(--muted);font-size:11.5px;border-top:1px solid var(--hair);margin-top:6px;padding-top:8px}
+  .pro-list li.free .ck{color:var(--muted)}
+  .lic-inline{display:flex;gap:6px}
+  .lic-inline input{flex:1;min-width:0;font:inherit;font-size:12.5px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fdfdfb}
+  .lic-status{display:none;font-size:12px;margin-top:8px;padding:8px 10px;border-radius:8px;line-height:1.5}
+  .lic-status.show{display:block}
+  .lic-status.ok{background:#eaf4ee;color:#22503f;border:1px solid #cfe4d8}
+  .lic-status.err{background:#fbeeea;color:#7d3a26;border:1px solid #f0d6cd}
+  .lic-status.info{background:#f2f3ee;color:#4c514a;border:1px solid var(--hair)}
+
+  /* footer */
+  .site-foot{border-top:1px solid var(--hair);margin-top:20px;padding:22px 0 40px;font-size:12px;color:var(--muted)}
+  .site-foot .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}
+  .foot-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+  .foot-links a{color:#5d635a;text-decoration:none}
+  .foot-links a:hover{color:var(--ink)}
+  .site-foot .spacer{max-width:430px;line-height:1.6}
+
+  /* modal */
+  .modal{position:fixed;inset:0;background:rgba(24,26,23,.5);display:none;align-items:center;justify-content:center;padding:18px;z-index:100}
+  .modal.open{display:flex}
+  .modal-card{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:24px;position:relative;max-height:90vh;overflow:auto}
+  .modal-card h3{font-family:var(--serif);font-weight:400;font-size:22px;margin:0 0 8px}
+  .modal-card p{font-size:12.5px;color:#5d635a;margin:0 0 14px;line-height:1.6}
+  .modal-close{position:absolute;top:10px;right:12px;border:0;background:transparent;font-size:22px;line-height:1;color:#b3b7ac;cursor:pointer}
+  .modal-foot{display:flex;gap:8px;margin-top:14px}
+  .badge-pro{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid #cfe0d6;background:#eef5f0;border-radius:999px;padding:3px 9px}
+  .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:#1f221e;color:#fff;font-size:13px;padding:10px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:200;max-width:calc(100% - 32px);text-align:center}
+  .toast.show{opacity:1}
+
+  @media (max-width:1080px){
+    .tool{grid-template-columns:1fr}
+    .controls{position:static;max-height:none;order:2}
+    .docs{order:1}
+    .pro-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:520px){
+    .wrap{width:calc(100% - 22px)}
+    .hero{padding:24px 0 8px}
+    .stage{padding:8px;border-radius:10px}
+    .doc-sheet{padding:30px 26px 24px}
+  }
+
+  /* print */
+  @page{size:A4;margin:0}
+  @media print{
+    html,body{background:#fff}
+    .site-head,.hero,.ad-slot,.controls,.docs-head,.tabs,.docs-bar,.pro-sec,.site-foot,.toast,.modal{display:none!important}
+    .wrap{width:auto;margin:0}
+    .tool{display:block;padding:0}
+    .stage{background:#fff;border:0;border-radius:0;padding:0;overflow:visible}
+    .zoom{transform:none!important;width:auto!important}
+    .zoom-inner{display:block;gap:0}
+    .doc-sheet{display:none;box-shadow:none;width:210mm;min-height:296mm;padding:16mm 16mm 12mm;margin:0;page-break-after:always;break-after:page}
+    body.print-all .doc-sheet{display:block}
+    body.print-one .doc-sheet.active{display:block}
+    .stage{height:auto!important}
+  }
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../">RosyBloom <small>TradeDocs</small></a>
+    <nav class="head-right">
+      <a class="head-link" href="../" data-i18n="nav.tools">All tools</a>
+      <a class="head-link" href="#how" data-i18n="nav.how">How it works</a>
+      <a class="head-link" href="#pro" data-i18n="nav.pro">Pro</a>
+      <div class="lang-seg" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+        <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow" data-i18n="hero.eyebrow">Free · no signup · runs in your browser</p>
+    <h1 data-i18n="hero.h1">One entry. Three trade documents.</h1>
+    <p class="lede" data-i18n="hero.lede">Enter the items, unit prices, HS codes, Incoterms and packing details once — the Proforma Invoice, Commercial Invoice and Packing List are built together, with weights, CBM and amount in words already reconciled. Print on A4 or save as PDF.</p>
+    <ul class="hero-tags">
+      <li>Proforma Invoice</li>
+      <li>Commercial Invoice</li>
+      <li>Packing List</li>
+      <li data-i18n="hero.tag4">A4 print / PDF</li>
+      <li data-i18n="hero.tag5">EN · 한국어 · 中文</li>
+      <li>USD · EUR · CNY · KRW</li>
+    </ul>
+  </section>
+
+  <div class="ad-slot" data-slot="top" data-label="Advertisement"></div>
+
+  <div class="tool">
+    <aside class="controls" aria-label="Document inputs">
+      <div class="grp">
+        <h3 data-i18n="c.presets">Saved presets</h3>
+        <div class="preset-bar">
+          <select id="presetSel" aria-label="Saved presets"><option value="" data-i18n="c.presetNone">— none —</option></select>
+          <button class="btn small ghost" type="button" id="presetSave" data-i18n="c.save">Save</button>
+          <button class="btn small ghost" type="button" id="presetDel" data-i18n="c.delete">Delete</button>
+        </div>
+        <p class="hint" id="presetHint"></p>
+      </div>
+
+      <div class="grp">
+        <h3 data-i18n="c.terms">1 · Currency &amp; trade terms</h3>
+        <div class="row2">
+          <div class="fld">
+            <label for="cur" data-i18n="c.currency">Currency</label>
+            <select id="cur">
+              <option value="USD">USD — US Dollar</option>
+              <option value="EUR">EUR — Euro</option>
+              <option value="CNY">CNY — Chinese Yuan</option>
+              <option value="KRW">KRW — Korean Won</option>
+            </select>
+          </div>
+          <div class="fld">
+            <label for="incoterm" data-i18n="c.incoterm">Incoterms 2020</label>
+            <select id="incoterm">
+              <option value="EXW">EXW</option>
+              <option value="FOB">FOB</option>
+              <option value="CFR">CFR</option>
+              <option value="CIF" selected>CIF</option>
+              <option value="DAP">DAP</option>
+              <option value="DDP">DDP</option>
+            </select>
+          </div>
+        </div>
+        <div class="fld">
+          <label for="incoplace" data-i18n="c.incoplace">Named place (port / city)</label>
+          <input id="incoplace" type="text" value="Hamburg, Germany" spellcheck="false">
+        </div>
+        <div class="fld">
+          <label for="payterms" data-i18n="c.payment">Payment terms</label>
+          <select id="payterms">
+            <option value="tt30" data-i18n="pay.tt30">T/T 30% deposit, 70% before shipment</option>
+            <option value="tt100" data-i18n="pay.tt100">T/T 100% in advance</option>
+            <option value="lc" data-i18n="pay.lc">Irrevocable L/C at sight</option>
+            <option value="lc60" data-i18n="pay.lc60">Irrevocable L/C 60 days</option>
+            <option value="dp" data-i18n="pay.dp">D/P at sight</option>
+            <option value="net30" data-i18n="pay.net30">Net 30 days after B/L date</option>
+          </select>
+        </div>
+        <div class="row2">
+          <div class="fld">
+            <label for="origin" data-i18n="c.origin">Country of origin</label>
+            <input id="origin" type="text" value="China" spellcheck="false">
+          </div>
+          <div class="fld">
+            <label for="vessel" data-i18n="c.vessel">Vessel / flight</label>
+            <input id="vessel" type="text" value="COSCO SHIPPING ARIES / 024E" spellcheck="false">
+          </div>
+        </div>
+        <div class="row2">
+          <div class="fld">
+            <label for="pol" data-i18n="c.pol">Port of loading</label>
+            <input id="pol" type="text" value="Ningbo, China" spellcheck="false">
+          </div>
+          <div class="fld">
+            <label for="pod" data-i18n="c.pod">Port of discharge</label>
+            <input id="pod" type="text" value="Hamburg, Germany" spellcheck="false">
+          </div>
+        </div>
+        <div class="fld">
+          <label for="marks" data-i18n="c.marks">Shipping marks</label>
+          <textarea id="marks" rows="3" spellcheck="false">N/H GMBH
+PO-8842
+HAMBURG
+C/NO. 1-67
+MADE IN CHINA</textarea>
+        </div>
+      </div>
+
+      <div class="grp">
+        <h3 data-i18n="c.exporter">2 · Exporter (seller)</h3>
+        <div class="fld">
+          <label for="expName" data-i18n="c.company">Company</label>
+          <input id="expName" type="text" value="RosyBloom Trading Co., Ltd." spellcheck="false">
+        </div>
+        <div class="fld">
+          <label for="expAddr" data-i18n="c.address">Address</label>
+          <textarea id="expAddr" rows="2" spellcheck="false">1 Example-ro, Jung-gu, Seoul 04524, Korea</textarea>
+        </div>
+        <div class="row2">
+          <div class="fld">
+            <label for="expTel" data-i18n="c.tel">Tel</label>
+            <input id="expTel" type="text" value="+82 31 000 0000" spellcheck="false">
+          </div>
+          <div class="fld">
+            <label for="expEmail" data-i18n="c.email">Email</label>
+            <input id="expEmail" type="text" value="sales@example.com" spellcheck="false">
+          </div>
+        </div>
+        <div class="fld">
+          <label for="expTax" data-i18n="c.tax">Business / tax no.</label>
+          <input id="expTax" type="text" value="123-45-67890" spellcheck="false">
+        </div>
+        <div class="fld">
+          <label for="expBankName" data-i18n="c.bank">Bank (shown on the PI)</label>
+          <input id="expBankName" type="text" value="Shinhan Bank, Seoul, Korea" spellcheck="false">
+        </div>
+        <div class="row2">
+          <div class="fld">
+            <label for="expBankAcct" data-i18n="c.account">Account no.</label>
+            <input id="expBankAcct" type="text" value="110-000-000000" spellcheck="false">
+          </div>
+          <div class="fld">
+            <label for="expBankSwift">SWIFT</label>
+            <input id="expBankSwift" type="text" value="SHBKKRSE" spellcheck="false">
+          </div>
+        </div>
+      </div>
+
+      <div class="grp">
+        <h3 data-i18n="c.importer">3 · Importer (buyer)</h3>
+        <div class="fld">
+          <label for="impName" data-i18n="c.company">Company</label>
+          <input id="impName" type="text" value="Nordlicht Handels GmbH" spellcheck="false">
+        </div>
+        <div class="fld">
+          <label for="impAddr" data-i18n="c.address">Address</label>
+          <textarea id="impAddr" rows="2" spellcheck="false">Hafenstrasse 12, 20359 Hamburg, Germany</textarea>
+        </div>
+        <div class="row2">
+          <div class="fld">
+            <label for="impTel" data-i18n="c.tel">Tel</label>
+            <input id="impTel" type="text" value="+49 40 000 0000" spellcheck="false">
+          </div>
+          <div class="fld">
+            <label for="impEmail" data-i18n="c.email">Email</label>
+            <input id="impEmail" type="text" value="purchasing@example.de" spellcheck="false">
+          </div>
+        </div>
+        <div class="fld">
+          <label for="impTax" data-i18n="c.vat">VAT / tax ID</label>
+          <input id="impTax" type="text" value="DE123456789" spellcheck="false">
+        </div>
+      </div>
+
+      <div class="grp">
+        <h3 data-i18n="c.numbers">4 · Document numbers</h3>
+        <div class="row2">
+          <div class="fld">
+            <label for="piNo">PI No.</label>
+            <input id="piNo" type="text" value="PI-2026-012" spellcheck="false">
+          </div>
+          <div class="fld">
+            <label for="ciNo">CI No.</label>
+            <input id="ciNo" type="text" value="CI-2026-012" spellcheck="false">
+          </div>
+        </div>
+        <div class="row2">
+          <div class="fld">
+            <label for="plNo">PL No.</label>
+            <input id="plNo" type="text" value="PL-2026-012" spellcheck="false">
+          </div>
+          <div class="fld">
+            <label for="refNo" data-i18n="c.ref">Buyer PO / reference</label>
+            <input id="refNo" type="text" value="PO-8842" spellcheck="false">
+          </div>
+        </div>
+        <div class="row2">
+          <div class="fld">
+            <label for="issueDate" data-i18n="c.issue">Issue date</label>
+            <input id="issueDate" type="date" value="2026-12-15">
+          </div>
+          <div class="fld">
+            <label for="validUntil" data-i18n="c.validity">Valid until (PI)</label>
+            <input id="validUntil" type="date" value="2026-12-29">
+          </div>
+        </div>
+      </div>
+
+      <div class="grp">
+        <h3 data-i18n="c.items">5 · Items &amp; packing</h3>
+        <div class="mini-h">
+          <span data-i18n="c.itemsCsv">CSV import / export</span>
+          <span class="lock" id="csvLock" data-open-modal data-i18n="c.pro">Pro</span>
+        </div>
+        <div class="preset-bar" style="margin-bottom:8px">
+          <button class="btn tiny ghost" type="button" id="csvExport" data-i18n="c.csvExport">Export items CSV</button>
+          <button class="btn tiny ghost" type="button" id="csvImportOpen" data-i18n="c.csvImport">Import CSV</button>
+        </div>
+        <input type="file" id="csvFile" accept=".csv,text/csv" style="display:none">
+        <div id="csvImportBox" style="display:none;margin-bottom:10px">
+          <div class="fld">
+            <label for="csvPaste" data-i18n="c.csvPaste">Paste CSV (description, hs, qty, price, cartons, nw, gw, cbm)</label>
+            <textarea id="csvPaste" rows="3" spellcheck="false" placeholder="Men's T-shirt,6109.10,1200,3.20,40,12,13,0.06"></textarea>
+          </div>
+          <div class="preset-bar">
+            <button class="btn tiny" type="button" id="csvImportBtn" data-i18n="c.csvApply">Apply CSV</button>
+            <button class="btn tiny ghost" type="button" id="csvImportClose" data-i18n="c.cancel">Cancel</button>
+          </div>
+        </div>
+        <div id="items"></div>
+        <button class="btn small ghost" type="button" id="addItem" style="width:100%;margin:2px 0 10px" data-i18n="c.addItem">+ Add item</button>
+        <div class="totline"><span class="k" data-i18n="c.totalQty">Total quantity</span><b id="tQty">0</b></div>
+        <div class="totline"><span class="k" data-i18n="c.totalCartons">Cartons</span><b id="tCartons">0</b></div>
+        <div class="totline"><span class="k" data-i18n="c.totalNw">Net weight</span><b id="tNw">0 kg</b></div>
+        <div class="totline"><span class="k" data-i18n="c.totalGw">Gross weight</span><b id="tGw">0 kg</b></div>
+        <div class="totline"><span class="k" data-i18n="c.totalCbm">CBM</span><b id="tCbm">0</b></div>
+        <div class="totline"><span class="k" data-i18n="c.subtotal">Goods subtotal</span><b id="tSub">0</b></div>
+        <div class="totline big"><span class="k" data-i18n="c.total">Invoice total</span><b id="tTotal">0</b></div>
+      </div>
+
+      <div class="grp">
+        <h3 data-i18n="c.charges">6 · Freight &amp; insurance</h3>
+        <div class="row2">
+          <div class="fld">
+            <label for="freight" data-i18n="c.freight">Freight</label>
+            <input id="freight" type="number" step="0.01" min="0" value="480">
+          </div>
+          <div class="fld">
+            <label for="insurance" data-i18n="c.insurance">Insurance</label>
+            <input id="insurance" type="number" step="0.01" min="0" value="62">
+          </div>
+        </div>
+        <p class="hint" id="chargeHint"></p>
+      </div>
+
+      <div class="grp">
+        <h3 data-i18n="c.branding">7 · Seal / signature</h3>
+        <p class="hint" id="sealHint" style="margin:0 0 8px"></p>
+        <img id="sealImg" alt="" style="display:none;max-height:70px;max-width:150px;margin:0 0 8px">
+        <div class="preset-bar">
+          <button class="btn tiny ghost" type="button" id="sealPick" data-i18n="c.uploadSeal">Upload PNG / JPG</button>
+          <button class="btn tiny ghost" type="button" id="sealClear" data-i18n="c.removeSeal" style="display:none">Remove</button>
+        </div>
+        <input type="file" id="sealFile" accept="image/png,image/jpeg" style="display:none">
+      </div>
+    </aside>
+
+    <section class="docs" aria-label="Document preview">
+      <div class="docs-head">
+        <div>
+          <span class="sec-num" data-i18n="d.preview">Preview</span>
+          <h2 data-i18n="d.previewH">Your three documents</h2>
+        </div>
+        <p data-i18n="d.previewP">They update as you type. Each sheet prints on one A4 page.</p>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button type="button" role="tab" aria-selected="true" data-doc="pi"><span class="dot"></span>Proforma Invoice</button>
+        <button type="button" role="tab" aria-selected="false" data-doc="ci"><span class="dot"></span>Commercial Invoice</button>
+        <button type="button" role="tab" aria-selected="false" data-doc="pl"><span class="dot"></span>Packing List</button>
+      </div>
+
+      <div class="docs-bar">
+        <button class="btn small accent" type="button" id="printOne" data-i18n="d.print">Print / save PDF</button>
+        <button class="btn small ghost" type="button" id="printAll" data-i18n="d.printAll">Print all 3</button>
+        <span class="spacer"></span>
+        <span class="badge-pro" id="docBadge" style="display:none">Pro · no watermark</span>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="zoom" id="zoom">
+          <div class="zoom-inner" id="sheets"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="ad-slot" data-slot="mid" data-label="Advertisement"></div>
+  <section class="pro-sec" id="how" style="border-top:1px solid var(--hair);margin-top:8px">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num" data-i18n="how.num">How it works</span>
+        <h2 data-i18n="how.h">One item list, three documents, no re-typing</h2>
+      </div>
+      <p data-i18n="how.p">The same figures feed all three sheets, so the quantity on the invoice always equals the quantity on the packing list, and the weights add up on their own.</p>
+    </div>
+    <div class="pro-grid" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+      <div class="pro-card">
+        <h3 style="font-size:12.5px;margin:0 0 6px">Proforma Invoice</h3>
+        <p style="font-size:12.5px;color:#5d635a;margin:0;line-height:1.6" data-i18n="how.c1">The offer before the order: items, unit price, Incoterms, payment terms, validity date, bank details and the total in words — what the buyer signs off on.</p>
+      </div>
+      <div class="pro-card">
+        <h3 style="font-size:12.5px;margin:0 0 6px">Commercial Invoice</h3>
+        <p style="font-size:12.5px;color:#5d635a;margin:0;line-height:1.6" data-i18n="how.c2">The customs and payment document: invoice number, HS codes, country of origin, vessel, ports, weight summary and the declaration line.</p>
+      </div>
+      <div class="pro-card">
+        <h3 style="font-size:12.5px;margin:0 0 6px">Packing List</h3>
+        <p style="font-size:12.5px;color:#5d635a;margin:0;line-height:1.6" data-i18n="how.c3">What the forwarder and the warehouse read: cartons, pieces per carton, net and gross weight per carton, CBM per carton and the totals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pro-sec" id="pro">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Pro</span>
+        <h2 data-i18n="pro.h">Free is complete. Pro is for people who send these every week.</h2>
+      </div>
+      <p data-i18n="pro.p">Every document, all three languages and PDF printing stay free. Pro removes the watermark, puts your seal on the sheet and keeps your clients and item lists.</p>
+    </div>
+
+    <div class="pro-grid">
+      <div class="pro-card feature">
+        <div class="price-line"><span class="p">US$9</span><span class="per" data-i18n="pro.per">/ month · cancel anytime</span></div>
+        <p class="muted" style="font-size:12.5px;margin:0 0 4px" data-i18n="pro.sub">Gumroad membership · one license key unlocks this browser</p>
+        <ul class="pro-list">
+          <li><span class="ck">✓</span><span data-i18n="pro.f1">No watermark on any of the three documents</span></li>
+          <li><span class="ck">✓</span><span data-i18n="pro.f2">Upload your company seal / signature image onto the sheet</span></li>
+          <li><span class="ck">✓</span><span data-i18n="pro.f3">Unlimited exporter / importer presets</span></li>
+          <li><span class="ck">✓</span><span data-i18n="pro.f4">Item CSV import and export (fill 100 lines at once)</span></li>
+          <li class="free"><span class="ck">·</span><span data-i18n="pro.free">Free: all 3 documents, PDF print, 1 saved preset, small footer watermark</span></li>
+        </ul>
+        <a class="btn accent" id="buyBtn" href="https://rosybloom01.gumroad.com/l/trade-docs-pro" target="_blank" rel="noopener" data-i18n="pro.buy">Subscribe on Gumroad</a>
+        <p class="hint" style="margin-top:9px" data-i18n="pro.after">After paying, paste the license key from the receipt below — Pro turns on in this browser.</p>
+      </div>
+
+      <div class="pro-card">
+        <h3 style="font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:500" data-i18n="pro.licH">License activation</h3>
+        <p style="font-size:12.5px;color:#5d635a;margin:0 0 10px;line-height:1.6" data-i18n="pro.licP">Your key is in the Gumroad receipt email. Verification runs here in your browser against the official Gumroad API (api.gumroad.com/v2/licenses/verify).</p>
+        <div class="lic-inline">
+          <input id="licKey" type="text" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" spellcheck="false" autocomplete="off">
+          <button class="btn small" type="button" id="licBtn" data-i18n="pro.activate">Activate</button>
+        </div>
+        <div class="lic-status" id="licStatus"></div>
+        <button class="btn ghost small" type="button" id="licOff" style="margin-top:10px;display:none" data-i18n="pro.off">Deactivate on this browser</button>
+        <p class="hint" style="margin-top:12px" data-i18n="pro.licNote">The key is stored only in this browser and never sent anywhere except the Gumroad API. Switching machines just means entering the same key again.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="ad-slot" data-slot="foot" data-label="Advertisement" style="margin:0 auto 10px;width:min(1240px,100% - 32px)"></div>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <div><b style="color:var(--ink)">RosyBloom Tools</b> — trade &amp; sourcing documents</div>
+      <div class="foot-links">
+        <a href="../" data-i18n="foot.planner">2027 planner generator</a>
+        <a href="../budget-calculator/" data-i18n="foot.budget">50/30/20 budget calculator</a>
+        <a href="../1688-margin-pro/">1688 margin calculator</a>
+        <a href="../alibaba-fba-calculator/">Alibaba &amp; FBA landed cost</a>
+        <a href="https://rosybloom01.gumroad.com/" target="_blank" rel="noopener">Gumroad</a>
+        <a href="https://kimbongseop0610.github.io/" data-i18n="foot.hub">All free tools</a>
+      </div>
+      <div class="foot-links">
+        <a href="https://kimbongseop0610.github.io/privacy/" data-i18n="foot.privacy">Privacy policy</a>
+        <a href="https://kimbongseop0610.github.io/about/" data-i18n="foot.about">About</a>
+      </div>
+    </div>
+    <div class="spacer">
+      <div data-i18n="foot.note">These are working documents, not legal or customs advice. Duty rates, HS classifications and Incoterms obligations depend on the product, the destination and the contract — check them with your broker.</div>
+      <div style="margin-top:4px" data-i18n="foot.local">Everything you type stays in this browser (localStorage). Nothing is uploaded.</div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="licModal" role="dialog" aria-modal="true" aria-labelledby="licModalTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" data-close-modal aria-label="Close">×</button>
+    <h3 id="licModalTitle" data-i18n="m.h">Pro license</h3>
+    <p data-i18n="m.p">US$9/month unlocks watermark-free documents, your seal image, unlimited client presets and item CSV import/export. Already subscribed? Paste the license key from your receipt.</p>
+    <div class="lic-inline">
+      <input id="licKey2" type="text" placeholder="License key" spellcheck="false" autocomplete="off">
+      <button class="btn small" type="button" id="licBtn2" data-i18n="pro.activate">Activate</button>
+    </div>
+    <div class="lic-status" id="licStatus2"></div>
+    <div class="modal-foot">
+      <a class="btn accent" href="https://rosybloom01.gumroad.com/l/trade-docs-pro" target="_blank" rel="noopener" data-i18n="pro.buy">Subscribe on Gumroad</a>
+      <button class="btn ghost" type="button" data-close-modal data-i18n="m.close">Close</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script id="core">
+/*==CORE-START==*/
+var TD = {};
+(function (NS) {
+  'use strict';
+
+  var CUR = {
+    USD: { sym: '$', dec: 2, code: 'USD', words: 'US Dollars', sub: 'Cents' },
+    EUR: { sym: '\u20ac', dec: 2, code: 'EUR', words: 'Euros', sub: 'Cents' },
+    CNY: { sym: '\u00a5', dec: 2, code: 'CNY', words: 'Chinese Yuan', sub: 'Fen' },
+    KRW: { sym: '\u20a9', dec: 0, code: 'KRW', words: 'Korean Won', sub: '' }
+  };
+  NS.CUR = CUR;
+
+  function num(v) {
+    if (v === null || v === undefined) return 0;
+    var n = parseFloat(String(v).replace(/[^0-9.\-]/g, ''));
+    return isFinite(n) ? n : 0;
+  }
+  NS.num = num;
+
+  function r2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
+  function r3(x) { return Math.round((x + Number.EPSILON) * 1000) / 1000; }
+  NS.r2 = r2;
+
+  /* ---- money formatting ---- */
+  NS.money = function (v, curCode) {
+    var c = CUR[curCode] || CUR.USD;
+    var n = num(v);
+    var s = Math.abs(n).toFixed(c.dec).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return (n < 0 ? '-' : '') + c.sym + s;
+  };
+  NS.plain = function (v, curCode) {
+    var c = CUR[curCode] || CUR.USD;
+    return num(v).toFixed(c.dec).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  };
+  NS.qtyFmt = function (v) {
+    var n = num(v);
+    return (Math.round(n * 100) / 100).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  };
+  NS.wFmt = function (v, dec) {
+    var d = dec === undefined ? 2 : dec;
+    return num(v).toFixed(d).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  };
+
+  /* ---- which charges the incoterm folds into the invoice total ---- */
+  var FREIGHT_IN = { CFR: 1, CIF: 1, CPT: 1, CIP: 1, DAP: 1, DDP: 1 };
+  var INSURANCE_IN = { CIF: 1, CIP: 1 };
+  NS.chargeIncluded = function (incoterm) {
+    var t = String(incoterm || 'FOB').toUpperCase();
+    return { freight: !!FREIGHT_IN[t], insurance: !!INSURANCE_IN[t] };
+  };
+
+  /* ---- document math (single source for all three sheets) ---- */
+  NS.compute = function (raw) {
+    var items = (raw && raw.items) || [];
+    var charge = (raw && raw.charges) || {};
+    var inc = NS.chargeIncluded(raw && raw.incoterm);
+    var out = {
+      lines: [], qty: 0, cartons: 0, nw: 0, gw: 0, cbm: 0,
+      subtotal: 0, freight: 0, insurance: 0, total: 0
+    };
+    for (var i = 0; i < items.length; i++) {
+      var it = items[i] || {};
+      var qty = num(it.qty);
+      var price = num(it.price);
+      var cartons = num(it.cartons);
+      var amount = r2(qty * price);
+      var nw = r3(cartons * num(it.nw));
+      var gw = r3(cartons * num(it.gw));
+      var cbm = r3(cartons * num(it.cbm));
+      out.lines.push({
+        desc: String(it.desc || ''), hs: String(it.hs || ''), unit: String(it.unit || 'PCS'),
+        qty: qty, price: price, amount: amount, cartons: cartons,
+        nwCtn: num(it.nw), gwCtn: num(it.gw), cbmCtn: num(it.cbm),
+        nw: nw, gw: gw, cbm: cbm,
+        perCtn: cartons > 0 ? qty / cartons : 0
+      });
+      out.qty += qty;
+      out.cartons += cartons;
+      out.nw += nw;
+      out.gw += gw;
+      out.cbm += cbm;
+      out.subtotal += amount;
+    }
+    out.subtotal = r2(out.subtotal);
+    out.freight = inc.freight ? r2(num(charge.freight)) : 0;
+    out.insurance = inc.insurance ? r2(num(charge.insurance)) : 0;
+    out.total = r2(out.subtotal + out.freight + out.insurance);
+    out.nw = r3(out.nw);
+    out.gw = r3(out.gw);
+    out.cbm = r3(out.cbm);
+    out.freightIncluded = inc.freight;
+    out.insuranceIncluded = inc.insurance;
+    return out;
+  };
+
+  /* ---- amount in words ---- */
+  var ONES = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten',
+    'Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen', 'Nineteen'];
+  var TENS = ['', '', 'Twenty', 'Thirty', 'Forty', 'Fifty', 'Sixty', 'Seventy', 'Eighty', 'Ninety'];
+
+  function below1000(n) {
+    var s = '', h = Math.floor(n / 100), rest = n % 100;
+    if (h) s += ONES[h] + ' Hundred';
+    if (rest) {
+      if (s) s += ' ';
+      if (rest < 20) s += ONES[rest];
+      else {
+        s += TENS[Math.floor(rest / 10)];
+        if (rest % 10) s += '-' + ONES[rest % 10];
+      }
+    }
+    return s;
+  }
+
+  function intWords(n) {
+    if (n === 0) return 'Zero';
+    var groups = [];
+    var scales = ['', 'Thousand', 'Million', 'Billion', 'Trillion'];
+    var i = 0;
+    while (n > 0) {
+      var part = n % 1000;
+      if (part) {
+        var chunk = below1000(part) + (scales[i] ? ' ' + scales[i] : '');
+        groups.unshift(chunk);
+      }
+      n = Math.floor(n / 1000);
+      i++;
+    }
+    return groups.join(' ');
+  }
+  NS.intWords = intWords;
+
+  NS.amountInWords = function (value, curCode, lang) {
+    var c = CUR[curCode] || CUR.USD;
+    var n = Math.abs(num(value));
+    var whole = Math.floor(n);
+    var frac = Math.round((n - whole) * Math.pow(10, c.dec));
+    var fmtInt = intWords(whole);
+    if (c.dec === 0) {
+      return { cur: c.words, text: fmtInt, frac: '' };
+    }
+    var fracStr = String(frac);
+    while (fracStr.length < c.dec) fracStr = '0' + fracStr;
+    return { cur: c.words, text: fmtInt, frac: fracStr };
+  };
+
+  /* ---- CSV ---- */
+  function csvCell(v) {
+    var s = (v === null || v === undefined) ? '' : String(v);
+    if (/[",\n\r]/.test(s)) return '"' + s.replace(/"/g, '""') + '"';
+    return s;
+  }
+  NS.itemsToCsv = function (items) {
+    var head = ['description', 'hs_code', 'qty', 'unit_price', 'cartons', 'nw_per_ctn', 'gw_per_ctn', 'cbm_per_ctn', 'unit'];
+    var rows = [head.join(',')];
+    for (var i = 0; i < (items || []).length; i++) {
+      var it = items[i] || {};
+      rows.push([csvCell(it.desc), csvCell(it.hs), num(it.qty), num(it.price), num(it.cartons),
+        num(it.nw), num(it.gw), num(it.cbm), csvCell(it.unit || 'PCS')].join(','));
+    }
+    return rows.join('\r\n') + '\r\n';
+  };
+
+  function splitCsvLine(line) {
+    var out = [], cur = '', q = false;
+    for (var i = 0; i < line.length; i++) {
+      var ch = line.charAt(i);
+      if (q) {
+        if (ch === '"') {
+          if (line.charAt(i + 1) === '"') { cur += '"'; i++; }
+          else q = false;
+        } else cur += ch;
+      } else if (ch === '"') q = true;
+      else if (ch === ',' || ch === ';' || ch === '\t') { out.push(cur); cur = ''; }
+      else cur += ch;
+    }
+    out.push(cur);
+    return out;
+  }
+
+  NS.csvToItems = function (text) {
+    var lines = String(text || '').replace(/^\ufeff/, '').split(/\r?\n/);
+    var items = [], skipped = 0;
+    for (var i = 0; i < lines.length; i++) {
+      var line = lines[i];
+      if (!line || !line.trim()) continue;
+      var cells = splitCsvLine(line);
+      if (cells.length < 3) { skipped++; continue; }
+      if (i === 0 && /desc/i.test(cells[0])) continue;
+      if (/^\s*#/.test(cells[0])) { skipped++; continue; }
+      items.push({
+        desc: (cells[0] || '').trim(),
+        hs: (cells[1] || '').trim(),
+        qty: num(cells[2]),
+        price: num(cells[3]),
+        cartons: num(cells[4]),
+        nw: num(cells[5]),
+        gw: num(cells[6]),
+        cbm: num(cells[7]),
+        unit: (cells[8] || 'PCS').trim().toUpperCase() || 'PCS'
+      });
+    }
+    return { items: items, skipped: skipped };
+  };
+
+  /* ---- dates ---- */
+  var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  NS.dateText = function (iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ''));
+    if (!m) return String(iso || '');
+    return parseInt(m[3], 10) + ' ' + MON[parseInt(m[2], 10) - 1] + ' ' + m[1];
+  };
+})(TD);
+/*==CORE-END==*/
+</script>
+<script id="i18n">
+/*==I18N-START==*/
+TD.L = {
+  en: {
+    'nav.tools': 'All tools', 'nav.how': 'How it works', 'nav.pro': 'Pro',
+    'hero.eyebrow': 'Free · no signup · runs in your browser',
+    'hero.h1': 'One entry. Three trade documents.',
+    'hero.lede': 'Enter the items, unit prices, HS codes, Incoterms and packing details once — the Proforma Invoice, Commercial Invoice and Packing List are built together, with weights, CBM and amount in words already reconciled. Print on A4 or save as PDF.',
+    'hero.tag4': 'A4 print / PDF', 'hero.tag5': 'EN · 한국어 · 中文',
+    'c.presets': 'Saved presets', 'c.presetNone': '— none —', 'c.save': 'Save', 'c.delete': 'Delete',
+    'c.terms': '1 · Currency & trade terms', 'c.currency': 'Currency', 'c.incoterm': 'Incoterms 2020',
+    'c.incoplace': 'Named place (port / city)', 'c.payment': 'Payment terms', 'c.origin': 'Country of origin',
+    'c.vessel': 'Vessel / flight', 'c.pol': 'Port of loading', 'c.pod': 'Port of discharge', 'c.marks': 'Shipping marks',
+    'c.exporter': '2 · Exporter (seller)', 'c.company': 'Company', 'c.address': 'Address', 'c.tel': 'Tel',
+    'c.email': 'Email', 'c.tax': 'Business / tax no.', 'c.bank': 'Bank (shown on the PI)', 'c.account': 'Account no.',
+    'c.importer': '3 · Importer (buyer)', 'c.vat': 'VAT / tax ID', 'c.numbers': '4 · Document numbers',
+    'c.ref': 'Buyer PO / reference', 'c.issue': 'Issue date', 'c.validity': 'Valid until (PI)',
+    'c.items': '5 · Items & packing', 'c.itemsCsv': 'CSV import / export', 'c.pro': 'Pro',
+    'c.csvExport': 'Export items CSV', 'c.csvImport': 'Import CSV',
+    'c.csvPaste': 'Paste CSV (description, hs, qty, price, cartons, nw, gw, cbm)', 'c.csvApply': 'Apply CSV',
+    'c.cancel': 'Cancel', 'c.addItem': '+ Add item', 'c.totalQty': 'Total quantity', 'c.totalCartons': 'Cartons',
+    'c.totalNw': 'Net weight', 'c.totalGw': 'Gross weight', 'c.totalCbm': 'CBM', 'c.subtotal': 'Goods subtotal',
+    'c.total': 'Invoice total', 'c.charges': '6 · Freight & insurance', 'c.freight': 'Freight', 'c.insurance': 'Insurance',
+    'c.branding': '7 · Seal / signature', 'c.uploadSeal': 'Upload PNG / JPG', 'c.removeSeal': 'Remove',
+    'd.preview': 'Preview', 'd.previewH': 'Your three documents',
+    'd.previewP': 'They update as you type. Each sheet prints on one A4 page.',
+    'd.print': 'Print / save PDF', 'd.printAll': 'Print all 3',
+    'how.num': 'How it works', 'how.h': 'One item list, three documents, no re-typing',
+    'how.p': 'The same figures feed all three sheets, so the quantity on the invoice always equals the quantity on the packing list, and the weights add up on their own.',
+    'how.c1': 'The offer before the order: items, unit price, Incoterms, payment terms, validity date, bank details and the total in words — what the buyer signs off on.',
+    'how.c2': 'The customs and payment document: invoice number, HS codes, country of origin, vessel, ports, weight summary and the declaration line.',
+    'how.c3': 'What the forwarder and the warehouse read: cartons, pieces per carton, net and gross weight per carton, CBM per carton and the totals.',
+    'pro.h': 'Free is complete. Pro is for people who send these every week.',
+    'pro.p': 'Every document, all three languages and PDF printing stay free. Pro removes the watermark, puts your seal on the sheet and keeps your clients and item lists.',
+    'pro.per': '/ month · cancel anytime', 'pro.sub': 'Gumroad membership · one license key unlocks this browser',
+    'pro.f1': 'No watermark on any of the three documents', 'pro.f2': 'Upload your company seal / signature image onto the sheet',
+    'pro.f3': 'Unlimited exporter / importer presets', 'pro.f4': 'Item CSV import and export (fill 100 lines at once)',
+    'pro.free': 'Free: all 3 documents, PDF print, 1 saved preset, small footer watermark',
+    'pro.buy': 'Subscribe on Gumroad', 'pro.after': 'After paying, paste the license key from the receipt below — Pro turns on in this browser.',
+    'pro.licH': 'License activation',
+    'pro.licP': 'Your key is in the Gumroad receipt email. Verification runs here in your browser against the official Gumroad API (api.gumroad.com/v2/licenses/verify).',
+    'pro.activate': 'Activate', 'pro.off': 'Deactivate on this browser',
+    'pro.licNote': 'The key is stored only in this browser and never sent anywhere except the Gumroad API. Switching machines just means entering the same key again.',
+    'foot.planner': '2027 planner generator', 'foot.budget': '50/30/20 budget calculator', 'foot.hub': 'All free tools',
+    'foot.privacy': 'Privacy policy', 'foot.about': 'About',
+    'foot.note': 'These are working documents, not legal or customs advice. Duty rates, HS classifications and Incoterms obligations depend on the product, the destination and the contract — check them with your broker.',
+    'foot.local': 'Everything you type stays in this browser (localStorage). Nothing is uploaded.',
+    'm.h': 'Pro license', 'm.close': 'Close',
+    'm.p': 'US$9/month unlocks watermark-free documents, your seal image, unlimited client presets and item CSV import/export. Already subscribed? Paste the license key from your receipt.',
+    'i.desc': 'Description', 'i.hs': 'HS code', 'i.qty': 'Qty', 'i.price': 'Unit price', 'i.cartons': 'Cartons',
+    'i.nw': 'N.W./ctn kg', 'i.gw': 'G.W./ctn kg', 'i.cbm': 'CBM/ctn', 'i.unit': 'Unit',
+    'pay.tt30': 'T/T 30% deposit, 70% before shipment', 'pay.tt100': 'T/T 100% in advance',
+    'pay.lc': 'Irrevocable L/C at sight', 'pay.lc60': 'Irrevocable L/C 60 days', 'pay.dp': 'D/P at sight',
+    'pay.net30': 'Net 30 days after B/L date',
+    'x.seller': 'Exporter / Seller', 'x.buyer': 'Importer / Buyer', 'x.pi': 'Proforma Invoice',
+    'x.ci': 'Commercial Invoice', 'x.pl': 'Packing List',
+    'x.subPI': 'Quotation — not a tax invoice', 'x.subCI': 'Customs & payment document',
+    'x.subPL': 'Packing details for the forwarder', 'x.no': 'No.', 'x.date': 'Date', 'x.valid': 'Valid until',
+    'x.incoterms': 'Incoterms', 'x.payment': 'Payment terms', 'x.ref': 'Buyer PO / Ref.', 'x.tel': 'Tel',
+    'x.email': 'Email', 'x.tax': 'Tax ID', 'x.vat': 'VAT ID', 'x.bank': 'Bank details', 'x.bankName': 'Bank',
+    'x.account': 'Account no.', 'x.swift': 'SWIFT', 'x.beneficiary': 'Beneficiary', 'x.colNo': '#',
+    'x.desc': 'Description of goods', 'x.hs': 'HS code', 'x.qty': 'Qty', 'x.unit': 'Unit', 'x.price': 'Unit price',
+    'x.amount': 'Amount', 'x.subtotal': 'Goods subtotal', 'x.freight': 'Freight', 'x.insurance': 'Insurance',
+    'x.total': 'TOTAL', 'x.totalGoods': 'Total goods', 'x.inWords': 'Amount in words', 'x.say': 'SAY', 'x.only': 'Only',
+    'x.remarks': 'Remarks', 'x.marks': 'Shipping marks', 'x.sign': 'Authorized signature',
+    'x.stamp': 'Company stamp', 'x.prepared': 'Prepared by', 'x.origin': 'Country of origin',
+    'x.pol': 'Port of loading', 'x.pod': 'Port of discharge', 'x.vessel': 'Vessel / Flight',
+    'x.cartons': 'Cartons', 'x.perCtn': 'Pcs / ctn', 'x.nwCtn': 'N.W. / ctn', 'x.nw': 'N.W. total',
+    'x.gwCtn': 'G.W. / ctn', 'x.gw': 'G.W. total', 'x.cbmCtn': 'CBM / ctn', 'x.cbm': 'CBM total',
+    'x.plTotal': 'TOTAL', 'x.packages': 'Total packages', 'x.nwTotal': 'Net weight', 'x.gwTotal': 'Gross weight', 'x.cbmTotal': 'Total CBM',
+    'x.kgs': 'kg', 'x.cbmUnit': 'cbm',
+    'x.ciDecl': 'We certify that the information on this invoice is true and correct, that the goods are of the origin stated above, and that the price shown is the actual transaction value.',
+    'x.plDecl': 'Packed as stated above. Marks, numbers, weights and measurements are given as accurately as possible.',
+    'x.chargeBuyer': 'Freight and insurance are for the buyer\'s account ({incoterm}).',
+    'x.chargeFreightIn': 'Freight included; insurance is for the buyer\'s account.',
+    'x.chargeAllIn': 'Freight and insurance are included in the total.',
+    'x.incotermLine': '{incoterm} {place} (Incoterms® 2020)', 'x.page': 'Page 1 of 1',
+    'x.wm': 'Generated with RosyBloom TradeDocs · free version',
+    'u.presetHint': 'Free plan keeps 1 preset. Pro keeps unlimited.',
+    'u.sealPro': 'Your seal or signature image is printed above the signature line.',
+    'u.sealFree': 'Uploading a seal image is a Pro feature.',
+    'u.chargeFob': 'FOB or EXW: freight and insurance are the buyer\'s, so they stay out of the invoice total.',
+    'u.chargeCfr': 'Freight is added to the total; insurance stays with the buyer.',
+    'u.chargeCif': 'CIF: freight and insurance are added to the total.',
+    'u.saved': 'Preset saved', 'u.deleted': 'Preset deleted',
+    'u.limit': 'Free plan keeps 1 preset — Pro keeps unlimited.', 'u.imported': '{n} items imported',
+    'u.none': 'No item rows found in that CSV.', 'u.exported': 'CSV downloaded',
+    'u.needPro': 'This is a Pro feature.', 'u.item': 'Item {n}', 'u.sealBig': 'That image is large — keep it under 300 KB for fast printing.',
+    'lic.empty': 'Enter a license key.', 'lic.checking': 'Checking with Gumroad…', 'lic.ok': 'Pro is active — ',
+    'lic.cancelSched': 'This subscription is scheduled to cancel; Pro stays on until the paid period ends.',
+    'lic.refunded': 'This payment was refunded.', 'lic.chargeback': 'This payment was charged back.',
+    'lic.ended': 'This subscription has ended.', 'lic.failed': 'The subscription payment failed.',
+    'lic.bad': 'Could not activate', 'lic.net': 'Network or browser block stopped the request to Gumroad. Try again in a moment.',
+    'lic.noProduct': 'Product ID is not configured.', 'lic.off': 'Pro turned off on this browser.'
+  },
+  ko: {
+    'nav.tools': '전체 도구', 'nav.how': '사용법', 'nav.pro': 'Pro',
+    'hero.eyebrow': '무료 · 가입 없음 · 브라우저에서만 실행',
+    'hero.h1': '한 번만 입력하면 서류 세 장.',
+    'hero.lede': '품목·단가·HS코드·인코텀즈·포장 정보를 한 번 넣으면 견적송장(PI)·상업송장(CI)·포장명세서(PL)가 동시에 만들어집니다. 중량·CBM·금액 영문 표기까지 자동으로 맞춰지고, A4 인쇄나 PDF 저장이 됩니다.',
+    'hero.tag4': 'A4 인쇄 / PDF', 'hero.tag5': '영문 · 한국어 · 中文',
+    'c.presets': '저장한 프리셋', 'c.presetNone': '— 없음 —', 'c.save': '저장', 'c.delete': '삭제',
+    'c.terms': '1 · 통화·거래조건', 'c.currency': '통화', 'c.incoterm': '인코텀즈 2020',
+    'c.incoplace': '지정 장소(항구/도시)', 'c.payment': '결제조건', 'c.origin': '원산지',
+    'c.vessel': '선명 / 항공편', 'c.pol': '선적항', 'c.pod': '도착항', 'c.marks': '화인(Shipping marks)',
+    'c.exporter': '2 · 수출자(판매자)', 'c.company': '회사명', 'c.address': '주소', 'c.tel': '전화',
+    'c.email': '이메일', 'c.tax': '사업자·납세번호', 'c.bank': '은행(PI에 표시)', 'c.account': '계좌번호',
+    'c.importer': '3 · 수입자(구매자)', 'c.vat': 'VAT·납세번호', 'c.numbers': '4 · 서류 번호',
+    'c.ref': '구매자 PO·참조', 'c.issue': '발행일', 'c.validity': '유효기간(PI)',
+    'c.items': '5 · 품목·포장', 'c.itemsCsv': 'CSV 가져오기·내보내기', 'c.pro': 'Pro',
+    'c.csvExport': '품목 CSV 내보내기', 'c.csvImport': 'CSV 가져오기',
+    'c.csvPaste': 'CSV 붙여넣기 (품명, hs, 수량, 단가, 박스, 순중량, 총중량, CBM)', 'c.csvApply': 'CSV 적용',
+    'c.cancel': '취소', 'c.addItem': '+ 품목 추가', 'c.totalQty': '총 수량', 'c.totalCartons': '박스 수',
+    'c.totalNw': '순중량', 'c.totalGw': '총중량', 'c.totalCbm': 'CBM', 'c.subtotal': '상품 합계',
+    'c.total': '송장 총액', 'c.charges': '6 · 운임·보험료', 'c.freight': '운임', 'c.insurance': '보험료',
+    'c.branding': '7 · 직인·서명', 'c.uploadSeal': 'PNG/JPG 올리기', 'c.removeSeal': '삭제',
+    'd.preview': '미리보기', 'd.previewH': '서류 세 장',
+    'd.previewP': '입력하는 대로 바로 바뀝니다. 각 장은 A4 한 장으로 인쇄됩니다.',
+    'd.print': '인쇄 / PDF 저장', 'd.printAll': '3장 모두 인쇄',
+    'how.num': '사용법', 'how.h': '품목 한 번 입력으로 서류 세 장, 다시 타이핑 없음',
+    'how.p': '같은 숫자가 세 장에 함께 들어가므로 송장 수량과 포장명세 수량이 항상 같고, 중량도 저절로 합산됩니다.',
+    'how.c1': '주문 전에 보내는 제안서: 품목·단가·인코텀즈·결제조건·유효기간·은행정보·금액 영문 표기까지. 구매자가 확인 서명하는 문서입니다.',
+    'how.c2': '통관과 결제용 서류: 송장번호·HS코드·원산지·선박·항구·중량 요약과 확인 문구가 들어갑니다.',
+    'how.c3': '포워더와 창고가 보는 서류: 박스 수·박스당 수량·박스당 순중량/총중량·박스당 CBM과 합계.',
+    'pro.h': '무료로 충분합니다. Pro는 매주 서류를 보내는 사람을 위한 것입니다.',
+    'pro.p': '서류 세 장, 3개 언어, PDF 인쇄는 계속 무료입니다. Pro는 워터마크를 지우고 직인을 넣고 거래처·품목을 저장합니다.',
+    'pro.per': '/ 월 · 언제든 해지', 'pro.sub': 'Gumroad 구독 · 라이선스 키 1개로 이 브라우저 활성화',
+    'pro.f1': '서류 세 장 모두 워터마크 없음', 'pro.f2': '회사 직인·서명 이미지를 서류에 삽입',
+    'pro.f3': '수출자·수입자 프리셋 무제한', 'pro.f4': '품목 CSV 가져오기·내보내기(한 번에 100줄)',
+    'pro.free': '무료: 서류 3종·PDF 인쇄·저장 1개·하단 작은 워터마크',
+    'pro.buy': 'Gumroad에서 구독하기', 'pro.after': '결제 후 영수증의 라이선스 키를 아래에 넣으면 이 브라우저에서 Pro가 켜집니다.',
+    'pro.licH': '라이선스 활성화',
+    'pro.licP': '키는 Gumroad 영수증 메일에 있습니다. 검증은 Gumroad 공식 API(api.gumroad.com/v2/licenses/verify)로 이 브라우저에서 직접 합니다.',
+    'pro.activate': '활성화', 'pro.off': '이 브라우저에서 해제',
+    'pro.licNote': '키는 이 브라우저에만 저장되고 Gumroad API 외에는 어디로도 전송되지 않습니다. 기기를 바꾸면 같은 키를 다시 넣으면 됩니다.',
+    'foot.planner': '2027 플래너 생성기', 'foot.budget': '50/30/20 예산 계산기', 'foot.hub': '무료 도구 전체',
+    'foot.privacy': '개인정보처리방침', 'foot.about': '사이트 소개',
+    'foot.note': '실무용 서류 양식이며 법률·통관 자문이 아닙니다. 관세율·HS 분류·인코텀즈 의무는 품목·도착지·계약에 따라 다르니 관세사와 확인하세요.',
+    'foot.local': '입력값은 이 브라우저(localStorage)에만 저장되며 전송되지 않습니다.',
+    'm.h': 'Pro 라이선스', 'm.close': '닫기',
+    'm.p': '월 US$9이면 워터마크 제거·직인 이미지·거래처 프리셋 무제한·품목 CSV가 열립니다. 이미 구독 중이라면 영수증의 라이선스 키를 넣어 주세요.',
+    'i.desc': '품명', 'i.hs': 'HS코드', 'i.qty': '수량', 'i.price': '단가', 'i.cartons': '박스',
+    'i.nw': '순중량/박스', 'i.gw': '총중량/박스', 'i.cbm': 'CBM/박스', 'i.unit': '단위',
+    'pay.tt30': 'T/T 30% 선금, 70% 선적 전', 'pay.tt100': 'T/T 100% 사전 송금',
+    'pay.lc': '취소불능 일람불 신용장(L/C at sight)', 'pay.lc60': '취소불능 60일 신용장', 'pay.dp': 'D/P at sight',
+    'pay.net30': 'B/L 일자 후 30일 순결제',
+    'x.seller': '수출자(판매자)', 'x.buyer': '수입자(구매자)', 'x.pi': '견적송장 (Proforma Invoice)',
+    'x.ci': '상업송장 (Commercial Invoice)', 'x.pl': '포장명세서 (Packing List)',
+    'x.subPI': '견적 문서 · 세금계산서 아님', 'x.subCI': '통관·결제용 서류',
+    'x.subPL': '포워더 전달용 포장 내역', 'x.no': '번호', 'x.date': '일자', 'x.valid': '유효기간',
+    'x.incoterms': '인코텀즈', 'x.payment': '결제조건', 'x.ref': '구매자 PO·참조', 'x.tel': '전화',
+    'x.email': '이메일', 'x.tax': '사업자·납세번호', 'x.vat': 'VAT 번호', 'x.bank': '은행 정보', 'x.bankName': '은행',
+    'x.account': '계좌번호', 'x.swift': 'SWIFT', 'x.beneficiary': '예금주', 'x.colNo': '순번',
+    'x.desc': '품명', 'x.hs': 'HS코드', 'x.qty': '수량', 'x.unit': '단위', 'x.price': '단가',
+    'x.amount': '금액', 'x.subtotal': '상품 합계', 'x.freight': '운임', 'x.insurance': '보험료',
+    'x.total': '총액', 'x.totalGoods': '상품 합계', 'x.inWords': '금액 표기', 'x.say': '금액', 'x.only': '정',
+    'x.remarks': '비고', 'x.marks': '화인', 'x.sign': '서명',
+    'x.stamp': '직인', 'x.prepared': '작성자', 'x.origin': '원산지',
+    'x.pol': '선적항', 'x.pod': '도착항', 'x.vessel': '선명 / 항공편',
+    'x.cartons': '박스 수', 'x.perCtn': '박스당 수량', 'x.nwCtn': '박스당 순중량', 'x.nw': '순중량 합계',
+    'x.gwCtn': '박스당 총중량', 'x.gw': '총중량 합계', 'x.cbmCtn': '박스당 CBM', 'x.cbm': 'CBM 합계',
+    'x.plTotal': '합계', 'x.packages': '총 포장 수', 'x.nwTotal': '순중량', 'x.gwTotal': '총중량', 'x.cbmTotal': '총 용적',
+    'x.kgs': 'kg', 'x.cbmUnit': 'cbm',
+    'x.ciDecl': '본 송장의 기재 내용이 사실과 일치하며, 물품의 원산지가 상기와 같고 표시 가격이 실제 거래가격임을 확인합니다.',
+    'x.plDecl': '상기와 같이 포장되었습니다. 화인·번호·중량·용적은 가능한 한 정확히 기재했습니다.',
+    'x.chargeBuyer': '운임·보험료는 구매자 부담입니다({incoterm}).',
+    'x.chargeFreightIn': '운임은 포함, 보험료는 구매자 부담입니다.',
+    'x.chargeAllIn': '운임·보험료가 총액에 포함되어 있습니다.',
+    'x.incotermLine': '{incoterm} {place} (Incoterms® 2020)', 'x.page': '1 / 1 페이지',
+    'x.wm': 'RosyBloom TradeDocs 무료 버전으로 생성',
+    'u.presetHint': '무료는 프리셋 1개, Pro는 무제한입니다.',
+    'u.sealPro': '직인·서명 이미지가 서명란 위에 인쇄됩니다.',
+    'u.sealFree': '직인 이미지 업로드는 Pro 기능입니다.',
+    'u.chargeFob': 'FOB·EXW는 운임·보험료가 구매자 부담이라 송장 총액에 넣지 않습니다.',
+    'u.chargeCfr': '운임은 총액에 더하고, 보험료는 구매자 부담입니다.',
+    'u.chargeCif': 'CIF는 운임·보험료를 총액에 더합니다.',
+    'u.saved': '프리셋을 저장했습니다', 'u.deleted': '프리셋을 삭제했습니다',
+    'u.limit': '무료는 프리셋 1개까지 — Pro는 무제한입니다.', 'u.imported': '{n}개 품목을 가져왔습니다',
+    'u.none': 'CSV에서 품목 줄을 찾지 못했습니다.', 'u.exported': 'CSV를 내려받았습니다',
+    'u.needPro': 'Pro 기능입니다.', 'u.item': '품목 {n}', 'u.sealBig': '이미지가 큽니다 — 인쇄가 느려지니 300KB 이하를 권합니다.',
+    'lic.empty': '라이선스 키를 입력하세요.', 'lic.checking': 'Gumroad에 확인 중…', 'lic.ok': 'Pro 활성 — ',
+    'lic.cancelSched': '해지 예약된 구독입니다. 결제 기간이 끝나면 Pro가 꺼집니다.',
+    'lic.refunded': '환불 처리된 결제입니다.', 'lic.chargeback': '지불 거절(chargeback)된 결제입니다.',
+    'lic.ended': '구독이 종료되었습니다.', 'lic.failed': '구독 결제가 실패 상태입니다.',
+    'lic.bad': '활성화하지 못했습니다', 'lic.net': '네트워크 또는 브라우저 차단으로 Gumroad에 연결하지 못했습니다. 잠시 후 다시 시도하세요.',
+    'lic.noProduct': '상품 ID가 설정되지 않았습니다.', 'lic.off': '이 브라우저에서 Pro를 껐습니다.'
+  },
+  zh: {
+    'nav.tools': '全部工具', 'nav.how': '使用说明', 'nav.pro': 'Pro',
+    'hero.eyebrow': '免费 · 无需注册 · 在浏览器中运行',
+    'hero.h1': '输入一次，三份单据。',
+    'hero.lede': '录入品名、单价、HS编码、贸易术语与装箱资料，形式发票（PI）、商业发票（CI）与装箱单（PL）同时生成，重量、体积与金额大写自动对齐，可直接 A4 打印或存为 PDF。',
+    'hero.tag4': 'A4 打印 / PDF', 'hero.tag5': 'EN · 한국어 · 中文',
+    'c.presets': '已保存的预设', 'c.presetNone': '— 无 —', 'c.save': '保存', 'c.delete': '删除',
+    'c.terms': '1 · 币种与贸易条件', 'c.currency': '币种', 'c.incoterm': '国际贸易术语 2020',
+    'c.incoplace': '指定地点（港口/城市）', 'c.payment': '付款条件', 'c.origin': '原产国',
+    'c.vessel': '船名 / 航班', 'c.pol': '装运港', 'c.pod': '目的港', 'c.marks': '唛头',
+    'c.exporter': '2 · 出口商（卖方）', 'c.company': '公司名称', 'c.address': '地址', 'c.tel': '电话',
+    'c.email': '邮箱', 'c.tax': '营业执照/税号', 'c.bank': '银行（显示在PI）', 'c.account': '账号',
+    'c.importer': '3 · 进口商（买方）', 'c.vat': '增值税号/税号', 'c.numbers': '4 · 单证编号',
+    'c.ref': '买方订单号/参考', 'c.issue': '开单日期', 'c.validity': '有效期（PI）',
+    'c.items': '5 · 品项与装箱', 'c.itemsCsv': 'CSV 导入/导出', 'c.pro': 'Pro',
+    'c.csvExport': '导出品项 CSV', 'c.csvImport': '导入 CSV',
+    'c.csvPaste': '粘贴 CSV（品名, HS, 数量, 单价, 箱数, 净重, 毛重, 体积）', 'c.csvApply': '应用 CSV',
+    'c.cancel': '取消', 'c.addItem': '+ 添加品项', 'c.totalQty': '总数量', 'c.totalCartons': '箱数',
+    'c.totalNw': '净重', 'c.totalGw': '毛重', 'c.totalCbm': '体积', 'c.subtotal': '货值小计',
+    'c.total': '发票合计', 'c.charges': '6 · 运费与保险费', 'c.freight': '运费', 'c.insurance': '保险费',
+    'c.branding': '7 · 印章/签字', 'c.uploadSeal': '上传 PNG / JPG', 'c.removeSeal': '删除',
+    'd.preview': '预览', 'd.previewH': '三份单据',
+    'd.previewP': '输入即刻更新，每份可打印成一页 A4。',
+    'd.print': '打印 / 存为 PDF', 'd.printAll': '打印全部 3 份',
+    'how.num': '使用说明', 'how.h': '一份品项清单，三份单据，不用重复录入',
+    'how.p': '三份单据共用同一组数字，发票数量与装箱单数量始终一致，重量与体积自动汇总。',
+    'how.c1': '下单前的报价：品名、单价、贸易术语、付款条件、有效期、银行信息与金额大写，供买方确认。',
+    'how.c2': '报关与付款单据：发票号、HS编码、原产国、船名、港口、重量汇总与声明条款。',
+    'how.c3': '货代与仓库看的单据：箱数、每箱数量、每箱净重/毛重、每箱体积与合计。',
+    'pro.h': '免费版已够用。Pro 是给每周都发单据的人。',
+    'pro.p': '三份单据、三种语言与 PDF 打印一直免费。Pro 去掉水印、加上公司印章，并保存客户与品项。',
+    'pro.per': '/ 月 · 随时取消', 'pro.sub': 'Gumroad 订阅 · 一个许可密钥即可在此浏览器启用',
+    'pro.f1': '三份单据均无水印', 'pro.f2': '上传公司印章/签字图片到单据上',
+    'pro.f3': '出口商/进口商预设无限保存', 'pro.f4': '品项 CSV 导入与导出（一次 100 行）',
+    'pro.free': '免费：三份单据、PDF 打印、保存 1 个预设、底部小水印',
+    'pro.buy': '在 Gumroad 订阅', 'pro.after': '付款后把收据中的许可密钥填入下方，本浏览器即开启 Pro。',
+    'pro.licH': '许可激活',
+    'pro.licP': '密钥在 Gumroad 收据邮件中。校验在你的浏览器里直接调用 Gumroad 官方 API（api.gumroad.com/v2/licenses/verify）完成。',
+    'pro.activate': '激活', 'pro.off': '在此浏览器停用',
+    'pro.licNote': '密钥只保存在本浏览器，除 Gumroad API 外不会发送到任何地方。换设备时重新输入同一密钥即可。',
+    'foot.planner': '2027 计划表生成器', 'foot.budget': '50/30/20 预算计算器', 'foot.hub': '全部免费工具',
+    'foot.privacy': '隐私政策', 'foot.about': '关于本站',
+    'foot.note': '这是实务单据模板，不构成法律或报关建议。关税、HS 归类与贸易术语义务因产品、目的地与合同而异，请与报关行确认。',
+    'foot.local': '所有输入只保存在本浏览器（localStorage），不会上传。',
+    'm.h': 'Pro 许可', 'm.close': '关闭',
+    'm.p': '每月 US$9 可享无水印单据、公司印章图片、无限客户预设与品项 CSV。已订阅？填入收据中的许可密钥。',
+    'i.desc': '品名', 'i.hs': 'HS编码', 'i.qty': '数量', 'i.price': '单价', 'i.cartons': '箱数',
+    'i.nw': '每箱净重 kg', 'i.gw': '每箱毛重 kg', 'i.cbm': '每箱体积', 'i.unit': '单位',
+    'pay.tt30': 'T/T 30% 预付，70% 发货前付清', 'pay.tt100': 'T/T 100% 预付',
+    'pay.lc': '不可撤销即期信用证', 'pay.lc60': '不可撤销 60 天信用证', 'pay.dp': '即期付款交单 D/P',
+    'pay.net30': '提单日后 30 天付款',
+    'x.seller': '出口商（卖方）', 'x.buyer': '进口商（买方）', 'x.pi': '形式发票',
+    'x.ci': '商业发票', 'x.pl': '装箱单',
+    'x.subPI': '报价文件 · 非税务发票', 'x.subCI': '报关与付款单据',
+    'x.subPL': '货代用装箱明细', 'x.no': '编号', 'x.date': '日期', 'x.valid': '有效期至',
+    'x.incoterms': '贸易术语', 'x.payment': '付款条件', 'x.ref': '买方订单号/参考', 'x.tel': '电话',
+    'x.email': '邮箱', 'x.tax': '税号', 'x.vat': '增值税号', 'x.bank': '银行信息', 'x.bankName': '开户银行',
+    'x.account': '账号', 'x.swift': 'SWIFT', 'x.beneficiary': '收款人', 'x.colNo': '序',
+    'x.desc': '货物名称', 'x.hs': 'HS编码', 'x.qty': '数量', 'x.unit': '单位', 'x.price': '单价',
+    'x.amount': '金额', 'x.subtotal': '货值小计', 'x.freight': '运费', 'x.insurance': '保险费',
+    'x.total': '合计', 'x.totalGoods': '货物合计', 'x.inWords': '金额大写', 'x.say': '大写', 'x.only': '整',
+    'x.remarks': '备注', 'x.marks': '唛头', 'x.sign': '授权签字',
+    'x.stamp': '公司盖章', 'x.prepared': '制单人', 'x.origin': '原产国',
+    'x.pol': '装运港', 'x.pod': '目的港', 'x.vessel': '船名 / 航班',
+    'x.cartons': '箱数', 'x.perCtn': '每箱数量', 'x.nwCtn': '每箱净重', 'x.nw': '净重合计',
+    'x.gwCtn': '每箱毛重', 'x.gw': '毛重合计', 'x.cbmCtn': '每箱体积', 'x.cbm': '体积合计',
+    'x.plTotal': '合计', 'x.packages': '总件数', 'x.nwTotal': '净重', 'x.gwTotal': '毛重', 'x.cbmTotal': '总体积',
+    'x.kgs': 'kg', 'x.cbmUnit': 'cbm',
+    'x.ciDecl': '兹证明本发票所载内容真实无误，货物原产地如上，所列价格为实际成交价。',
+    'x.plDecl': '已按上述方式装箱，唛头、编号、重量与体积已尽可能准确列明。',
+    'x.chargeBuyer': '运费与保险费由买方承担（{incoterm}）。',
+    'x.chargeFreightIn': '含运费，保险费由买方承担。',
+    'x.chargeAllIn': '运费与保险费已含在合计中。',
+    'x.incotermLine': '{incoterm} {place}（Incoterms® 2020）', 'x.page': '第 1 / 1 页',
+    'x.wm': '由 RosyBloom TradeDocs 免费版生成',
+    'u.presetHint': '免费版保存 1 个预设，Pro 无限。',
+    'u.sealPro': '印章或签字图片会印在签字栏上方。',
+    'u.sealFree': '上传印章图片是 Pro 功能。',
+    'u.chargeFob': 'FOB/EXW 下运费与保险费由买方承担，不计入发票合计。',
+    'u.chargeCfr': '运费计入合计，保险费由买方承担。',
+    'u.chargeCif': 'CIF 下运费与保险费计入合计。',
+    'u.saved': '预设已保存', 'u.deleted': '预设已删除',
+    'u.limit': '免费版只能保存 1 个预设 — Pro 无限。', 'u.imported': '已导入 {n} 个品项',
+    'u.none': '该 CSV 中没有找到品项行。', 'u.exported': 'CSV 已下载',
+    'u.needPro': '这是 Pro 功能。', 'u.item': '品项 {n}', 'u.sealBig': '图片较大 — 建议控制在 300KB 以内。',
+    'lic.empty': '请输入许可密钥。', 'lic.checking': '正在向 Gumroad 校验…', 'lic.ok': 'Pro 已启用 — ',
+    'lic.cancelSched': '该订阅已预约取消，付费期结束后 Pro 关闭。',
+    'lic.refunded': '该笔付款已退款。', 'lic.chargeback': '该笔付款已拒付。',
+    'lic.ended': '订阅已结束。', 'lic.failed': '订阅付款失败。',
+    'lic.bad': '激活失败', 'lic.net': '网络或浏览器拦截导致无法连接 Gumroad，请稍后再试。',
+    'lic.noProduct': '未配置商品 ID。', 'lic.off': '已在此浏览器关闭 Pro。'
+  }
+};
+/*==I18N-END==*/
+</script>
+<script id="app">
+/*==APP-START==*/
+(function (NS) {
+  'use strict';
+
+  var PRODUCT_ID = '9_Z7AuP2D61DIC4nZU4ZCQ==';
+  var GUMROAD_URL = 'https://rosybloom01.gumroad.com/l/trade-docs-pro';
+  var K_STATE = 'rb_td_state', K_PRESETS = 'rb_td_presets', K_PRO = 'rb_td_pro', K_SEAL = 'rb_td_seal', K_LANG = 'rb_td_lang';
+  var FREE_PRESETS = 1;
+  var LANG = 'en';
+  var ITEMS = [];
+  LANG = (function () { try { return localStorage.getItem(K_LANG) || 'en'; } catch (e) { return 'en'; } })();
+
+  function $(id) { return document.getElementById(id); }
+  function t(k) { return (TD.L[LANG] && TD.L[LANG][k]) || TD.L.en[k] || k; }
+  function tf(k, map) { var s = t(k); for (var p in map) if (map.hasOwnProperty(p)) s = s.replace('{' + p + '}', map[p]); return s; }
+  function esc(s) {
+    return String(s === null || s === undefined ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+  function nl2br(s) { return esc(s).replace(/\r?\n/g, '<br>'); }
+  function load(k, dflt) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : dflt; } catch (e) { return dflt; } }
+  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+
+  function toast(msg) {
+    var el = $('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(el._t);
+    el._t = setTimeout(function () { el.classList.remove('show'); }, 2600);
+  }
+
+  /* ================= state ================= */
+  var FIELD_IDS = ['cur', 'incoterm', 'incoplace', 'payterms', 'origin', 'vessel', 'pol', 'pod', 'marks',
+    'expName', 'expAddr', 'expTel', 'expEmail', 'expTax', 'expBankName', 'expBankAcct', 'expBankSwift',
+    'impName', 'impAddr', 'impTel', 'impEmail', 'impTax',
+    'piNo', 'ciNo', 'plNo', 'refNo', 'issueDate', 'validUntil', 'freight', 'insurance'];
+
+  function collect() {
+    return {
+      lang: LANG,
+      cur: $('cur').value,
+      incoterm: $('incoterm').value,
+      incoplace: $('incoplace').value,
+      pay: $('payterms').value,
+      origin: $('origin').value,
+      vessel: $('vessel').value,
+      pol: $('pol').value,
+      pod: $('pod').value,
+      marks: $('marks').value,
+      exporter: {
+        name: $('expName').value, addr: $('expAddr').value, tel: $('expTel').value, email: $('expEmail').value,
+        tax: $('expTax').value, bank: $('expBankName').value, acct: $('expBankAcct').value, swift: $('expBankSwift').value
+      },
+      importer: {
+        name: $('impName').value, addr: $('impAddr').value, tel: $('impTel').value, email: $('impEmail').value,
+        tax: $('impTax').value
+      },
+      piNo: $('piNo').value, ciNo: $('ciNo').value, plNo: $('plNo').value, refNo: $('refNo').value,
+      issueDate: $('issueDate').value, validUntil: $('validUntil').value,
+      items: ITEMS,
+      charges: { freight: $('freight').value, insurance: $('insurance').value }
+    };
+  }
+  NS.collect = collect;
+
+  function writeState(o) {
+    if (!o) return;
+    FIELD_IDS.forEach(function (id) { if (o[id] !== undefined && $(id)) $(id).value = o[id]; });
+    if (o.exporter) {
+      $('expName').value = o.exporter.name || ''; $('expAddr').value = o.exporter.addr || '';
+      $('expTel').value = o.exporter.tel || ''; $('expEmail').value = o.exporter.email || '';
+      $('expTax').value = o.exporter.tax || ''; $('expBankName').value = o.exporter.bank || '';
+      $('expBankAcct').value = o.exporter.acct || ''; $('expBankSwift').value = o.exporter.swift || '';
+    }
+    if (o.importer) {
+      $('impName').value = o.importer.name || ''; $('impAddr').value = o.importer.addr || '';
+      $('impTel').value = o.importer.tel || ''; $('impEmail').value = o.importer.email || '';
+      $('impTax').value = o.importer.tax || '';
+    }
+    if (o.items) { ITEMS = o.items.map(normItem); renderItems(); }
+    if (o.charges) { $('freight').value = o.charges.freight; $('insurance').value = o.charges.insurance; }
+  }
+
+  function normItem(it) {
+    return {
+      desc: String((it && it.desc) || ''), hs: String((it && it.hs) || ''), unit: String((it && it.unit) || 'PCS'),
+      qty: (it && it.qty) === '' || it.qty === undefined ? '' : it.qty,
+      price: (it && it.price) === '' || it.price === undefined ? '' : it.price,
+      cartons: (it && it.cartons) === '' || it.cartons === undefined ? '' : it.cartons,
+      nw: (it && it.nw) === '' || it.nw === undefined ? '' : it.nw,
+      gw: (it && it.gw) === '' || it.gw === undefined ? '' : it.gw,
+      cbm: (it && it.cbm) === '' || it.cbm === undefined ? '' : it.cbm
+    };
+  }
+
+  /* ================= money / labels ================= */
+  function cur() { return $('cur').value; }
+  function money(v) { return TD.money(v, cur()); }
+  function payText(st) { return t('pay.' + (st || 'tt30')); }
+
+  function incotermLine(st) {
+    return tf('x.incotermLine', { incoterm: (st.incoterm || 'FOB').toUpperCase(), place: (st.incoplace || '').toUpperCase() });
+  }
+  function chargeNote(st) {
+    var inc = TD.chargeIncluded(st.incoterm);
+    if (inc.freight && inc.insurance) return t('x.chargeAllIn');
+    if (inc.freight) return t('x.chargeFreightIn');
+    return tf('x.chargeBuyer', { incoterm: (st.incoterm || 'FOB').toUpperCase() });
+  }
+
+  function wordsLine(total) {
+    var w = TD.amountInWords(total, cur(), LANG);
+    if (!w.frac) return w.cur + ' ' + w.text + ' ' + t('x.only');
+    return w.cur + ' ' + w.text + ' and ' + w.frac + '/100 ' + t('x.only');
+  }
+
+  /* ================= documents ================= */
+  function metaRows(rows) {
+    var out = '<table class="d-meta">';
+    rows.forEach(function (r) {
+      if (!r[1]) return;
+      out += '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td></tr>';
+    });
+    return out + '</table>';
+  }
+
+  function partyBlock(label, p, extraLabel, extraVal) {
+    var s = '<div class="party"><p class="p-label">' + esc(label) + '</p>';
+    s += '<p class="p-name">' + esc(p.name || '—') + '</p>';
+    if (p.addr) s += '<p class="addr">' + nl2br(p.addr) + '</p>';
+    var line = [];
+    if (p.tel) line.push(t('x.tel') + ' ' + p.tel);
+    if (p.email) line.push(p.email);
+    if (line.length) s += '<p class="addr">' + esc(line.join(' · ')) + '</p>';
+    if (p.tax) s += '<p class="addr">' + esc((extraLabel || t('x.tax')) + ': ' + p.tax) + '</p>';
+    return s + '</div>';
+  }
+
+  function sealHTML() {
+    var pro = isPro();
+    var src = load(K_SEAL, '');
+    if (pro && src) return '<img class="seal" src="' + src + '" alt="">';
+    return '';
+  }
+
+  function wmHTML() {
+    if (isPro()) return '';
+    return '<div class="wm">' + esc(t('x.wm')) + '</div>';
+  }
+
+  function signBlock(st) {
+    return '<div class="sign">' +
+      '<div class="who"><p class="p-label">' + esc(t('x.prepared')) + '</p>' +
+      '<p style="margin:0 0 1px;font-weight:700">' + esc(st.exporter.name || '') + '</p>' +
+      '<p style="margin:0">' + esc(st.exporter.email || '') + '</p></div>' +
+      '<div style="text-align:center">' + sealHTML() +
+      '<div class="line">' + esc(t('x.sign')) + ' / ' + esc(t('x.stamp')) + '</div></div></div>';
+  }
+
+  function sumsHTML(st, tot) {
+    if (!tot.freight && !tot.insurance) return '';
+    var rows = '';
+    if (tot.freight) rows += '<tr><td>' + esc(t('x.freight')) + '</td><td>' + money(tot.freight) + '</td></tr>';
+    if (tot.insurance) rows += '<tr><td>' + esc(t('x.insurance')) + '</td><td>' + money(tot.insurance) + '</td></tr>';
+    rows += '<tr class="grand"><td>' + esc(t('x.total')) + ' (' + esc((st.incoterm || 'FOB').toUpperCase()) + ')</td><td>' + money(tot.total) + '</td></tr>';
+    return '<div class="sums"><table>' + rows + '</table></div>';
+  }
+
+  function itemsTablePI(st, tot) {
+    var h = '<table class="items"><colgroup><col style="width:5%"><col style="width:39%"><col style="width:13%">' +
+      '<col style="width:10%"><col style="width:8%"><col style="width:12%"><col style="width:13%"></colgroup>' +
+      '<thead><tr><th>' + esc(t('x.colNo')) + '</th><th>' + esc(t('x.desc')) + '</th><th>' + esc(t('x.hs')) + '</th>' +
+      '<th class="r">' + esc(t('x.qty')) + '</th><th class="c">' + esc(t('x.unit')) + '</th>' +
+      '<th class="r">' + esc(t('x.price')) + '</th><th class="r">' + esc(t('x.amount')) + '</th></tr></thead><tbody>';
+    if (!tot.lines.length) {
+      h += '<tr><td colspan="7" style="color:#8c918a">—</td></tr>';
+    }
+    tot.lines.forEach(function (ln, i) {
+      h += '<tr><td>' + (i + 1) + '</td><td>' + nl2br(ln.desc) + '</td><td>' + esc(ln.hs) + '</td>' +
+        '<td class="r">' + TD.qtyFmt(ln.qty) + '</td><td class="c">' + esc(ln.unit) + '</td>' +
+        '<td class="r">' + money(ln.price) + '</td><td class="r">' + money(ln.amount) + '</td></tr>';
+    });
+    h += '<tr class="total"><td colspan="3">' + esc((tot.freight || tot.insurance) ? t('x.totalGoods') : t('x.total')) + '</td><td class="r">' + TD.qtyFmt(tot.qty) + '</td>' +
+      '<td></td><td></td><td class="r">' + money(tot.subtotal) + '</td></tr></tbody></table>';
+    return h;
+  }
+
+  function itemsTablePL(st, tot) {
+    var h = '<table class="items"><colgroup><col style="width:5%"><col style="width:27%"><col style="width:8%">' +
+      '<col style="width:9%"><col style="width:8%"><col style="width:9%"><col style="width:9%">' +
+      '<col style="width:9%"><col style="width:8%"><col style="width:8%"></colgroup>' +
+      '<thead><tr><th>' + esc(t('x.colNo')) + '</th><th>' + esc(t('x.desc')) + '</th><th class="c">' + esc(t('x.cartons')) + '</th>' +
+      '<th class="r">' + esc(t('x.qty')) + '</th><th class="r">' + esc(t('x.perCtn')) + '</th>' +
+      '<th class="r">' + esc(t('x.nwCtn')) + '</th><th class="r">' + esc(t('x.nw')) + '</th>' +
+      '<th class="r">' + esc(t('x.gwCtn')) + '</th><th class="r">' + esc(t('x.gw')) + '</th>' +
+      '<th class="r">' + esc(t('x.cbm')) + '</th></tr></thead><tbody>';
+    if (!tot.lines.length) h += '<tr><td colspan="10" style="color:#8c918a">—</td></tr>';
+    tot.lines.forEach(function (ln, i) {
+      h += '<tr><td>' + (i + 1) + '</td><td>' + nl2br(ln.desc) + '</td>' +
+        '<td class="c">' + TD.qtyFmt(ln.cartons) + '</td><td class="r">' + TD.qtyFmt(ln.qty) + '</td>' +
+        '<td class="r">' + TD.qtyFmt(ln.perCtn) + '</td>' +
+        '<td class="r">' + TD.wFmt(ln.nwCtn) + '</td><td class="r">' + TD.wFmt(ln.nw) + '</td>' +
+        '<td class="r">' + TD.wFmt(ln.gwCtn) + '</td><td class="r">' + TD.wFmt(ln.gw) + '</td>' +
+        '<td class="r">' + TD.wFmt(ln.cbm, 3) + '</td></tr>';
+    });
+    h += '<tr class="total"><td colspan="2">' + esc(t('x.plTotal')) + '</td><td class="c">' + TD.qtyFmt(tot.cartons) + '</td>' +
+      '<td class="r">' + TD.qtyFmt(tot.qty) + '</td><td></td><td></td><td class="r">' + TD.wFmt(tot.nw) + '</td>' +
+      '<td></td><td class="r">' + TD.wFmt(tot.gw) + '</td><td class="r">' + TD.wFmt(tot.cbm, 3) + '</td></tr></tbody></table>';
+    return h;
+  }
+
+  function headBlock(st, titleKey, subKey, numLabel, numVal, opts) {
+    opts = opts || {};
+    var rows = [[numLabel, numVal], ['', '']];
+    rows.push([t('x.date'), TD.dateText(st.issueDate)]);
+    if (titleKey === 'x.pi') rows.push([t('x.valid'), TD.dateText(st.validUntil)]);
+    rows.push([t('x.incoterms'), incotermLine(st)]);
+    if (opts.payment !== false) rows.push([t('x.payment'), payText(st.pay)]);
+    rows.push([t('x.ref'), st.refNo]);
+    return '<div class="d-top"><div>' +
+      '<div class="seller">' + esc(st.exporter.name || '') + '</div>' +
+      '<p class="addr">' + nl2br(st.exporter.addr) + '</p>' +
+      '<p class="addr">' + esc([st.exporter.tel ? t('x.tel') + ' ' + st.exporter.tel : '', st.exporter.email].filter(Boolean).join(' · ')) + '</p>' +
+      (st.exporter.tax ? '<p class="addr">' + esc(t('x.tax') + ': ' + st.exporter.tax) + '</p>' : '') +
+      '</div><div><p class="d-title">' + esc(t(titleKey)) + '</p>' +
+      '<p class="d-sub">' + esc(t(subKey)) + '</p>' + metaRows(rows) + '</div></div>';
+  }
+
+  function docPI(st, tot) {
+    var h = '<div class="doc-sheet' + (LANG === 'zh' ? ' zh' : '') + '" data-doc="pi">';
+    h += headBlock(st, 'x.pi', 'x.subPI', t('x.no'), st.piNo);
+    h += '<div class="parties">' + partyBlock(t('x.seller'), st.exporter) + partyBlock(t('x.buyer'), st.importer, t('x.vat')) + '</div>';
+    h += itemsTablePI(st, tot);
+    h += sumsHTML(st, tot);
+    h += '<div class="words"><b>' + esc(t('x.say')) + '</b> ' + esc(wordsLine(tot.total)) + '</div>';
+    h += '<div class="blocks">' +
+      '<div class="blk"><p class="p-label">' + esc(t('x.bank')) + '</p><p>' +
+      esc([(t('x.bankName') + ': ' + st.exporter.bank), (t('x.account') + ': ' + st.exporter.acct),
+        ('SWIFT: ' + st.exporter.swift), (t('x.beneficiary') + ': ' + st.exporter.name)].filter(function (x) { return x.split(': ')[1]; }).join('\n')) +
+      '</p></div>' +
+      '<div class="blk"><p class="p-label">' + esc(t('x.marks')) + '</p><p>' + nl2br(st.marks) + '</p></div>' +
+      '</div>';
+    h += '<div class="decl">' + esc(chargeNote(st)) + '</div>';
+    h += signBlock(st);
+    h += wmHTML() + '<div class="pgnum">' + esc(t('x.page')) + '</div></div>';
+    return h;
+  }
+
+  function docCI(st, tot) {
+    var h = '<div class="doc-sheet' + (LANG === 'zh' ? ' zh' : '') + '" data-doc="ci">';
+    h += headBlock(st, 'x.ci', 'x.subCI', t('x.no'), st.ciNo);
+    h += '<div class="parties">' + partyBlock(t('x.seller'), st.exporter) + partyBlock(t('x.buyer'), st.importer, t('x.vat')) + '</div>';
+    h += '<div class="blocks" style="margin-top:10px">' +
+      '<div class="blk"><p class="p-label">' + esc(t('x.origin')) + '</p><p>' + esc(st.origin) + '</p></div>' +
+      '<div class="blk"><p class="p-label">' + esc(t('x.pol')) + '</p><p>' + esc(st.pol) + '</p></div>' +
+      '<div class="blk"><p class="p-label">' + esc(t('x.pod')) + '</p><p>' + esc(st.pod) + '</p></div>' +
+      '<div class="blk"><p class="p-label">' + esc(t('x.vessel')) + '</p><p>' + esc(st.vessel) + '</p></div></div>';
+    h += itemsTablePI(st, tot);
+    h += sumsHTML(st, tot);
+    h += '<div class="words"><b>' + esc(t('x.say')) + '</b> ' + esc(wordsLine(tot.total)) + '</div>';
+    h += '<div class="blocks">' +
+      '<div class="blk"><p class="p-label">' + esc(t('x.marks')) + '</p><p>' + nl2br(st.marks) + '</p></div>' +
+      '<div class="blk"><p class="p-label">' + esc(t('x.packages')) + ' · ' + esc(t('x.nwTotal')) + ' · ' + esc(t('x.gwTotal')) + ' · ' + esc(t('x.cbmTotal')) + '</p><p>' +
+      esc(TD.qtyFmt(tot.cartons) + ' ' + t('x.cartons').toLowerCase() + ' · ' + TD.wFmt(tot.nw) + ' kg · ' + TD.wFmt(tot.gw) + ' kg · ' + TD.wFmt(tot.cbm, 3) + ' cbm') +
+      '</p></div></div>';
+    h += '<div class="decl">' + esc(t('x.ciDecl')) + '</div>';
+    h += signBlock(st);
+    h += wmHTML() + '<div class="pgnum">' + esc(t('x.page')) + '</div></div>';
+    return h;
+  }
+
+  function docPL(st, tot) {
+    var h = '<div class="doc-sheet' + (LANG === 'zh' ? ' zh' : '') + '" data-doc="pl">';
+    h += headBlock(st, 'x.pl', 'x.subPL', t('x.no'), st.plNo, { payment: false });
+    h += '<div class="parties">' + partyBlock(t('x.seller'), st.exporter) + partyBlock(t('x.buyer'), st.importer, t('x.vat')) + '</div>';
+    h += '<div class="blocks" style="margin-top:10px">' +
+      '<div class="blk"><p class="p-label">' + esc(t('x.marks')) + '</p><p>' + nl2br(st.marks) + '</p></div>' +
+      '<div class="blk"><p class="p-label">' + esc(t('x.pol')) + ' / ' + esc(t('x.pod')) + ' / ' + esc(t('x.vessel')) + '</p><p>' +
+      esc(st.pol) + '\n' + esc(st.pod) + '\n' + esc(st.vessel) + '</p></div></div>';
+    h += itemsTablePL(st, tot);
+    h += '<div class="pl-summary">' +
+      '<div><span class="k">' + esc(t('x.packages')) + '</span><span class="v">' + TD.qtyFmt(tot.cartons) + '</span></div>' +
+      '<div><span class="k">' + esc(t('x.nwTotal')) + '</span><span class="v">' + TD.wFmt(tot.nw) + ' kg</span></div>' +
+      '<div><span class="k">' + esc(t('x.gwTotal')) + '</span><span class="v">' + TD.wFmt(tot.gw) + ' kg</span></div>' +
+      '<div><span class="k">' + esc(t('x.cbmTotal')) + '</span><span class="v">' + TD.wFmt(tot.cbm, 3) + '</span></div></div>';
+    h += '<div class="decl">' + esc(t('x.plDecl')) + '</div>';
+    h += signBlock(st);
+    h += wmHTML() + '<div class="pgnum">' + esc(t('x.page')) + '</div></div>';
+    return h;
+  }
+
+  function renderDocs() {
+    var st = collect();
+    var tot = TD.compute({ items: st.items, charges: st.charges, incoterm: st.incoterm });
+    var active = document.querySelector('.tabs button[aria-selected="true"]');
+    var which = active ? active.getAttribute('data-doc') : 'pi';
+    $('sheets').innerHTML = docPI(st, tot) + docCI(st, tot) + docPL(st, tot);
+    setActiveDoc(which, true);
+    paintTotals(st, tot);
+    $('docBadge').style.display = isPro() ? '' : 'none';
+    return tot;
+  }
+  NS.renderDocs = renderDocs;
+
+  function setActiveDoc(which, quiet) {
+    Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function (b) {
+      b.setAttribute('aria-selected', b.getAttribute('data-doc') === which ? 'true' : 'false');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.doc-sheet'), function (s) {
+      s.classList.toggle('active', s.getAttribute('data-doc') === which);
+    });
+    fitZoom();
+  }
+
+  function paintTotals(st, tot) {
+    $('tQty').textContent = TD.qtyFmt(tot.qty);
+    $('tCartons').textContent = TD.qtyFmt(tot.cartons);
+    $('tNw').textContent = TD.wFmt(tot.nw) + ' kg';
+    $('tGw').textContent = TD.wFmt(tot.gw) + ' kg';
+    $('tCbm').textContent = TD.wFmt(tot.cbm, 3);
+    $('tSub').textContent = money(tot.subtotal);
+    $('tTotal').textContent = money(tot.total);
+    var inc = TD.chargeIncluded(st.incoterm);
+    $('chargeHint').textContent = inc.freight && inc.insurance ? t('u.chargeCif') : (inc.freight ? t('u.chargeCfr') : t('u.chargeFob'));
+  }
+
+  /* ---------- zoom ---------- */
+  function fitZoom() {
+    var stage = $('stage'), sheet = document.querySelector('.doc-sheet.active');
+    if (!stage || !sheet) return;
+    var cs = window.getComputedStyle(stage);
+    var pad = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight);
+    var avail = stage.clientWidth - pad;
+    if (avail <= 0) return;
+    var z = Math.min(1, avail / 794);
+    var zoom = $('zoom');
+    zoom.style.transform = 'scale(' + z + ')';
+    zoom.style.width = '794px';
+    stage.style.height = Math.ceil(sheet.offsetHeight * z + pad) + 'px';
+  }
+  window.addEventListener('resize', fitZoom);
+
+  /* ================= item rows ================= */
+  var UNITS = ['PCS', 'SET', 'PRS', 'CTN', 'KGS', 'M', 'M2', 'L'];
+  function renderItems() {
+    var box = $('items');
+    var html = '';
+    ITEMS.forEach(function (it, i) {
+      html += '<div class="item" data-idx="' + i + '">' +
+        '<button class="del" type="button" data-del="' + i + '" aria-label="' + esc(t('c.delete')) + '">×</button>' +
+        '<div class="row2" style="grid-template-columns:1fr 76px">' +
+        '<div class="fld"><label>' + esc(t('i.desc')) + '</label><input data-f="desc" type="text" value="' + esc(it.desc) + '" spellcheck="false"></div>' +
+        '<div class="fld"><label>' + esc(t('i.unit')) + '</label><select data-f="unit">' +
+        UNITS.map(function (u) { return '<option value="' + u + '"' + (String(it.unit).toUpperCase() === u ? ' selected' : '') + '>' + u + '</option>'; }).join('') +
+        '</select></div></div>' +
+        '<div class="fld"><label>' + esc(t('i.hs')) + '</label><input data-f="hs" type="text" value="' + esc(it.hs) + '" spellcheck="false"></div>' +
+        '<div class="g3" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px">' +
+        '<div class="fld"><label>' + esc(t('i.qty')) + '</label><input data-f="qty" type="number" min="0" step="1" value="' + esc(it.qty) + '"></div>' +
+        '<div class="fld"><label>' + esc(t('i.price')) + '</label><input data-f="price" type="number" min="0" step="0.01" value="' + esc(it.price) + '"></div>' +
+        '<div class="fld"><label>' + esc(t('i.cartons')) + '</label><input data-f="cartons" type="number" min="0" step="1" value="' + esc(it.cartons) + '"></div>' +
+        '<div class="fld"><label>' + esc(t('i.nw')) + '</label><input data-f="nw" type="number" min="0" step="0.01" value="' + esc(it.nw) + '"></div>' +
+        '<div class="fld"><label>' + esc(t('i.gw')) + '</label><input data-f="gw" type="number" min="0" step="0.01" value="' + esc(it.gw) + '"></div>' +
+        '<div class="fld"><label>' + esc(t('i.cbm')) + '</label><input data-f="cbm" type="number" min="0" step="0.001" value="' + esc(it.cbm) + '"></div>' +
+        '</div></div>';
+    });
+    box.innerHTML = html;
+  }
+
+  $('items').addEventListener('input', function (e) {
+    var inp = e.target;
+    var row = inp.closest('.item');
+    if (!row) return;
+    var i = parseInt(row.getAttribute('data-idx'), 10);
+    var f = inp.getAttribute('data-f');
+    if (!f || !ITEMS[i]) return;
+    ITEMS[i][f] = inp.value;
+    renderDocs();
+    queueSave();
+  });
+  $('items').addEventListener('change', function (e) {
+    if (e.target.getAttribute('data-f') === 'unit') {
+      var row = e.target.closest('.item');
+      var i = parseInt(row.getAttribute('data-idx'), 10);
+      if (ITEMS[i]) { ITEMS[i].unit = e.target.value; renderDocs(); queueSave(); }
+    }
+  });
+  $('items').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-del]');
+    if (!b) return;
+    var i = parseInt(b.getAttribute('data-del'), 10);
+    ITEMS.splice(i, 1);
+    renderItems(); renderDocs(); queueSave();
+  });
+  $('addItem').addEventListener('click', function () {
+    ITEMS.push(normItem({ desc: '', hs: '', unit: 'PCS', qty: '', price: '', cartons: '', nw: '', gw: '', cbm: '' }));
+    renderItems(); renderDocs(); queueSave();
+    var last = document.querySelector('.item:last-child input');
+    if (last) last.focus();
+  });
+
+  /* ================= tabs / print ================= */
+  Array.prototype.forEach.call(document.querySelectorAll('.tabs button'), function (b) {
+    b.addEventListener('click', function () { setActiveDoc(b.getAttribute('data-doc')); });
+  });
+  function printDocs(all) {
+    document.body.classList.remove('print-one', 'print-all');
+    document.body.classList.add(all ? 'print-all' : 'print-one');
+    fitZoom();
+    window.print();
+  }
+  $('printOne').addEventListener('click', function () { printDocs(false); });
+  $('printAll').addEventListener('click', function () { printDocs(true); });
+  window.addEventListener('afterprint', function () { document.body.classList.remove('print-one', 'print-all'); });
+
+  /* ================= language ================= */
+  function applyLang(lang) {
+    LANG = TD.L[lang] ? lang : 'en';
+    try { localStorage.setItem(K_LANG, LANG); } catch (e) {}
+    document.documentElement.setAttribute('lang', LANG === 'zh' ? 'zh' : (LANG === 'ko' ? 'ko' : 'en'));
+    Array.prototype.forEach.call(document.querySelectorAll('[data-lang]'), function (b) {
+      b.setAttribute('aria-pressed', b.getAttribute('data-lang') === LANG ? 'true' : 'false');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) {
+      var k = el.getAttribute('data-i18n');
+      if (k) el.textContent = t(k);
+    });
+    renderItems();
+    renderDocs();
+    paintPresets();
+    paintSealHint();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-lang]'), function (b) {
+    b.addEventListener('click', function () { applyLang(b.getAttribute('data-lang')); queueSave(); });
+  });
+
+  /* ================= persistence ================= */
+  var saveTimer = null;
+  function queueSave() {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(function () { save(K_STATE, collect()); }, 350);
+  }
+  FIELD_IDS.forEach(function (id) {
+    var el = $(id);
+    if (!el) return;
+    el.addEventListener('input', function () { renderDocs(); queueSave(); });
+    el.addEventListener('change', function () { renderDocs(); queueSave(); });
+  });
+
+  /* ================= license ================= */
+  function getPro() { return load(K_PRO, null); }
+  function isPro() { var p = getPro(); return !!(p && p.ok); }
+  function setPro(p) { save(K_PRO, p); paintPro(); renderDocs(); }
+
+  function showLicStatus(el, kind, html) {
+    if (!el) return;
+    el.className = 'lic-status show ' + kind;
+    el.innerHTML = html;
+  }
+
+  function verifyLicense(key) {
+    if (!PRODUCT_ID || PRODUCT_ID.indexOf('__') === 0) {
+      return Promise.reject(new Error(t('lic.noProduct')));
+    }
+    var body = 'product_id=' + encodeURIComponent(PRODUCT_ID) +
+      '&license_key=' + encodeURIComponent(key) + '&increment_uses_count=false';
+    return fetch('https://api.gumroad.com/v2/licenses/verify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'application/json' },
+      body: body
+    }).then(function (res) {
+      return res.json().then(function (d) { return { res: res, data: d }; });
+    }).then(function (x) {
+      var d = x.data || {};
+      if (!x.res.ok || !d.success) throw new Error(d.message || ('HTTP ' + x.res.status));
+      var p = d.purchase || {};
+      if (p.refunded) throw new Error(t('lic.refunded'));
+      if (p.chargebacked) throw new Error(t('lic.chargeback'));
+      if (p.subscription_ended_at) throw new Error(t('lic.ended'));
+      if (p.subscription_failed_at) throw new Error(t('lic.failed'));
+      return {
+        ok: true, key: key, email: p.email || '', verifiedAt: Date.now(),
+        cancelledAt: p.subscription_cancelled_at || null, saleId: p.sale_id || '',
+        productId: PRODUCT_ID
+      };
+    });
+  }
+
+  function activate(key, statusEl) {
+    key = String(key || '').trim();
+    if (!key) { showLicStatus(statusEl, 'err', esc(t('lic.empty'))); return; }
+    showLicStatus(statusEl, 'info', esc(t('lic.checking')));
+    verifyLicense(key).then(function (p) {
+      setPro(p);
+      showLicStatus($('licStatus'), 'ok', '<b>' + esc(t('lic.ok')) + '</b>' + esc(p.email || ''));
+      if (statusEl && statusEl !== $('licStatus')) showLicStatus(statusEl, 'ok', '<b>' + esc(t('lic.ok')) + '</b>' + esc(p.email || ''));
+      if (p.cancelledAt) showLicStatus($('licStatus'), 'info', esc(t('lic.cancelSched')));
+      $('licKey').value = ''; $('licKey2').value = '';
+      paintPresets(); paintSealHint();
+    }).catch(function (err) {
+      var msg = (err && err.message) ? err.message : 'Error';
+      var hint = /Failed to fetch|NetworkError|Load failed/i.test(msg) ? t('lic.net') : msg;
+      showLicStatus(statusEl, 'err', '<b>' + esc(t('lic.bad')) + '</b><br>' + esc(hint));
+    });
+  }
+
+  $('licBtn').addEventListener('click', function () { activate($('licKey').value, $('licStatus')); });
+  $('licBtn2').addEventListener('click', function () { activate($('licKey2').value, $('licStatus2')); });
+  $('licKey').addEventListener('keydown', function (e) { if (e.key === 'Enter') activate(this.value, $('licStatus')); });
+  $('licKey2').addEventListener('keydown', function (e) { if (e.key === 'Enter') activate(this.value, $('licStatus2')); });
+  $('licOff').addEventListener('click', function () {
+    try { localStorage.removeItem(K_PRO); } catch (e) {}
+    paintPro(); renderDocs(); toast(t('lic.off'));
+  });
+
+  function paintPro() {
+    var pro = isPro();
+    $('licOff').style.display = pro ? '' : 'none';
+    $('docBadge').style.display = pro ? '' : 'none';
+    $('csvLock').style.display = pro ? 'none' : '';
+    $('sealClear').style.display = (pro && load(K_SEAL, '')) ? '' : 'none';
+    var p = getPro();
+    if (pro && p && p.email) showLicStatus($('licStatus'), 'ok', '<b>' + esc(t('lic.ok')) + '</b>' + esc(p.email));
+    if (!pro) { $('licStatus').className = 'lic-status'; $('licStatus').innerHTML = ''; }
+    paintSealHint();
+    paintPresets();
+  }
+
+  /* modal */
+  function openModal() { $('licModal').classList.add('open'); }
+  function closeModal() { $('licModal').classList.remove('open'); }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-open-modal]'), function (b) {
+    b.addEventListener('click', function () { openModal(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-close-modal]'), function (b) {
+    b.addEventListener('click', closeModal);
+  });
+  $('licModal').addEventListener('click', function (e) { if (e.target === this) closeModal(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
+
+  /* ================= presets ================= */
+  function getPresets() { return load(K_PRESETS, []); }
+  function paintPresets() {
+    var list = getPresets();
+    var sel = $('presetSel');
+    var curVal = sel.value;
+    var html = '<option value="">' + esc(t('c.presetNone')) + '</option>';
+    list.forEach(function (p, i) {
+      html += '<option value="' + i + '">' + esc(p.name) + '</option>';
+    });
+    sel.innerHTML = html;
+    if (curVal && list[parseInt(curVal, 10)]) sel.value = curVal;
+    $('presetHint').textContent = isPro() ? '' : t('u.presetHint');
+  }
+  $('presetSel').addEventListener('change', function () {
+    var list = getPresets();
+    var p = list[parseInt(this.value, 10)];
+    if (!p) return;
+    if (p.exporter) { var e = p.exporter; $('expName').value = e.name || ''; $('expAddr').value = e.addr || ''; $('expTel').value = e.tel || ''; $('expEmail').value = e.email || ''; $('expTax').value = e.tax || ''; $('expBankName').value = e.bank || ''; $('expBankAcct').value = e.acct || ''; $('expBankSwift').value = e.swift || ''; }
+    if (p.importer) { var b = p.importer; $('impName').value = b.name || ''; $('impAddr').value = b.addr || ''; $('impTel').value = b.tel || ''; $('impEmail').value = b.email || ''; $('impTax').value = b.tax || ''; }
+    renderDocs(); queueSave();
+    toast(p.name);
+  });
+  $('presetSave').addEventListener('click', function () {
+    var list = getPresets();
+    if (!isPro() && list.length >= FREE_PRESETS) { toast(t('u.limit')); openModal(); return; }
+    var st = collect();
+    var name = (st.importer.name || 'Buyer') + ' — ' + (st.exporter.name || 'Seller');
+    list.push({ name: name, exporter: st.exporter, importer: st.importer });
+    save(K_PRESETS, list);
+    paintPresets();
+    $('presetSel').value = String(list.length - 1);
+    toast(t('u.saved'));
+  });
+  $('presetDel').addEventListener('click', function () {
+    var list = getPresets();
+    var i = parseInt($('presetSel').value, 10);
+    if (isNaN(i) || !list[i]) return;
+    list.splice(i, 1);
+    save(K_PRESETS, list);
+    paintPresets();
+    toast(t('u.deleted'));
+  });
+
+  /* ================= CSV ================= */
+  function download(name, text) {
+    var blob = new Blob(['\ufeff' + text], { type: 'text/csv;charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+  }
+  $('csvExport').addEventListener('click', function () {
+    if (!isPro()) { openModal(); toast(t('u.needPro')); return; }
+    download('trade-items-' + ($('piNo').value || 'draft') + '.csv', TD.itemsToCsv(ITEMS));
+    toast(t('u.exported'));
+  });
+  $('csvImportOpen').addEventListener('click', function () {
+    if (!isPro()) { openModal(); toast(t('u.needPro')); return; }
+    $('csvImportBox').style.display = $('csvImportBox').style.display === 'none' ? 'block' : 'none';
+  });
+  $('csvImportClose').addEventListener('click', function () { $('csvImportBox').style.display = 'none'; });
+  $('csvFile').addEventListener('change', function () {
+    var f = this.files && this.files[0];
+    if (!f) return;
+    var r = new FileReader();
+    r.onload = function () { applyCsv(String(r.result || '')); };
+    r.readAsText(f, 'utf-8');
+  });
+  $('csvImportBtn').addEventListener('click', function () { applyCsv($('csvPaste').value); });
+  function applyCsv(text) {
+    if (!isPro()) { openModal(); return; }
+    var res = TD.csvToItems(text);
+    if (!res.items.length) { toast(t('u.none')); return; }
+    ITEMS = res.items.map(normItem);
+    renderItems(); renderDocs(); queueSave();
+    $('csvImportBox').style.display = 'none';
+    $('csvPaste').value = '';
+    toast(tf('u.imported', { n: res.items.length }));
+  }
+
+  /* ================= seal ================= */
+  function paintSealHint() {
+    var pro = isPro();
+    $('sealHint').textContent = pro ? t('u.sealPro') : t('u.sealFree');
+    var src = load(K_SEAL, '');
+    var img = $('sealImg');
+    if (pro && src) { img.src = src; img.style.display = ''; } else { img.style.display = 'none'; }
+    $('sealClear').style.display = (pro && src) ? '' : 'none';
+    if (!pro) $('sealPick').setAttribute('disabled', 'disabled'); else $('sealPick').removeAttribute('disabled');
+  }
+  $('sealPick').addEventListener('click', function () {
+    if (!isPro()) { openModal(); toast(t('u.needPro')); return; }
+    $('sealFile').click();
+  });
+  $('sealFile').addEventListener('change', function () {
+    var f = this.files && this.files[0];
+    if (!f) return;
+    if (f.size > 300 * 1024) toast(t('u.sealBig'));
+    var r = new FileReader();
+    r.onload = function () {
+      save(K_SEAL, String(r.result || ''));
+      paintSealHint(); renderDocs();
+    };
+    r.readAsDataURL(f);
+  });
+  $('sealClear').addEventListener('click', function () {
+    try { localStorage.removeItem(K_SEAL); } catch (e) {}
+    paintSealHint(); renderDocs();
+  });
+
+  /* ================= ads ================= */
+  var ADS = { client: '', slots: { top: '', mid: '', foot: '' } };
+  (function ads() {
+    var preview = /[?&]ads=preview/.test(location.search);
+    var slots = document.querySelectorAll('.ad-slot');
+    Array.prototype.forEach.call(slots, function (el) { if (preview) el.setAttribute('data-show', '1'); });
+    if (!ADS.client) return;
+    Array.prototype.forEach.call(slots, function (el) {
+      var s = document.createElement('ins');
+      s.className = 'adsbygoogle';
+      s.style.display = 'block';
+      s.setAttribute('data-ad-client', ADS.client);
+      s.setAttribute('data-ad-slot', ADS.slots[el.getAttribute('data-slot')] || '');
+      s.setAttribute('data-full-width-responsive', 'true');
+      el.setAttribute('data-show', '1');
+      el.appendChild(s);
+      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+    });
+  })();
+
+  /* ================= boot ================= */
+  var savedState = load(K_STATE, null);
+  if (savedState) {
+    writeState(savedState);
+    if (savedState.lang) LANG = savedState.lang;
+  } else {
+    ITEMS = [
+      normItem({ desc: "Men's Cotton Crew Neck T-Shirt — Black / M", hs: '6109.10', unit: 'PCS', qty: 1200, price: 3.2, cartons: 40, nw: 12, gw: 13, cbm: 0.06 }),
+      normItem({ desc: "Men's Cotton Crew Neck T-Shirt — Black / L", hs: '6109.10', unit: 'PCS', qty: 800, price: 3.2, cartons: 27, nw: 12, gw: 13, cbm: 0.06 })
+    ];
+  }
+  applyLang(LANG);
+  paintPro();
+  fitZoom();
+
+  /* silent re-verify of a stored license (never revokes on a network error) */
+  (function recheck() {
+    var p = getPro();
+    if (!p || !p.ok || !p.key) return;
+    if (p.productId !== PRODUCT_ID) { return; }
+    if (Date.now() - (p.verifiedAt || 0) < 6 * 3600 * 1000) return;
+    verifyLicense(p.key).then(function (np) { setPro(np); }).catch(function (err) {
+      if (/refund|charge|ended|failed|환불|거절|종료|실패|退款|拒付|结束/i.test(err.message || '')) {
+        setPro({ ok: false, key: p.key, reason: err.message, verifiedAt: Date.now() });
+      }
+    });
+  })();
+})(TD);
+/*==APP-END==*/
+</script>
+</body>
+</html>

@@ -716,13 +716,13 @@ var SR = SR || {};
       : x.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
     return (neg ? '-' : '') + s;
   }
-  function usd(n, d) { return '$' + fmt(n, d); }
+  function usd(n, d) { return '$' + fmt(n, d === undefined ? 2 : d); }
   function pct(n, d) { return n === null || n === undefined || !isFinite(n) ? '—' : fmt(n, d === undefined ? 0 : d) + '%'; }
   function signed(n) {
     if (n === null || n === undefined || !isFinite(n)) return '—';
-    return (n > 0 ? '+$' : (n < 0 ? '-$' : '$')) + fmt(Math.abs(n));
+    return (n > 0 ? '+$' : (n < 0 ? '-$' : '$')) + fmt(Math.abs(n), 2);
   }
-  function money(n) { return n < 0 ? '-$' + fmt(Math.abs(n)) : '$' + fmt(Math.abs(n)); }
+  function money(n) { return n < 0 ? '-$' + fmt(Math.abs(n), 2) : '$' + fmt(Math.abs(n), 2); }
   function cls(n) { return n < 0 ? 'neg' : (n > 0 ? 'pos' : ''); }
 
   function readInputs() {

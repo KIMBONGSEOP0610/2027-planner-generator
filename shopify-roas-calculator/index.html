@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1784227380756048">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1784227380756048" crossorigin="anonymous"></script>
+<title>Shopify &amp; Amazon FBA Break-Even ROAS Calculator (Free) — ROAS, Max CPA, Profit Margin</title>
+<meta name="description" content="Free break-even ROAS calculator for Shopify and Amazon FBA sellers. Enter referral fees, payment fees, FBA fulfillment, COGS and ad spend to get your break-even ROAS, max CPA by target profit margin, and daily/monthly profit simulations. Export CSV or JSON.">
+<meta name="keywords" content="break even roas calculator, shopify roas calculator, amazon fba profit calculator, max cpa calculator, roas breakeven, fba fees, shopify fees, profit margin calculator">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f4f4ef">
+<link rel="canonical" href="https://rosybloomstudio.com/2027-planner-generator/shopify-roas-calculator/">
+<link rel="alternate" hreflang="en" href="https://rosybloomstudio.com/2027-planner-generator/shopify-roas-calculator/">
+<link rel="alternate" hreflang="ko" href="https://rosybloomstudio.com/2027-planner-generator/roas-breakeven-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://rosybloomstudio.com/2027-planner-generator/shopify-roas-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RosyBloom Tools">
+<meta property="og:title" content="Shopify &amp; Amazon FBA Break-Even ROAS Calculator">
+<meta property="og:description" content="Referral fees, payment fees, FBA fulfillment and COGS → your break-even ROAS, max CPA by target margin, and daily/monthly profit. Free, no signup.">
+<meta property="og:image" content="https://rosybloomstudio.com/2027-planner-generator/shopify-roas-calculator/shopify-roas-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://rosybloomstudio.com/2027-planner-generator/shopify-roas-calculator/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shopify &amp; Amazon FBA Break-Even ROAS Calculator">
+<meta name="twitter:description" content="Break-even ROAS, max CPA by target margin and monthly profit simulation for Shopify and Amazon FBA. Free, no signup.">
+<meta name="twitter:image" content="https://rosybloomstudio.com/2027-planner-generator/shopify-roas-calculator/shopify-roas-preview.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6b57'/%3E%3Cpath d='M9 22V10h6.5a4 4 0 0 1 0 8H9' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M17 14h6M17 18h6M17 22h6' stroke='%23fff' stroke-width='1.5' stroke-linecap='round' opacity='.75'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Shopify & Amazon FBA Break-Even ROAS & Profit Margin Calculator",
+  "url": "https://rosybloomstudio.com/2027-planner-generator/shopify-roas-calculator/",
+  "description": "Free break-even ROAS calculator for Shopify and Amazon FBA sellers: referral and payment fees, fulfillment, COGS, tax, break-even ROAS, max CPA per target margin, daily and monthly profit simulation, CSV and JSON export.",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "Ecommerce advertising calculator",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "Amazon FBA, Shopify / DTC and Etsy fee presets",
+    "Break-even ROAS from referral, payment, fulfillment and COGS",
+    "Max CPA and target ROAS for 5-30% profit margins",
+    "Max CPC using your conversion rate",
+    "Daily and monthly profit simulation with ROAS sensitivity table",
+    "CSV and JSON export"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "RosyBloom Studio",
+    "url": "https://rosybloomstudio.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "RosyBloom Tools", "item": "https://rosybloomstudio.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Shopify & Amazon FBA Break-Even ROAS Calculator", "item": "https://rosybloomstudio.com/2027-planner-generator/shopify-roas-calculator/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How do I calculate break-even ROAS?", "acceptedAnswer": {"@type": "Answer", "text": "Break-even ROAS = revenue before tax ÷ contribution margin before ads. Example: a $34.99 sale with a $34.99 sale price, 15% Amazon referral fee, $4.75 FBA fulfillment, $8.00 COGS and $0.50 other costs leaves about $16.49 per order. Break-even ROAS is 34.99 ÷ 16.49 × 100 ≈ 212%. Any ROAS below that loses money on each sale."}},
+    {"@type": "Question", "name": "What is max CPA and how is it calculated?", "acceptedAnswer": {"@type": "Answer", "text": "Max CPA is the most you can pay in ads for one order and still hit your target profit margin. Max CPA = contribution before ads − revenue before tax × target margin %. Multiply max CPA by your conversion rate to get the maximum cost per click."}},
+    {"@type": "Question", "name": "Which Amazon FBA fees are included?", "acceptedAnswer": {"@type": "Answer", "text": "The calculator models the referral fee (typically 8-15% depending on category), the Fulfillment by Amazon fee per unit, and any inbound or prep cost you add as other variable cost. It does not include the monthly Professional selling plan, storage fees that vary by season, or advertising placement fees, which you can put in monthly fixed costs."}},
+    {"@type": "Question", "name": "What fees does the Shopify preset use?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify Payments at 2.9% + $0.30 per order (the standard rate on the Basic plan) and a shipping and fulfillment cost you enter per order. If you use a third-party payment gateway, the extra fee is usually 2% on Basic. Your Shopify subscription, apps and domains belong in monthly fixed costs."}},
+    {"@type": "Question", "name": "Is my data uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser. Inputs are saved only in this browser's localStorage, and no account or signup is needed."}}
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#1f221e;
+    --muted:#79807a;
+    --accent:#2f6b57;
+    --accent-soft:#8fb3a4;
+    --amber:#a8792a;
+    --danger:#9c4a34;
+    --line:#d7dbd3;
+    --hair:#e6e8e1;
+    --fill:#f7f8f4;
+    --paper:#fff;
+    --bg:#f4f4ef;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Times New Roman",serif;
+    --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+  a{color:inherit}
+  .wrap{width:min(1200px,100% - 36px);margin:0 auto}
+  .num{font-variant-numeric:tabular-nums}
+
+  /* header */
+  .site-head{border-bottom:1px solid var(--hair);background:rgba(244,244,239,.94);backdrop-filter:blur(6px);position:sticky;top:0;z-index:30}
+  .site-head .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
+  .brand{font-family:var(--serif);font-size:18.5px;letter-spacing:.01em;text-decoration:none;display:flex;align-items:baseline;gap:8px}
+  .brand small{font-family:var(--sans);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .head-right{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .head-link{font-size:12.5px;color:var(--muted);text-decoration:none;padding:6px 2px}
+  .head-link:hover{color:var(--ink)}
+  .lang-switch{font-size:11.5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 11px;text-decoration:none;color:#5d635a;white-space:nowrap}
+  .lang-switch:hover{border-color:var(--accent);color:var(--accent)}
+  .btn{font:inherit;font-size:14px;cursor:pointer;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:10px 20px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.18s ease}
+  .btn:hover{background:#111;border-color:#111}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn.ghost:hover{background:#fff;border-color:var(--muted)}
+  .btn.accent{background:var(--accent);border-color:var(--accent)}
+  .btn.accent:hover{filter:brightness(.94)}
+  .btn.small{font-size:12.5px;padding:7px 14px}
+
+  /* hero */
+  .hero{padding:40px 0 18px;max-width:880px}
+  .eyebrow{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin:0 0 13px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+  .eyebrow::after{content:"";height:1px;width:42px;background:var(--line)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4.2vw,44px);line-height:1.08;letter-spacing:-.015em;margin:0 0 14px}
+  .lede{font-size:16.5px;color:#4c5049;margin:0;max-width:700px}
+  .hero-tags{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0;padding:0;list-style:none}
+  .hero-tags li{font-size:11.5px;color:var(--accent);background:#eaf1ec;border:1px solid #d5e3da;border-radius:999px;padding:4px 11px}
+  .jump{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 0}
+  .jump a{font-size:12.5px;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px}
+  .jump a:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* ads */
+  .ad-slot{display:none;margin:24px 0;text-align:center}
+  .ad-slot[data-show="1"]{display:block;border:1px dashed var(--line);border-radius:12px;background:#fafaf6;padding:16px;min-height:96px}
+  .ad-slot[data-show="1"]::before{content:attr(data-label);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#b3b7ac}
+
+  /* section */
+  section.block{padding:26px 0 6px;scroll-margin-top:74px}
+  .sec-head{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin:0 0 16px}
+  .sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(21px,2.4vw,27px);margin:0;letter-spacing:-.01em}
+  .sec-head p{margin:0;font-size:13.5px;color:var(--muted);max-width:620px}
+  .sec-num{font-size:10.5px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
+
+  /* tool layout */
+  .tool{display:grid;grid-template-columns:360px minmax(0,1fr);gap:22px;align-items:start}
+  .controls{position:sticky;top:74px;background:#fff;border:1px solid var(--hair);border-radius:16px;padding:18px;max-height:calc(100vh - 96px);overflow:auto}
+  .controls h3{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:500;display:flex;align-items:center;gap:8px}
+  .controls h3::after{content:"";flex:1;height:1px;background:var(--hair)}
+  .grp{margin:0 0 16px}
+  .field{margin-bottom:12px}
+  .field:last-child{margin-bottom:0}
+  .field > label,.field-label{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+  select,input[type=text],input[type=number],textarea{width:100%;font:inherit;font-size:14px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 10px}
+  select{cursor:pointer}
+  input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid var(--accent-soft);outline-offset:1px}
+  .hint{font-size:11px;color:#9aa096;margin:5px 0 0;line-height:1.45}
+  .money-field{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fff}
+  .money-field .sym{padding:9px 0 9px 10px;font-size:12.5px;color:var(--muted);flex:0 0 auto;display:flex;align-items:center;white-space:nowrap}
+  .money-field input{border:0;border-radius:0;padding:9px 10px 9px 6px;font-size:14.5px;font-variant-numeric:tabular-nums;min-width:0}
+  .money-field:focus-within{outline:2px solid var(--accent-soft);outline-offset:-1px}
+  input[type=number]{-moz-appearance:textfield;appearance:textfield}
+  input[type=number]::-webkit-outer-spin-button,input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .controls-foot{display:flex;gap:7px;margin-top:14px;flex-wrap:wrap}
+  .controls-foot .btn{flex:1 1 0;min-width:0;padding:8px 6px;font-size:12px;white-space:nowrap}
+
+  /* results */
+  .results{min-width:0;display:flex;flex-direction:column;gap:16px}
+  .panel{background:#fff;border:1px solid var(--hair);border-radius:16px;padding:20px}
+  .panel h3{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;font-weight:500}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .kpi{background:var(--fill);border:1px solid var(--hair);border-radius:13px;padding:14px 15px;min-width:0}
+  .kpi .k{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+  .kpi .v{font-family:var(--serif);font-size:clamp(19px,2.4vw,26px);line-height:1.1;display:flex;align-items:baseline;gap:3px;letter-spacing:-.01em;flex-wrap:wrap}
+  .kpi .v small{font-family:var(--sans);font-size:11.5px;color:var(--muted)}
+  .kpi .sub{font-size:11px;color:#8d9389;margin-top:5px;line-height:1.4}
+  .kpi.hero-kpi{background:#f2f7f3;border-color:#d7e5db}
+  .kpi.hero-kpi .v{color:var(--accent)}
+  .kpi.warn{background:#fdf6ea;border-color:#f0e2c4}
+  .kpi.warn .v{color:var(--amber)}
+
+  table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+  table.tbl th,table.tbl td{padding:8px 9px;border-bottom:1px solid var(--hair);text-align:right;white-space:nowrap}
+  table.tbl th{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;border-bottom-color:var(--line)}
+  table.tbl th:first-child,table.tbl td:first-child{text-align:left;white-space:normal}
+  table.tbl tbody tr:last-child td{border-bottom:0}
+  table.tbl td.num{font-variant-numeric:tabular-nums}
+  table.tbl.tight th,table.tbl.tight td{padding:8px 6px;font-size:12.5px}
+  table.tbl.tight th{font-size:9.5px;letter-spacing:.04em}
+  table.tbl tr.total td{font-weight:600;border-top:1px solid var(--line)}
+  table.tbl tr.cur td{background:#f2f7f3;color:var(--accent);font-weight:600}
+  .scroll-x{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .scroll-x table{min-width:620px}
+  .muted{color:var(--muted)}
+  .neg{color:var(--danger)}
+  .pos{color:var(--accent)}
+  .callout{font-size:12px;color:#6b7168;background:#fafaf5;border:1px solid var(--hair);border-left:3px solid var(--accent-soft);border-radius:8px;padding:10px 12px;line-height:1.55;margin:14px 0 0}
+  .callout b{color:var(--ink)}
+  .export-row{display:flex;gap:8px;flex-wrap:wrap}
+  .export-note{font-size:11.5px;color:var(--muted);margin:10px 0 0;line-height:1.5}
+
+  /* guide */
+  .prose{max-width:820px;font-size:14.5px;color:#3d403b}
+  .prose h3{font-family:var(--serif);font-weight:400;font-size:19px;margin:22px 0 8px}
+  .prose p{margin:0 0 10px}
+  .prose ul{padding-left:18px;margin:6px 0 12px}
+  .prose li{margin:4px 0}
+  .formula{background:#fff;border:1px solid var(--hair);border-left:3px solid var(--accent);border-radius:10px;padding:12px 14px;font-size:13.5px;margin:10px 0 14px;line-height:1.7}
+  .formula code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:#f4f6f2;border:1px solid var(--hair);border-radius:5px;padding:1px 5px}
+  .faq{max-width:820px;margin-top:8px}
+  .faq details{background:#fff;border:1px solid var(--hair);border-radius:12px;padding:12px 16px;margin:0 0 8px}
+  .faq summary{cursor:pointer;font-size:14.5px;font-weight:600;list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{content:"+ ";color:var(--accent)}
+  .faq details[open] summary::before{content:"− "}
+  .faq p{margin:8px 0 0;font-size:13.5px;color:#4c5049;line-height:1.65}
+
+  /* promo */
+  .promo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .promo{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--hair);border-radius:14px;padding:18px 18px 16px;transition:.15s ease}
+  .promo:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .promo .tag{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:8px}
+  .promo h4{font-family:var(--serif);font-weight:400;font-size:17px;margin:0 0 6px;line-height:1.35}
+  .promo p{margin:0;font-size:12.5px;color:#6b7168;line-height:1.55}
+  .promo.gumroad{background:linear-gradient(180deg,#f6faf7,#fff);border-color:#d7e5db}
+  .promo .cta{display:inline-block;margin-top:12px;font-size:12.5px;color:var(--accent);font-weight:600}
+
+  /* footer */
+  .site-foot{border-top:1px solid var(--hair);margin-top:40px;padding:26px 0 40px;font-size:12.5px;color:var(--muted)}
+  .site-foot .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+  .site-foot a{color:#5d635a;text-decoration:none;border-bottom:1px solid var(--line)}
+  .site-foot .spacer{margin-left:auto;text-align:right}
+  .foot-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+
+  @media (max-width:1000px){
+    .tool{grid-template-columns:1fr}
+    .controls{position:static;max-height:none}
+    .kpis{grid-template-columns:1fr 1fr}
+    .kpi.hero-kpi{grid-column:1 / -1}
+  }
+  @media (max-width:600px){
+    .wrap{width:min(1200px,100% - 24px)}
+    .hero{padding:26px 0 8px}
+    .kpis{grid-template-columns:1fr}
+    .panel{padding:16px}
+    .controls{padding:15px}
+    .head-link.hide-sm{display:none}
+    .site-foot .spacer{margin-left:0;text-align:left}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../">RosyBloom<span aria-hidden="true">·</span>Tools<small>seller calculators</small></a>
+    <nav class="head-right">
+      <a class="head-link hide-sm" href="#calc">Calculator</a>
+      <a class="head-link hide-sm" href="#targets">Target margin</a>
+      <a class="head-link hide-sm" href="#sim">Simulation</a>
+      <a class="head-link hide-sm" href="#guide">How it works</a>
+      <a class="lang-switch" href="../roas-breakeven-calculator/" hreflang="ko" lang="ko">한국어</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <p class="eyebrow">Shopify · Amazon FBA · break-even ROAS</p>
+    <h1>Know your break-even ROAS<br>before you spend on ads.</h1>
+    <p class="lede">Tell it your sale price, referral and payment fees, fulfillment and COGS. You get the <b>ROAS where profit hits zero</b>, the <b>max CPA for each target margin</b>, and a <b>daily and monthly profit simulation</b> — with CSV and JSON export. No signup.</p>
+    <ul class="hero-tags">
+      <li>Free · no signup</li>
+      <li>Runs inside your browser</li>
+      <li>Shopify, Amazon FBA &amp; Etsy presets</li>
+    </ul>
+    <div class="jump">
+      <a href="#calc">① Break-even ROAS</a>
+      <a href="#targets">② Max CPA by margin</a>
+      <a href="#sim">③ Daily &amp; monthly profit</a>
+      <a href="#guide">④ How it works</a>
+    </div>
+  </div>
+
+  <div class="ad-slot" id="adTop" data-label="AdSense · top" data-slot="top"></div>
+
+  <!-- ============ 1. CALCULATOR ============ -->
+  <section class="block" id="calc">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Step 01</span>
+        <h2>Break-even ROAS · contribution per order</h2>
+      </div>
+      <p>Every field recalculates instantly. Your inputs stay in this browser.</p>
+    </div>
+
+    <div class="tool">
+      <form class="controls" id="calcForm" autocomplete="off" onsubmit="return false">
+        <div class="grp">
+          <h3>① Product</h3>
+          <div class="field">
+            <label for="preset">Channel preset</label>
+            <select id="preset">
+              <option value="amazon">Amazon FBA — 15% referral + FBA fee</option>
+              <option value="shopify">Shopify / DTC — 2.9% + $0.30</option>
+              <option value="etsy">Etsy — 6.5% + 3% + $0.25</option>
+              <option value="custom">Custom</option>
+            </select>
+            <p class="hint">Presets only fill the fee fields. Overwrite them with your actual rates.</p>
+          </div>
+          <div class="field">
+            <label for="price">Sale price (what the customer pays per unit)</label>
+            <div class="money-field"><span class="sym">$</span><input id="price" type="number" inputmode="decimal" step="0.01" min="0" value="34.99"></div>
+          </div>
+          <div class="field">
+            <label for="cost">Product cost — COGS per unit</label>
+            <div class="money-field"><span class="sym">$</span><input id="cost" type="number" inputmode="decimal" step="0.01" min="0" value="8.00"></div>
+            <p class="hint">Sourcing from China? Get your landed cost first in the <a href="../alibaba-fba-calculator/" style="color:var(--accent)">Alibaba &amp; 1688 landed cost calculator</a>.</p>
+          </div>
+          <div class="field">
+            <label for="fulfill">Fulfillment &amp; shipping per unit</label>
+            <div class="money-field"><span class="sym">$</span><input id="fulfill" type="number" inputmode="decimal" step="0.01" min="0" value="4.75"></div>
+            <p class="hint">Amazon FBA fulfillment fee, or your 3PL / self-fulfill shipping cost.</p>
+          </div>
+          <div class="field">
+            <label for="other">Other variable cost per unit (prep, packaging, returns)</label>
+            <div class="money-field"><span class="sym">$</span><input id="other" type="number" inputmode="decimal" step="0.01" min="0" value="0.50"></div>
+          </div>
+        </div>
+
+        <div class="grp">
+          <h3>② Fees &amp; tax</h3>
+          <div class="field">
+            <label for="referral">Referral / marketplace fee (%)</label>
+            <div class="money-field"><span class="sym">%</span><input id="referral" type="number" inputmode="decimal" step="0.1" min="0" value="15"></div>
+            <p class="hint">Amazon referral fee is usually 8–15% by category. Shopify = 0.</p>
+          </div>
+          <div class="pair">
+            <div class="field">
+              <label for="payPct">Payment fee (%)</label>
+              <div class="money-field"><span class="sym">%</span><input id="payPct" type="number" inputmode="decimal" step="0.1" min="0" value="0"></div>
+            </div>
+            <div class="field">
+              <label for="payFixed">Fixed per order</label>
+              <div class="money-field"><span class="sym">$</span><input id="payFixed" type="number" inputmode="decimal" step="0.01" min="0" value="0"></div>
+            </div>
+          </div>
+          <p class="hint">Shopify Payments: 2.9% + $0.30. Amazon collects payment itself, so 0.</p>
+          <div class="field">
+            <label for="vatRate">Sales tax / VAT included in the price (%)</label>
+            <div class="money-field"><span class="sym">%</span><input id="vatRate" type="number" inputmode="decimal" step="1" min="0" value="0"></div>
+            <p class="hint">US: leave 0 — sales tax is added at checkout. UK/EU: enter 20 if your listed price already includes VAT.</p>
+          </div>
+        </div>
+
+        <div class="grp">
+          <h3>③ Ads &amp; volume</h3>
+          <div class="field">
+            <label for="dailyQty">Orders per day</label>
+            <div class="money-field"><span class="sym">ord</span><input id="dailyQty" type="number" inputmode="numeric" step="1" min="0" value="20"></div>
+          </div>
+          <div class="pair">
+            <div class="field">
+              <label for="roas">Expected ROAS (%)</label>
+              <div class="money-field"><span class="sym">%</span><input id="roas" type="number" inputmode="decimal" step="10" min="0" value="400"></div>
+            </div>
+            <div class="field">
+              <label for="cvr">Conversion rate (%)</label>
+              <div class="money-field"><span class="sym">%</span><input id="cvr" type="number" inputmode="decimal" step="0.1" min="0" value="2.5"></div>
+            </div>
+          </div>
+          <p class="hint">ROAS = revenue before tax ÷ ad spend. Conversion rate is used only for the max CPC column.</p>
+          <div class="field">
+            <label for="fixed">Monthly fixed costs (optional)</label>
+            <div class="money-field"><span class="sym">$</span><input id="fixed" type="number" inputmode="decimal" step="10" min="0" value="0"></div>
+            <p class="hint">Shopify plan, apps, storage, software, team — anything monthly that does not scale with orders.</p>
+          </div>
+        </div>
+
+        <div class="controls-foot">
+          <button class="btn small ghost" type="button" id="resetBtn">Reset</button>
+          <button class="btn small ghost" type="button" id="copyBtn">Copy summary</button>
+        </div>
+      </form>
+
+      <div class="results">
+        <div class="panel">
+          <h3>Key results</h3>
+          <div class="kpis">
+            <div class="kpi hero-kpi">
+              <span class="k">Break-even ROAS</span>
+              <div class="v" id="kpiBepRoas">—</div>
+              <div class="sub" id="kpiBepSub">Below this ROAS, ads lose money.</div>
+            </div>
+            <div class="kpi">
+              <span class="k">Contribution before ads</span>
+              <div class="v" id="kpiMargin">—</div>
+              <div class="sub" id="kpiMarginSub">of net revenue —</div>
+            </div>
+            <div class="kpi">
+              <span class="k">Monthly profit (est.)</span>
+              <div class="v" id="kpiMonth">—</div>
+              <div class="sub" id="kpiMonthSub">—</div>
+            </div>
+          </div>
+
+          <div class="scroll-x" style="margin-top:16px">
+            <table class="tbl" id="unitTable">
+              <thead><tr><th>Per-order P&amp;L (before tax)</th><th>Amount</th><th>Note</th></tr></thead>
+              <tbody id="unitBody"></tbody>
+            </table>
+          </div>
+          <p class="callout" id="unitCallout"></p>
+        </div>
+
+        <div class="panel" id="targets">
+          <h3>Max CPA &amp; target ROAS by profit margin</h3>
+          <div class="scroll-x">
+            <table class="tbl tight" id="targetTable">
+              <thead><tr>
+                <th>Target profit margin<br>(of net revenue)</th>
+                <th>Max CPA<br>(ad spend per order)</th>
+                <th>% of price</th>
+                <th>ROAS needed</th>
+                <th>Max CPC<br>(at your CVR)</th>
+              </tr></thead>
+              <tbody id="targetBody"></tbody>
+            </table>
+          </div>
+          <p class="callout"><b>Max CPA = contribution before ads − net revenue × target margin %.</b> If your cost per order goes above this, the sale misses your target margin. Max CPC = max CPA × conversion rate, the most you can bid per click.</p>
+        </div>
+
+        <div class="panel" id="sim">
+          <h3>Daily &amp; monthly profit simulation</h3>
+          <div class="scroll-x">
+            <table class="tbl" id="simTable">
+              <thead><tr><th>Line</th><th>Daily</th><th>Monthly (30 days)</th></tr></thead>
+              <tbody id="simBody"></tbody>
+            </table>
+          </div>
+          <div class="scroll-x" style="margin-top:16px">
+            <table class="tbl tight" id="sensTable">
+              <thead><tr>
+                <th>ROAS</th>
+                <th>Profit per order<br>(after ads)</th>
+                <th>Daily profit<br>(before fixed)</th>
+                <th>Monthly profit<br>(after fixed)</th>
+                <th>Monthly ad spend</th>
+              </tr></thead>
+              <tbody id="sensBody"></tbody>
+            </table>
+          </div>
+          <p class="callout" id="simCallout"></p>
+        </div>
+
+        <div class="panel">
+          <h3>Export</h3>
+          <div class="export-row">
+            <button class="btn small accent" type="button" id="csvBtn">Download CSV</button>
+            <button class="btn small ghost" type="button" id="jsonBtn">Download JSON</button>
+            <button class="btn small ghost" type="button" id="printBtn">Print / Save PDF</button>
+          </div>
+          <p class="export-note">CSV opens directly in Excel or Google Sheets (UTF-8 with BOM). JSON contains your inputs plus the full results, including the target-margin table and ROAS sensitivity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ad-slot" id="adMid" data-label="AdSense · mid" data-slot="mid"></div>
+
+  <!-- ============ 2. GUIDE ============ -->
+  <section class="block" id="guide">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Step 02</span>
+        <h2>How the break-even ROAS is calculated</h2>
+      </div>
+      <p>One formula, but only if you subtract every fee first. Forget a fee and your break-even line sits too low.</p>
+    </div>
+
+    <div class="prose">
+      <div class="formula">
+        <code>Net revenue = sale price ÷ (1 + tax rate)</code><br>
+        <code>Contribution per order = net revenue − referral fee − payment fee − fulfillment − COGS − other variable cost</code><br>
+        <code>Break-even ROAS = net revenue ÷ contribution per order × 100</code>
+      </div>
+      <p>Take a $34.99 sale on Amazon FBA: a 15% referral fee ($5.25), $4.75 fulfillment, $8.00 COGS and $0.50 other cost leave about <b>$16.49</b> per order. Break-even ROAS is 34.99 ÷ 16.49 × 100 ≈ <b>212%</b>. Run your ads below 212% ROAS and every sale costs you money.</p>
+
+      <h3>Why ROAS instead of margin?</h3>
+      <p>Ad dashboards report revenue ÷ ad spend, so the break-even line has to be in the same unit. Break-even ROAS is simply the inverse of your contribution margin: a 50% contribution margin means a 200% break-even ROAS.</p>
+
+      <h3>Turn your target margin into a max CPA</h3>
+      <p>If you want to keep 15% of net revenue as profit, the most you can spend in ads for one order is <code>contribution − net revenue × 15%</code>. That is your <b>max CPA</b>. Divide it by your cost per click, or multiply it by conversion rate to get the <b>max CPC</b> you can bid. Compare that with your actual CPC in Google Ads or Amazon Ads.</p>
+
+      <h3>Fee benchmarks (as of 2026 — always confirm your own rates)</h3>
+      <div class="scroll-x">
+        <table class="tbl" style="min-width:560px;max-width:820px">
+          <thead><tr><th>Channel</th><th>Typical fees</th><th>What else to enter</th></tr></thead>
+          <tbody>
+            <tr><td>Amazon FBA</td><td class="num">Referral 8–15% + FBA fee</td><td>FBA fulfillment per unit in “Fulfillment &amp; shipping”; monthly Professional plan ($39.99) in fixed costs</td></tr>
+            <tr><td>Shopify / DTC</td><td class="num">2.9% + $0.30</td><td>Shopify Payments standard rate (Basic plan). Third-party gateway adds 2% on Basic</td></tr>
+            <tr><td>Etsy</td><td class="num">6.5% + 3% + $0.25</td><td>Transaction fee + payment processing; offsite ads can add 12–15%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint" style="margin-top:8px">Rates differ by category, plan, country and promotion. The preset values are starting points — put your actual invoice rates in for the most accurate line.</p>
+
+      <h3>How is tax handled?</h3>
+      <ul>
+        <li>If your listed price includes sales tax/VAT, the calculator strips it out to get net revenue.</li>
+        <li>US sales tax is normally added at checkout and passed through, so leave the tax rate at 0.</li>
+        <li>All fee lines are compared before tax, so a 10% VAT that you remit does not inflate your margin.</li>
+      </ul>
+    </div>
+
+    <div class="faq">
+      <details open><summary>What does a 200% break-even ROAS mean?</summary><p>Spend $100 on ads and make $200 in revenue and you break even. A ROAS below 200% means ad-driven contribution is less than the ad spend, so you lose money on those orders.</p></details>
+      <details><summary>Should I use gross revenue or net revenue for ROAS?</summary><p>This calculator uses revenue before tax (net revenue), which matches how most ad platforms report conversion value in Shopify and Amazon. If your platform reports tax-inclusive revenue, your reported ROAS will look slightly higher than the numbers here — keep that gap in mind.</p></details>
+      <details><summary>Where do FBA inbound shipping, storage and prep go?</summary><p>Per-unit prep or labeling goes in “Other variable cost per unit”. Inbound freight per unit can go there too, or in COGS if you already include it in landed cost. Monthly or seasonal storage and the Professional selling plan belong in “Monthly fixed costs”.</p></details>
+      <details><summary>How do I account for returns and refunds?</summary><p>Add your average return cost per order to “Other variable cost per unit”. For example, a 5% return rate with $8 of unrecoverable shipping per return adds about $0.40 per order.</p></details>
+      <details><summary>Can I save or export my scenario?</summary><p>Use <b>Download CSV</b> or <b>Download JSON</b> to keep your current inputs and results. Inputs also stay in this browser between visits. Export two or three scenarios and compare them side by side in a spreadsheet.</p></details>
+    </div>
+  </section>
+
+  <!-- ============ 3. RELATED ============ -->
+  <section class="block" id="more">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">More from RosyBloom</span>
+        <h2>Tools that pair well with this one</h2>
+      </div>
+    </div>
+    <div class="promo-grid">
+      <a class="promo" href="../alibaba-fba-calculator/">
+        <span class="tag">Free · English</span>
+        <h4>Alibaba &amp; 1688 Landed Cost + FBA Margin Calculator</h4>
+        <p>Turn an RMB or USD supplier quote into landed cost per unit with duty, VAT/GST and Section 301 — then compare Amazon FBA, Shopify and Etsy break-even prices.</p>
+        <span class="cta">Open calculator →</span>
+      </a>
+      <a class="promo" href="../roas-breakeven-calculator/" hreflang="ko" lang="ko">
+        <span class="tag">무료 · 한국어</span>
+        <h4>스마트스토어·쿠팡 ROAS 손익분기 계산기</h4>
+        <p>스마트스토어·쿠팡 로켓그로스·자사몰 수수료와 부가세를 넣으면 손익분기 ROAS, 최대 CPA, 일·월 순이익을 계산해 줍니다.</p>
+        <span class="cta">계산기 열기 →</span>
+      </a>
+      <a class="promo" href="../trade-docs-generator/">
+        <span class="tag">Free · EN/KO/中文</span>
+        <h4>Trade Documents Generator — PI · CI · PL</h4>
+        <p>One item list becomes a proforma invoice, commercial invoice and packing list with HS codes, Incoterms, weights and CBM. Printable on A4.</p>
+        <span class="cta">Open generator →</span>
+      </a>
+      <a class="promo gumroad" href="https://rosybloom01.gumroad.com/l/roas-breakeven-toolkit" target="_blank" rel="noopener">
+        <span class="tag">Gumroad · $7</span>
+        <h4>Ecommerce ROAS &amp; Break-Even Profit Toolkit</h4>
+        <p>Offline versions of this calculator (English + Korean), an Excel workbook with live formulas, CSV templates and a guide PDF — everything to plan ad budgets with your team.</p>
+        <span class="cta">See the toolkit →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <div><b style="color:var(--ink)">RosyBloom Tools</b> — seller calculators</div>
+      <div class="foot-links">
+        <a href="../">2027 Planner Generator</a>
+        <a href="../budget-calculator/">50/30/20 Budget Calculator</a>
+        <a href="../alibaba-fba-calculator/">Alibaba &amp; FBA Landed Cost</a>
+        <a href="../roas-breakeven-calculator/" hreflang="ko" lang="ko">한국어 · 스마트스토어 ROAS</a>
+        <a href="../trade-docs-generator/">Trade Documents Generator</a>
+        <a href="https://rosybloom01.gumroad.com/" target="_blank" rel="noopener">Gumroad</a>
+        <a href="https://rosybloomstudio.com/about/">About</a>
+        <a href="https://rosybloomstudio.com/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/refund/">Refund Policy</a>
+      </div>
+    </div>
+    <div class="spacer">
+      <div>For planning only. Fee rates, tax rules and fulfillment costs change by category, plan and country.</div>
+      <div style="margin-top:4px">Inputs are kept only in your browser (localStorage).</div>
+    </div>
+  </div>
+</footer>
+
+<script id="core">
+/*==CORE-START==*/
+var SR = SR || {};
+(function (NS) {
+  'use strict';
+
+  function num(v) {
+    if (v === null || v === undefined) return 0;
+    var n = parseFloat(String(v).replace(/[^0-9.\-]/g, ''));
+    return isFinite(n) ? n : 0;
+  }
+  NS.num = num;
+  NS.TARGETS = [5, 10, 15, 20, 25, 30];
+  NS.SENS_ROAS = [150, 200, 300, 400, 500, 600, 800, 1000];
+
+  NS.calc = function (raw) {
+    var i = raw || {};
+    var P = Math.max(0, num(i.price));
+    var vRate = Math.max(0, num(i.vatRate)) / 100;
+    var C = Math.max(0, num(i.cost));
+    var fulfill = Math.max(0, num(i.fulfill));
+    var other = Math.max(0, num(i.other));
+    var referral = Math.max(0, num(i.referral)) / 100;
+    var payPct = Math.max(0, num(i.payPct)) / 100;
+    var payFixed = Math.max(0, num(i.payFixed));
+    var q = Math.max(0, num(i.dailyQty));
+    var roas = Math.max(0, num(i.roas)) / 100;
+    var fixed = Math.max(0, num(i.fixed));
+    var cvr = Math.max(0, num(i.cvr)) / 100;
+
+    var S = P / (1 + vRate);
+    var vatOut = P - S;
+    var refGross = P * referral;
+    var refNet = refGross / (1 + vRate);
+    var payGross = P * payPct + payFixed;
+    var payNet = (P * payPct + payFixed) / (1 + vRate);
+    var fulNet = fulfill / (1 + vRate);
+    var inputVat = (refGross - refNet) + (P * payPct - P * payPct / (1 + vRate)) + (fulfill - fulNet) + (C + other) * vRate;
+    var vatPay = vatOut - inputVat;
+    var m = S - refNet - payNet - fulNet - C - other;
+    var mPct = S > 0 ? (m / S) * 100 : 0;
+    var bepRoas = m > 0 ? (S / m) * 100 : null;
+
+    var targets = NS.TARGETS.map(function (t) {
+      var cpa = m - S * t / 100;
+      var ok = cpa > 0;
+      return {
+        t: t,
+        cpa: ok ? cpa : 0,
+        cpaPct: P > 0 ? (ok ? cpa / P * 100 : 0) : 0,
+        roas: ok ? (S / cpa) * 100 : null,
+        cpc: ok ? cpa * cvr : 0,
+        ok: ok
+      };
+    });
+
+    var dayRev = q * S;
+    var dayAd = roas > 0 ? dayRev / roas : 0;
+    var profitPerOrder = roas > 0 ? m - S / roas : m;
+    var dayProfit = q * m - dayAd;
+    var monthProfit = dayProfit * 30 - fixed;
+    var monthRev = dayRev * 30;
+    var monthAd = dayAd * 30;
+    var monthGross = q * m * 30;
+    var bepUnitsMonth = null;
+    if (profitPerOrder > 0) {
+      bepUnitsMonth = fixed > 0 ? Math.ceil(fixed / profitPerOrder) : 0;
+    }
+
+    var sens = NS.SENS_ROAS.map(function (r) {
+      var rr = r / 100;
+      var ad = q * S * 30 / rr;
+      var mo = q * m * 30 - ad - fixed;
+      var perOrder = m - S / rr;
+      return { roas: r, perOrder: perOrder, dayProfit: q * m - (q * S) / rr, monthProfit: mo, monthAd: ad };
+    });
+
+    return {
+      P: P, vRate: vRate * 100, C: C, fulfill: fulfill, other: other, referral: referral * 100,
+      payPct: payPct * 100, payFixed: payFixed,
+      q: q, roasPct: roas * 100, fixed: fixed, cvrPct: cvr * 100,
+      S: S, vatOut: vatOut, refGross: refGross, refNet: refNet, payGross: payGross, payNet: payNet,
+      fulNet: fulNet, inputVat: inputVat, vatPay: vatPay,
+      m: m, mPct: mPct, bepRoas: bepRoas, targets: targets,
+      dayRev: dayRev, dayAd: dayAd, profitPerOrder: profitPerOrder,
+      dayProfit: dayProfit, monthProfit: monthProfit, monthRev: monthRev,
+      monthAd: monthAd, monthGross: monthGross,
+      bepUnitsMonth: bepUnitsMonth, sens: sens
+    };
+  };
+})(SR);
+/*==CORE-END==*/
+</script>
+
+<script id="app">
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var K_INPUTS = 'rosybloom_shopify_roas_inputs_v1';
+
+  var PRESETS = {
+    amazon:  { referral: 15,   payPct: 0,   payFixed: 0,    fulfill: 4.75 },
+    shopify: { referral: 0,    payPct: 2.9, payFixed: 0.30, fulfill: 5.50 },
+    etsy:    { referral: 6.5,  payPct: 3,   payFixed: 0.25, fulfill: 5.50 }
+  };
+  var DEFAULTS = {
+    preset: 'amazon', price: 34.99, cost: 8.00, fulfill: 4.75, other: 0.50,
+    referral: 15, payPct: 0, payFixed: 0, vatRate: 0,
+    dailyQty: 20, roas: 400, cvr: 2.5, fixed: 0
+  };
+  var FIELDS = ['preset', 'price', 'cost', 'fulfill', 'other', 'referral', 'payPct', 'payFixed', 'vatRate', 'dailyQty', 'roas', 'cvr', 'fixed'];
+
+  function fmt(n, d) {
+    if (n === null || n === undefined || !isFinite(n)) return '—';
+    var x = Number(n);
+    var neg = x < 0;
+    x = Math.abs(x);
+    var s = d === undefined
+      ? Math.round(x).toLocaleString('en-US')
+      : x.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+    return (neg ? '-' : '') + s;
+  }
+  function usd(n, d) { return '$' + fmt(n, d); }
+  function pct(n, d) { return n === null || n === undefined || !isFinite(n) ? '—' : fmt(n, d === undefined ? 0 : d) + '%'; }
+  function signed(n) {
+    if (n === null || n === undefined || !isFinite(n)) return '—';
+    return (n > 0 ? '+$' : (n < 0 ? '-$' : '$')) + fmt(Math.abs(n));
+  }
+  function money(n) { return n < 0 ? '-$' + fmt(Math.abs(n)) : '$' + fmt(Math.abs(n)); }
+  function cls(n) { return n < 0 ? 'neg' : (n > 0 ? 'pos' : ''); }
+
+  function readInputs() {
+    var o = {};
+    FIELDS.forEach(function (k) {
+      var el = $(k);
+      o[k] = el.type === 'number' ? (el.value === '' ? 0 : parseFloat(el.value)) : el.value;
+    });
+    return o;
+  }
+  function writeInputs(o) {
+    FIELDS.forEach(function (k) {
+      var el = $(k);
+      if (el.type === 'number') el.value = (o[k] === undefined || o[k] === null) ? '' : o[k];
+      else el.value = o[k] || DEFAULTS[k];
+    });
+  }
+  function saveInputs(o) { try { localStorage.setItem(K_INPUTS, JSON.stringify(o)); } catch (e) {} }
+  function loadInputs() { try { var s = localStorage.getItem(K_INPUTS); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
+
+  var lastResult = null;
+
+  function paint() {
+    var inp = readInputs();
+    var r = SR.calc(inp);
+    lastResult = { inputs: inp, result: r };
+
+    if (r.bepRoas === null) {
+      $('kpiBepRoas').textContent = 'n/a';
+      $('kpiBepSub').textContent = 'Contribution per order is $0 or less — check price, COGS and fees.';
+    } else {
+      $('kpiBepRoas').innerHTML = fmt(r.bepRoas) + '<small>%</small>';
+      $('kpiBepSub').textContent = 'Below this ROAS, every ad-driven sale loses money.';
+    }
+    $('kpiMargin').innerHTML = (r.m < 0 ? '-$' : '$') + fmt(Math.abs(r.m), 2);
+    $('kpiMarginSub').textContent = pct(r.mPct, 1) + ' of net revenue';
+    $('kpiMonth').innerHTML = (r.monthProfit < 0 ? '-$' : '$') + fmt(Math.abs(r.monthProfit), 2);
+    $('kpiMonth').parentNode.className = 'kpi' + (r.monthProfit < 0 ? ' warn' : '');
+    $('kpiMonthSub').textContent = signed(r.dayProfit) + '/day · ROAS ' + pct(r.roasPct, 0) + ' · ' + fmt(r.q) + ' orders/day';
+
+    var rows = [
+      ['Sale price (customer pays)', money(r.P), 'Tax-inclusive if a tax rate is set'],
+      ['− Sales tax / VAT', '-' + money(r.vatOut), 'Remitted, not revenue'],
+      ['= Net revenue', money(r.S), 'Revenue before tax'],
+      ['− Referral / marketplace fee', '-' + money(r.refNet), r.referral + '% of price (net of tax)'],
+      ['− Payment processing fee', '-' + money(r.payNet), r.payPct + '% + ' + usd(r.payFixed, 2) + ' per order'],
+      ['− Fulfillment & shipping', '-' + money(r.fulNet), 'FBA fee or your shipping cost per unit'],
+      ['− Product cost (COGS)', '-' + money(r.C), 'Landed cost per unit'],
+      ['− Other variable cost', '-' + money(r.other), 'Prep, packaging, returns reserve'],
+      ['= Contribution before ads', money(r.m), 'Margin ' + pct(r.mPct, 1) + ' of net revenue'],
+      ['Info · estimated tax due per order', money(r.vatPay), 'Output tax − input tax']
+    ];
+    var html = '';
+    rows.forEach(function (row, idx) {
+      var tr = (idx === 2 || idx === 8) ? ' class="total"' : '';
+      html += '<tr' + tr + '><td>' + row[0] + '</td><td class="num">' + row[1] + '</td><td class="muted" style="text-align:left;white-space:normal;font-size:11.5px">' + row[2] + '</td></tr>';
+    });
+    $('unitBody').innerHTML = html;
+    $('unitCallout').innerHTML = r.bepRoas === null
+      ? '<b>Contribution is $0 or less</b>, so no ROAS can make ads profitable. Raise the price or cut COGS and fees first.'
+      : 'Break-even ROAS <b>' + fmt(r.bepRoas) + '%</b> = net revenue ' + money(r.S) + ' ÷ contribution ' + money(r.m) + ' × 100. Above this ROAS, profit is left after ad spend.';
+
+    var th = '';
+    r.targets.forEach(function (t) {
+      th += '<tr' + (!t.ok ? ' class="neg"' : '') + '><td>' + t.t + '%</td>' +
+        (t.ok
+          ? '<td class="num">' + money(t.cpa) + '</td><td class="num">' + pct(t.cpaPct, 1) + '</td><td class="num">' + fmt(t.roas) + '%</td><td class="num">' + money(t.cpc) + '</td>'
+          : '<td class="num" colspan="4" style="text-align:left">Not possible — contribution (' + money(r.m) + ') is below that profit target</td>') +
+        '</tr>';
+    });
+    $('targetBody').innerHTML = th;
+
+    $('simBody').innerHTML =
+      '<tr><td>Revenue (net of tax)</td><td class="num">' + money(r.dayRev) + '</td><td class="num">' + money(r.monthRev) + '</td></tr>' +
+      '<tr><td>Ad spend (at ' + fmt(r.roasPct) + '% ROAS)</td><td class="num">' + money(r.dayAd) + '</td><td class="num">' + money(r.monthAd) + '</td></tr>' +
+      '<tr><td>Contribution before ads</td><td class="num">' + money(r.q * r.m) + '</td><td class="num">' + money(r.monthGross) + '</td></tr>' +
+      '<tr' + (r.dayProfit < 0 ? ' class="neg"' : '') + '><td>Operating profit (before fixed)</td><td class="num">' + signed(r.dayProfit) + '</td><td class="num">' + signed(r.dayProfit * 30) + '</td></tr>' +
+      '<tr class="total ' + (r.monthProfit < 0 ? 'neg' : 'pos') + '"><td>Net profit (after monthly fixed)</td><td class="num">' + signed(r.monthProfit / 30) + '</td><td class="num">' + signed(r.monthProfit) + '</td></tr>';
+
+    var sh = '';
+    r.sens.forEach(function (s) {
+      var isCur = Math.abs(s.roas - r.roasPct) < 0.5;
+      sh += '<tr' + (isCur ? ' class="cur"' : '') + '>' +
+        '<td>' + s.roas + '%' + (isCur ? ' ←' : '') + '</td>' +
+        '<td class="num ' + cls(s.perOrder) + '">' + signed(s.perOrder) + '</td>' +
+        '<td class="num ' + cls(s.dayProfit) + '">' + signed(s.dayProfit) + '</td>' +
+        '<td class="num ' + cls(s.monthProfit) + '">' + signed(s.monthProfit) + '</td>' +
+        '<td class="num">' + money(s.monthAd) + '</td></tr>';
+    });
+    $('sensBody').innerHTML = sh;
+
+    var po = r.profitPerOrder;
+    var msg;
+    if (!(r.roasPct > 0)) {
+      msg = 'Enter an expected ROAS to see daily and monthly profit.';
+    } else if (po <= 0) {
+      msg = '<b>At ' + fmt(r.roasPct) + '% ROAS, each order loses ' + money(Math.abs(po)) + '.</b> That is below your break-even ROAS of ' + (r.bepRoas === null ? '—' : fmt(r.bepRoas) + '%') + ', so more volume means more loss.';
+    } else if (r.fixed > 0) {
+      msg = 'After ads, each order leaves <b>' + signed(po) + '</b>. To cover monthly fixed costs of ' + money(r.fixed) + ' you need <b>' + fmt(r.bepUnitsMonth) + ' orders per month</b> (' + fmt(r.bepUnitsMonth / 30) + '/day).';
+    } else {
+      msg = 'After ads, each order leaves <b>' + signed(po) + '</b>. Add monthly fixed costs to also see your break-even order volume.';
+    }
+    $('simCallout').innerHTML = msg;
+  }
+
+  function download(name, text, mime) {
+    var blob = new Blob([text], { type: mime });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 400);
+  }
+  function csvCell(v) {
+    var s = String(v === null || v === undefined ? '' : v);
+    return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  }
+  function toCsv(rows) { return '\ufeff' + rows.map(function (r) { return r.map(csvCell).join(','); }).join('\r\n') + '\r\n'; }
+
+  function buildCsv(d) {
+    var i = d.inputs, r = d.result;
+    var rows = [
+      ['RosyBloom Studio — Shopify & Amazon FBA Break-Even ROAS Calculator'],
+      ['Source', 'https://rosybloomstudio.com/2027-planner-generator/shopify-roas-calculator/'],
+      ['Exported at', new Date().toISOString()],
+      [],
+      ['Section', 'Item', 'Value', 'Unit']
+    ];
+    rows.push(['Input', 'Channel preset', i.preset, '']);
+    rows.push(['Input', 'Sale price (customer pays)', r.P, 'USD']);
+    rows.push(['Input', 'Product cost (COGS)', r.C, 'USD']);
+    rows.push(['Input', 'Fulfillment & shipping per unit', r.fulfill, 'USD']);
+    rows.push(['Input', 'Other variable cost per unit', r.other, 'USD']);
+    rows.push(['Input', 'Referral / marketplace fee', r.referral, '%']);
+    rows.push(['Input', 'Payment fee', r.payPct, '%']);
+    rows.push(['Input', 'Payment fixed fee per order', r.payFixed, 'USD']);
+    rows.push(['Input', 'Sales tax / VAT included in price', r.vRate, '%']);
+    rows.push(['Input', 'Orders per day', r.q, 'orders']);
+    rows.push(['Input', 'Expected ROAS', r.roasPct, '%']);
+    rows.push(['Input', 'Conversion rate', r.cvrPct, '%']);
+    rows.push(['Input', 'Monthly fixed costs', r.fixed, 'USD']);
+    rows.push([]);
+    rows.push(['Result', 'Net revenue', Math.round(r.S * 100) / 100, 'USD']);
+    rows.push(['Result', 'Referral fee (net)', Math.round(r.refNet * 100) / 100, 'USD']);
+    rows.push(['Result', 'Payment fee (net)', Math.round(r.payNet * 100) / 100, 'USD']);
+    rows.push(['Result', 'Fulfillment (net)', Math.round(r.fulNet * 100) / 100, 'USD']);
+    rows.push(['Result', 'Estimated tax due per order', Math.round(r.vatPay * 100) / 100, 'USD']);
+    rows.push(['Result', 'Contribution before ads', Math.round(r.m * 100) / 100, 'USD']);
+    rows.push(['Result', 'Contribution margin', Math.round(r.mPct * 10) / 10, '%']);
+    rows.push(['Result', 'Break-even ROAS', r.bepRoas === null ? '' : Math.round(r.bepRoas * 10) / 10, '%']);
+    rows.push(['Result', 'Profit per order after ads', Math.round(r.profitPerOrder * 100) / 100, 'USD']);
+    rows.push(['Result', 'Daily operating profit (before fixed)', Math.round(r.dayProfit * 100) / 100, 'USD']);
+    rows.push(['Result', 'Monthly net profit (after fixed)', Math.round(r.monthProfit * 100) / 100, 'USD']);
+    rows.push(['Result', 'Break-even orders per month', r.bepUnitsMonth === null ? '' : r.bepUnitsMonth, 'orders']);
+    rows.push([]);
+    rows.push(['Target margin (%)', 'Max CPA (USD)', 'Max CPA (% of price)', 'ROAS needed (%)', 'Max CPC (USD)']);
+    r.targets.forEach(function (t) {
+      rows.push([t.t, t.ok ? Math.round(t.cpa * 100) / 100 : 0, t.ok ? Math.round(t.cpaPct * 10) / 10 : 0, t.ok ? Math.round(t.roas) : '', t.ok ? Math.round(t.cpc * 100) / 100 : 0]);
+    });
+    rows.push([]);
+    rows.push(['ROAS (%)', 'Profit per order (USD)', 'Daily profit (USD)', 'Monthly profit (USD)', 'Monthly ad spend (USD)']);
+    r.sens.forEach(function (s) {
+      rows.push([s.roas, Math.round(s.perOrder * 100) / 100, Math.round(s.dayProfit * 100) / 100, Math.round(s.monthProfit * 100) / 100, Math.round(s.monthAd * 100) / 100]);
+    });
+    return toCsv(rows);
+  }
+
+  function buildJson(d) {
+    return JSON.stringify({
+      brand: 'RosyBloom Studio',
+      source: 'https://rosybloomstudio.com/2027-planner-generator/shopify-roas-calculator/',
+      generatedAt: new Date().toISOString(),
+      inputs: d.inputs,
+      result: d.result
+    }, null, 2);
+  }
+
+  function summaryText(d) {
+    var r = d.result;
+    return 'RosyBloom Studio · Shopify & Amazon FBA Break-Even ROAS Calculator\n' +
+      'Price ' + money(r.P) + ' | referral ' + r.referral + '% | payment ' + r.payPct + '% + ' + usd(r.payFixed, 2) + ' | fulfillment ' + money(r.fulfill) + ' | COGS ' + money(r.C) + '\n' +
+      'Net revenue ' + money(r.S) + ' | contribution before ads ' + money(r.m) + ' (' + pct(r.mPct, 1) + ')\n' +
+      'Break-even ROAS ' + (r.bepRoas === null ? '—' : fmt(r.bepRoas) + '%') + '\n' +
+      'ROAS ' + pct(r.roasPct) + ' · ' + fmt(r.q) + ' orders/day → monthly net profit ' + signed(r.monthProfit);
+  }
+
+  FIELDS.forEach(function (k) {
+    var el = $(k);
+    el.addEventListener('input', function () {
+      if (k === 'preset') return;
+      $('preset').value = 'custom';
+      saveInputs(readInputs());
+      paint();
+    });
+    el.addEventListener('change', function () {
+      if (k === 'preset') {
+        var p = PRESETS[el.value];
+        if (p) {
+          $('referral').value = p.referral;
+          $('payPct').value = p.payPct;
+          $('payFixed').value = p.payFixed;
+          $('fulfill').value = p.fulfill;
+        }
+      }
+      saveInputs(readInputs());
+      paint();
+    });
+  });
+
+  $('resetBtn').addEventListener('click', function () {
+    writeInputs(DEFAULTS);
+    saveInputs(DEFAULTS);
+    paint();
+  });
+  $('copyBtn').addEventListener('click', function () {
+    var txt = summaryText(lastResult);
+    var done = function () { $('copyBtn').textContent = 'Copied'; setTimeout(function () { $('copyBtn').textContent = 'Copy summary'; }, 1400); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(done).catch(function () { fallbackCopy(txt); done(); });
+    } else { fallbackCopy(txt); done(); }
+  });
+  function fallbackCopy(txt) {
+    var ta = document.createElement('textarea');
+    ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    ta.remove();
+  }
+  $('csvBtn').addEventListener('click', function () {
+    download('shopify-roas-calculator.csv', buildCsv(lastResult), 'text/csv;charset=utf-8');
+  });
+  $('jsonBtn').addEventListener('click', function () {
+    download('shopify-roas-calculator.json', buildJson(lastResult), 'application/json;charset=utf-8');
+  });
+  $('printBtn').addEventListener('click', function () { window.print(); });
+
+  var ADS = { client: '', slots: { top: '', mid: '' } };
+  (function ads() {
+    var preview = /[?&]ads=preview/.test(location.search);
+    var slots = document.querySelectorAll('.ad-slot');
+    Array.prototype.forEach.call(slots, function (el) {
+      if (preview) el.setAttribute('data-show', '1');
+    });
+    if (!ADS.client) return;
+    Array.prototype.forEach.call(slots, function (el) {
+      var s = document.createElement('ins');
+      s.className = 'adsbygoogle';
+      s.style.display = 'block';
+      s.setAttribute('data-ad-client', ADS.client);
+      s.setAttribute('data-ad-slot', ADS.slots[el.getAttribute('data-slot')] || '');
+      s.setAttribute('data-full-width-responsive', 'true');
+      el.setAttribute('data-show', '1');
+      el.appendChild(s);
+      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+    });
+  })();
+
+  var saved = loadInputs();
+  writeInputs(saved || DEFAULTS);
+  paint();
+})();
+</script>
+</body>
+</html>

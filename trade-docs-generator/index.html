@@ -238,6 +238,25 @@
   .lic-status.err{background:#fbeeea;color:#7d3a26;border:1px solid #f0d6cd}
   .lic-status.info{background:#f2f3ee;color:#4c514a;border:1px solid var(--hair)}
 
+  /* result → Pro upsell */
+  .pro-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:18px;align-items:start;background:linear-gradient(180deg,#f2f8f4,#fff);border:1px solid #cfe3d6;border-left:4px solid var(--accent);border-radius:16px;padding:20px 22px;margin:16px 0 0}
+  .pro-cta-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:6px;font-weight:600}
+  .pro-cta h3{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.3;margin:0 0 8px}
+  .pro-cta h3 em{font-style:normal;color:var(--accent);white-space:nowrap}
+  .pro-cta-now{font-size:12.5px;color:#3f453e;background:#fff;border:1px solid var(--hair);border-radius:9px;padding:8px 11px;margin:0 0 10px;line-height:1.55;max-width:100%}
+  .pro-cta-now b{font-variant-numeric:tabular-nums}
+  .pro-cta-list{list-style:none;margin:0 0 10px;padding:0;font-size:13px}
+  .pro-cta-list li{display:flex;gap:8px;padding:4px 0;line-height:1.45}
+  .pro-cta-list .ck{color:var(--accent);font-weight:700;flex:0 0 auto}
+  .pro-cta-free{font-size:11.5px;color:var(--muted);line-height:1.5;margin:0}
+  .pro-cta-side{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .pro-cta-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .pro-cta-price b{font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:-.02em}
+  .pro-cta-price span{font-size:11.5px;color:var(--muted)}
+  .pro-cta-btn{width:100%}
+  .pro-cta-side .hint{margin:0}
+  @media (max-width:760px){.pro-cta{grid-template-columns:1fr;padding:16px 16px 14px}}
+
   /* footer */
   .site-foot{border-top:1px solid var(--hair);margin-top:20px;padding:22px 0 40px;font-size:12px;color:var(--muted)}
   .site-foot .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}
@@ -275,7 +294,7 @@
   @page{size:A4;margin:0}
   @media print{
     html,body{background:#fff}
-    .site-head,.hero,.ad-slot,.controls,.docs-head,.tabs,.docs-bar,.pro-sec,.site-foot,.toast,.modal{display:none!important}
+    .site-head,.hero,.ad-slot,.controls,.docs-head,.tabs,.docs-bar,.pro-cta,.pro-sec,.site-foot,.toast,.modal{display:none!important}
     .wrap{width:auto;margin:0}
     .tool{display:block;padding:0}
     .stage{background:#fff;border:0;border-radius:0;padding:0;overflow:visible}
@@ -589,6 +608,27 @@ MADE IN CHINA</textarea>
           <div class="zoom-inner" id="sheets"></div>
         </div>
       </div>
+
+      <section class="pro-cta" id="resultCta" aria-label="Pro">
+        <div class="pro-cta-main">
+          <span class="pro-cta-kicker" data-i18n="cta.kicker">Your documents, next step</span>
+          <h3 data-i18n="cta.h">Remove the watermark and keep your clients, items and seal with Pro · US$9/month</h3>
+          <p class="pro-cta-now" id="ctaNow">Live documents: …</p>
+          <ul class="pro-cta-list">
+            <li><span class="ck">✓</span><span data-i18n="cta.f1">No watermark on the Proforma Invoice, Commercial Invoice and Packing List</span></li>
+            <li><span class="ck">✓</span><span data-i18n="cta.f2">Your company seal / signature image on every sheet</span></li>
+            <li><span class="ck">✓</span><span data-i18n="cta.f3">Unlimited exporter / importer presets</span></li>
+            <li><span class="ck">✓</span><span data-i18n="cta.f4">Item CSV import and export (fill 100 lines at once)</span></li>
+          </ul>
+          <p class="pro-cta-free" data-i18n="cta.free">Free: all 3 documents, PDF print, 1 saved preset, small footer watermark.</p>
+        </div>
+        <div class="pro-cta-side">
+          <div class="pro-cta-price"><b data-i18n="cta.price">US$9</b><span data-i18n="cta.per">/ month · cancel anytime</span></div>
+          <a class="btn accent pro-cta-btn" id="ctaBuy" href="https://rosybloom01.gumroad.com/l/trade-docs-pro?utm_source=webtool&amp;utm_medium=result_cta" target="_blank" rel="noopener" data-i18n="cta.buy">Upgrade to Pro →</a>
+          <button class="btn ghost small" type="button" data-open-modal data-i18n="cta.have">Already subscribed? Enter license key</button>
+          <p class="hint" data-i18n="cta.hint">One license key unlocks this browser. After checkout, the key is in your Gumroad receipt email.</p>
+        </div>
+      </section>
     </section>
   </div>
 
@@ -962,6 +1002,17 @@ TD.L = {
     'pro.licP': 'Your key is in the Gumroad receipt email. Verification runs here in your browser against the official Gumroad API (api.gumroad.com/v2/licenses/verify).',
     'pro.activate': 'Activate', 'pro.off': 'Deactivate on this browser',
     'pro.licNote': 'The key is stored only in this browser and never sent anywhere except the Gumroad API. Switching machines just means entering the same key again.',
+    'cta.kicker': 'Your documents, next step',
+    'cta.h': 'Remove the watermark and keep your clients, items and seal with Pro · US$9/month',
+    'cta.now': 'Live documents: {items} items · invoice total {total} — updates as you type.',
+    'cta.f1': 'No watermark on the Proforma Invoice, Commercial Invoice and Packing List',
+    'cta.f2': 'Your company seal / signature image on every sheet',
+    'cta.f3': 'Unlimited exporter / importer presets',
+    'cta.f4': 'Item CSV import and export (fill 100 lines at once)',
+    'cta.free': 'Free: all 3 documents, PDF print, 1 saved preset, small footer watermark.',
+    'cta.price': 'US$9', 'cta.per': '/ month · cancel anytime',
+    'cta.buy': 'Upgrade to Pro →', 'cta.have': 'Already subscribed? Enter license key',
+    'cta.hint': 'One license key unlocks this browser. After checkout, the key is in your Gumroad receipt email.',
     'foot.planner': '2027 planner generator', 'foot.budget': '50/30/20 budget calculator', 'foot.hub': 'All free tools',
     'foot.privacy': 'Privacy policy', 'foot.about': 'About',
     'foot.note': 'These are working documents, not legal or customs advice. Duty rates, HS classifications and Incoterms obligations depend on the product, the destination and the contract — check them with your broker.',
@@ -1054,6 +1105,17 @@ TD.L = {
     'pro.licP': '키는 Gumroad 영수증 메일에 있습니다. 검증은 Gumroad 공식 API(api.gumroad.com/v2/licenses/verify)로 이 브라우저에서 직접 합니다.',
     'pro.activate': '활성화', 'pro.off': '이 브라우저에서 해제',
     'pro.licNote': '키는 이 브라우저에만 저장되고 Gumroad API 외에는 어디로도 전송되지 않습니다. 기기를 바꾸면 같은 키를 다시 넣으면 됩니다.',
+    'cta.kicker': '지금 만든 서류, 다음 단계',
+    'cta.h': '워터마크를 없애고 거래처·품목·직인을 저장하려면 Pro · US$9/월',
+    'cta.now': '현재 서류: 품목 {items}줄 · 인보이스 합계 {total} — 입력하면 바로 바뀝니다.',
+    'cta.f1': '견적송장·상업송장·포장명세서 세 장 모두 워터마크 없음',
+    'cta.f2': '회사 직인·서명 이미지를 서류에 삽입',
+    'cta.f3': '수출자·수입자 프리셋 무제한 저장',
+    'cta.f4': '품목 CSV 가져오기·내보내기 (한 번에 100줄)',
+    'cta.free': '무료: 서류 3종·PDF 출력·프리셋 1개·하단 작은 워터마크.',
+    'cta.price': 'US$9', 'cta.per': '/월 · 언제든 해지',
+    'cta.buy': 'Pro로 업그레이드 →', 'cta.have': '이미 구독 중? 라이선스 키 넣기',
+    'cta.hint': '라이선스 키 1개로 이 브라우저에 활성화됩니다. 결제 후 Gumroad 영수증 메일의 키를 넣어 주세요.',
     'foot.planner': '2027 플래너 생성기', 'foot.budget': '50/30/20 예산 계산기', 'foot.hub': '무료 도구 전체',
     'foot.privacy': '개인정보처리방침', 'foot.about': '사이트 소개',
     'foot.note': '실무용 서류 양식이며 법률·통관 자문이 아닙니다. 관세율·HS 분류·인코텀즈 의무는 품목·도착지·계약에 따라 다르니 관세사와 확인하세요.',
@@ -1146,6 +1208,17 @@ TD.L = {
     'pro.licP': '密钥在 Gumroad 收据邮件中。校验在你的浏览器里直接调用 Gumroad 官方 API（api.gumroad.com/v2/licenses/verify）完成。',
     'pro.activate': '激活', 'pro.off': '在此浏览器停用',
     'pro.licNote': '密钥只保存在本浏览器，除 Gumroad API 外不会发送到任何地方。换设备时重新输入同一密钥即可。',
+    'cta.kicker': '单据已生成，下一步',
+    'cta.h': '去除水印，保存客户、品项与印章 — Pro · US$9/月',
+    'cta.now': '当前单据：{items} 个品项 · 发票合计 {total} — 随输入实时更新。',
+    'cta.f1': '形式发票、商业发票、装箱单三份单据均无水印',
+    'cta.f2': '上传公司印章/签字图片到单据',
+    'cta.f3': '出口商/进口商预设无限保存',
+    'cta.f4': '品项 CSV 导入/导出（一次 100 行）',
+    'cta.free': '免费：三份单据、PDF 打印、1 个预设、页脚小水印。',
+    'cta.price': 'US$9', 'cta.per': '/ 月 · 随时取消',
+    'cta.buy': '升级到 Pro →', 'cta.have': '已订阅？输入许可密钥',
+    'cta.hint': '一个许可密钥解锁本浏览器。付款后密钥在 Gumroad 收据邮件中。',
     'foot.planner': '2027 计划表生成器', 'foot.budget': '50/30/20 预算计算器', 'foot.hub': '全部免费工具',
     'foot.privacy': '隐私政策', 'foot.about': '关于本站',
     'foot.note': '这是实务单据模板，不构成法律或报关建议。关税、HS 归类与贸易术语义务因产品、目的地与合同而异，请与报关行确认。',
@@ -1500,6 +1573,7 @@ TD.L = {
     $('sheets').innerHTML = docPI(st, tot) + docCI(st, tot) + docPL(st, tot);
     setActiveDoc(which, true);
     paintTotals(st, tot);
+    paintCta(tot);
     $('docBadge').style.display = isPro() ? '' : 'none';
     return tot;
   }
@@ -1525,6 +1599,18 @@ TD.L = {
     $('tTotal').textContent = money(tot.total);
     var inc = TD.chargeIncluded(st.incoterm);
     $('chargeHint').textContent = inc.freight && inc.insurance ? t('u.chargeCif') : (inc.freight ? t('u.chargeCfr') : t('u.chargeFob'));
+  }
+
+  function paintCta(tot) {
+    var el = $('ctaNow');
+    if (!el) return;
+    var curTot = tot;
+    if (!curTot) {
+      curTot = TD.compute({ items: ITEMS, charges: { freight: $('freight').value, insurance: $('insurance').value }, incoterm: $('incoterm').value });
+    }
+    el.textContent = tf('cta.now', { items: ITEMS.length, total: TD.money(curTot.total, cur()) });
+    var cta = $('resultCta');
+    if (cta) cta.style.display = isPro() ? 'none' : '';
   }
 
   /* ---------- zoom ---------- */
@@ -1726,6 +1812,7 @@ TD.L = {
     if (!pro) { $('licStatus').className = 'lic-status'; $('licStatus').innerHTML = ''; }
     paintSealHint();
     paintPresets();
+    paintCta();
   }
 
   /* modal */

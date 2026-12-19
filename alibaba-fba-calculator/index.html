@@ -254,6 +254,26 @@
   .lic-inline{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
   .lic-inline input{flex:1 1 190px;min-width:150px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;letter-spacing:.02em}
 
+  /* result → Pro upsell */
+  .pro-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:18px;align-items:start;background:linear-gradient(180deg,#f2f8f4,#fff);border:1px solid #cfe3d6;border-left:4px solid var(--accent);border-radius:16px;padding:20px 22px;margin:16px 0 0}
+  .pro-cta-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:6px;font-weight:600}
+  .pro-cta h3{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.3;margin:0 0 8px}
+  .pro-cta h3 em{font-style:normal;color:var(--accent);white-space:nowrap}
+  .pro-cta-now{font-size:12.5px;color:#3f453e;background:#fff;border:1px solid var(--hair);border-radius:9px;padding:8px 11px;margin:0 0 10px;line-height:1.55;max-width:100%}
+  .pro-cta-now b{font-variant-numeric:tabular-nums}
+  .pro-cta-list{list-style:none;margin:0 0 10px;padding:0;font-size:13px}
+  .pro-cta-list li{display:flex;gap:8px;padding:4px 0;line-height:1.45}
+  .pro-cta-list .ck{color:var(--accent);font-weight:700;flex:0 0 auto}
+  .pro-cta-free{font-size:11.5px;color:var(--muted);line-height:1.5;margin:0}
+  .pro-cta-free b{color:#5d635a}
+  .pro-cta-side{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .pro-cta-price{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .pro-cta-price b{font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:-.02em}
+  .pro-cta-price span{font-size:11.5px;color:var(--muted)}
+  .pro-cta-btn{width:100%}
+  .pro-cta-side .hint{margin:0}
+  @media (max-width:760px){.pro-cta{grid-template-columns:1fr;padding:16px 16px 14px}}
+
   /* modal */
   .modal{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(20,23,20,.42);backdrop-filter:blur(3px)}
   .modal.open{display:flex}
@@ -521,6 +541,25 @@
         </div>
       </div>
     </div>
+    <section class="pro-cta" id="resultCta" aria-label="Pro upgrade">
+      <div class="pro-cta-main">
+        <span class="pro-cta-kicker">Your quote, next step</span>
+        <h3>Compare suppliers and keep your quotes with <em>Pro · $7/month</em></h3>
+        <p class="pro-cta-now" id="ctaNow">Calculating…</p>
+        <ul class="pro-cta-list">
+          <li><span class="ck">✓</span><span><b>Unlimited</b> saved quotes + compare CSV — factory A vs factory B on landed cost, net profit and recovery units</span></li>
+          <li><span class="ck">✓</span><span>Unlimited <b>spec translation</b> (any line count, no daily limit) + translation CSV export</span></li>
+          <li><span class="ck">✓</span><span>Compare table with margin and recovery units in one file</span></li>
+        </ul>
+        <p class="pro-cta-free" id="ctaFree">Free plan: 1 translation a day (3 lines) · 2 saved quotes · no CSV — the calculator stays free.</p>
+      </div>
+      <div class="pro-cta-side">
+        <div class="pro-cta-price"><b>$7</b><span>/ month · cancel anytime</span></div>
+        <a class="btn accent pro-cta-btn" id="ctaBuy" href="https://rosybloom01.gumroad.com/l/1688-margin-pro?utm_source=webtool&amp;utm_medium=result_cta" target="_blank" rel="noopener">Upgrade to Pro →</a>
+        <button class="btn ghost small" type="button" data-open-modal>Already subscribed? Enter license key</button>
+        <p class="hint">One license key unlocks this browser. After checkout, the key is in your Gumroad receipt email.</p>
+      </div>
+    </section>
     <div class="ad-slot" id="adMid" data-label="AdSense · under calculator" data-slot="mid"></div>
   </section>
 
@@ -1155,6 +1194,14 @@ var AF = AF || {};
       'Marketplace fees and FBA rates change — check your own fee schedule.';
 
     store(K_INPUTS, inp);
+
+    var ctaNow = $('ctaNow');
+    if (ctaNow) {
+      var ch0 = r.channels[0];
+      ctaNow.innerHTML = 'Current quote: landed cost <b>$' + usdPlain(r.unitLanded) + '</b> per unit · Amazon target price <b>' +
+        (ch0.target === null ? '—' : '$' + usdPlain(ch0.target)) + '</b> · net <b>' +
+        (ch0.net === null ? '—' : '$' + usdPlain(ch0.net)) + '</b>. Save it to compare suppliers or export it as CSV — that is what Pro adds.';
+    }
   }
 
   FIELDS.forEach(function (f) {
@@ -1203,7 +1250,19 @@ var AF = AF || {};
     $('skuCsv').disabled = !isPro();
     var skus = load(K_SKUS, []);
     $('skuLock').style.display = (!isPro() && skus.length >= FREE_SKUS) ? 'block' : 'none';
+    var cta = $('resultCta');
+    if (cta) cta.style.display = isPro() ? 'none' : '';
+    paintCtaSkus();
     paintQuota();
+  }
+
+  function paintCtaSkus() {
+    var el = $('ctaFree');
+    if (!el || isPro()) return;
+    var n = load(K_SKUS, []).length;
+    el.innerHTML = n >= FREE_SKUS
+      ? 'Free saved quotes used: <b>' + n + '/' + FREE_SKUS + '</b> — Pro adds unlimited saved quotes + compare CSV and unlimited spec translation.'
+      : 'Free plan: 1 translation a day (3 lines) · saved quotes <b>' + n + '/' + FREE_SKUS + '</b> · no CSV — the calculator stays free.';
   }
 
   function showLicStatus(el, kind, html) {
@@ -1450,6 +1509,7 @@ var AF = AF || {};
     }
     var now = load(K_SKUS, []);
     $('skuLock').style.display = (!isPro() && now.length >= FREE_SKUS) ? 'block' : 'none';
+    paintCtaSkus();
   }
 
   $('skuSave').addEventListener('click', function () {

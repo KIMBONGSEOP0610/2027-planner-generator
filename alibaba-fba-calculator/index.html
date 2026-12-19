@@ -231,7 +231,18 @@
   /* saved */
   .save-row{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap;margin:0 0 14px}
   .save-row .field{margin:0;flex:1 1 220px;min-width:180px}
-  .lock-note{font-size:11.5px;color:var(--amber);background:#fdf7ea;border:1px solid #f0e2c4;border-radius:8px;padding:8px 10px;line-height:1.5;margin:0 0 12px}
+  .lock-note{font-size:12px;color:#6a5320;background:#fdf7ea;border:1px solid #f0e2c4;border-left:4px solid var(--amber);border-radius:10px;padding:10px 12px;line-height:1.55;margin:0 0 12px}
+  .lock-note b{color:#3f453e}
+  .lock-actions,.value-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .lock-actions .btn,.value-actions .btn{flex:0 0 auto}
+  /* value-based limit notice */
+  .value-note{font-size:12.5px;color:#3f453e;background:linear-gradient(180deg,#f2f8f4,#fff);border:1px solid #cfe3d6;border-left:4px solid var(--accent);border-radius:12px;padding:12px 14px;line-height:1.55;margin:10px 0 0}
+  .value-note b{color:var(--ink)}
+  .modal-card .modal-kicker{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 6px}
+  .modal-now{font-size:12.5px;color:#3f453e;background:#f7f9f6;border:1px solid var(--hair);border-radius:9px;padding:8px 11px;margin:0 0 12px;line-height:1.55}
+  .modal-list{list-style:none;margin:0 0 12px;padding:0;font-size:12.5px}
+  .modal-list li{display:flex;gap:8px;padding:3px 0;line-height:1.45}
+  .modal-list .ck{color:var(--accent);font-weight:700;flex:0 0 auto}
 
   /* pro */
   .pro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:start}
@@ -544,19 +555,20 @@
     <section class="pro-cta" id="resultCta" aria-label="Pro upgrade">
       <div class="pro-cta-main">
         <span class="pro-cta-kicker">Your quote, next step</span>
-        <h3>Compare suppliers and keep your quotes with <em>Pro · $7/month</em></h3>
+        <h3>Put this quote side by side with 3 suppliers in one table — <em>Pro · $7/month</em></h3>
         <p class="pro-cta-now" id="ctaNow">Calculating…</p>
         <ul class="pro-cta-list">
-          <li><span class="ck">✓</span><span><b>Unlimited</b> saved quotes + compare CSV — factory A vs factory B on landed cost, net profit and recovery units</span></li>
-          <li><span class="ck">✓</span><span>Unlimited <b>spec translation</b> (any line count, no daily limit) + translation CSV export</span></li>
-          <li><span class="ck">✓</span><span>Compare table with margin and recovery units in one file</span></li>
+          <li><span class="ck">✓</span><span><b>Unlimited</b> saved quotes + compare CSV — save a quote and factory A vs B lines up on unit price, landed cost, net profit, margin and recovery units</span></li>
+          <li><span class="ck">✓</span><span>Unlimited <b>spec translation</b> — a 5-line option list in one run, saved as <b>CSV</b> that pastes straight into your listing sheet</span></li>
+          <li><span class="ck">✓</span><span>No more copying numbers by hand — the compare CSV is already sorted when you open it</span></li>
         </ul>
-        <p class="pro-cta-free" id="ctaFree">Free plan: 1 translation a day (3 lines) · 2 saved quotes · no CSV — the calculator stays free.</p>
+        <p class="pro-cta-free" id="ctaFree">Free plan: 3 lines per translation (no daily limit) · 2 saved quotes · no CSV — the calculator and 3-line translation stay free.</p>
       </div>
       <div class="pro-cta-side">
         <div class="pro-cta-price"><b>$7</b><span>/ month · cancel anytime</span></div>
         <a class="btn accent pro-cta-btn" id="ctaBuy" href="https://rosybloom01.gumroad.com/l/1688-margin-pro?utm_source=webtool&amp;utm_medium=result_cta" target="_blank" rel="noopener">Upgrade to Pro →</a>
         <button class="btn ghost small" type="button" data-open-modal>Already subscribed? Enter license key</button>
+        <button class="btn ghost small" type="button" id="ctaContinue">Continue free →</button>
         <p class="hint">One license key unlocks this browser. After checkout, the key is in your Gumroad receipt email.</p>
       </div>
     </section>
@@ -591,7 +603,7 @@
         <div class="tr-bar">
           <button class="btn ghost small" type="button" id="trCopy" disabled>Copy all</button>
           <button class="btn ghost small" type="button" id="trCsv" disabled>Download CSV</button>
-          <span class="quota" id="trProHint">CSV export is a Pro feature.</span>
+          <span class="quota" id="trProHint">CSV export is Pro ($7/month): translate the whole option list in one run and save it as Excel-ready CSV. Free 3-line translation stays free.</span>
         </div>
       </div>
       <div>
@@ -622,7 +634,12 @@
       <button class="btn accent small" type="button" id="skuSave">Save current quote</button>
       <button class="btn ghost small" type="button" id="skuCsv" disabled>Compare CSV</button>
     </div>
-    <p class="lock-note" id="skuLock" style="display:none">The free plan keeps <b>2</b> saved quotes. A Pro license unlocks unlimited quotes and the compare CSV.</p>
+    <div class="lock-note" id="skuLock" style="display:none"><b>You have used your 2 free saved quotes.</b> Pro keeps <b>unlimited quotes + a compare CSV</b> — factory A and B in one table on unit price, landed cost and net profit. $7/month, cancel anytime.
+      <div class="lock-actions">
+        <button class="btn accent small" type="button" data-open-modal>Open Pro →</button>
+        <button class="btn ghost small" type="button" id="skuLockContinue">Continue free</button>
+      </div>
+    </div>
 
     <div class="scroll-x">
       <table class="tbl">
@@ -700,17 +717,25 @@
 <div class="modal" id="licModal" role="dialog" aria-modal="true" aria-labelledby="licModalTitle">
   <div class="modal-card">
     <button class="modal-close" type="button" data-close-modal aria-label="Close">×</button>
-    <h3 id="licModalTitle">Pro license</h3>
-    <p>$7 a month unlocks unlimited spec translation with CSV, and unlimited supplier quotes. Already subscribed? Paste the license key from your receipt.</p>
+    <span class="modal-kicker">Pro · $7/month</span>
+    <h3 id="licModalTitle">Take this quote into a supplier compare table and a CSV</h3>
+    <p class="modal-now" id="modalNow">Save this quote to compare it with other suppliers, or export it as CSV — that is what Pro adds.</p>
+    <ul class="modal-list">
+      <li><span class="ck">✓</span><span><b>Unlimited</b> saved quotes + compare CSV — factory A vs B on unit price, landed cost, net profit and recovery units</span></li>
+      <li><span class="ck">✓</span><span>Unlimited <b>spec translation</b> — any line count in one run, saved as Excel-ready CSV</span></li>
+      <li><span class="ck">✓</span><span>Margin and recovery units added to the compare table automatically</span></li>
+    </ul>
+    <p style="margin-bottom:8px">Already subscribed? Paste the license key from your receipt.</p>
     <div class="lic-inline">
       <input id="licKey2" type="text" placeholder="License key" spellcheck="false" autocomplete="off">
       <button class="btn small" type="button" id="licBtn2">Activate</button>
     </div>
     <div class="lic-status" id="licStatus2"></div>
     <div class="modal-foot">
-      <a class="btn accent" href="https://rosybloom01.gumroad.com/l/1688-margin-pro" target="_blank" rel="noopener">Subscribe</a>
-      <button class="btn ghost" type="button" data-close-modal>Close</button>
+      <a class="btn accent" href="https://rosybloom01.gumroad.com/l/1688-margin-pro?utm_source=webtool&amp;utm_medium=pro_modal" target="_blank" rel="noopener">Open Pro — $7/month →</a>
+      <button class="btn ghost" type="button" data-close-modal>Continue free</button>
     </div>
+    <p class="hint" style="margin:10px 0 0">Cancel anytime · one license key unlocks this browser. Continuing free keeps your current quote on screen.</p>
   </div>
 </div>
 <script id="core">
@@ -1066,6 +1091,8 @@ var AF = AF || {};
   var K_SKUS = 'af_skus_v1';
   var K_PRO = 'af_pro_v1';
   var K_QUOTA = 'af_tr_quota_v1';
+  var K_CTA_OFF = 'af_cta_off_v1';
+  var skuLockDismissed = false;
 
   var $ = function (id) { return document.getElementById(id); };
   function usd(n) {
@@ -1239,19 +1266,20 @@ var AF = AF || {};
       st.className = 'lic-status show err';
       st.innerHTML = '<b>License not usable</b> — ' + p.reason;
       offBtn.style.display = '';
-      $('trProHint').textContent = 'CSV export is a Pro feature.';
+      $('trProHint').textContent = 'CSV export is Pro ($7/month): translate the whole option list in one run and save it as Excel-ready CSV. Free 3-line translation stays free.';
     } else {
       st.className = 'lic-status';
       st.innerHTML = '';
       offBtn.style.display = 'none';
-      $('trProHint').textContent = 'CSV export is a Pro feature.';
+      $('trProHint').textContent = 'CSV export is Pro ($7/month): translate the whole option list in one run and save it as Excel-ready CSV. Free 3-line translation stays free.';
     }
     $('trCsv').disabled = !isPro();
     $('skuCsv').disabled = !isPro();
     var skus = load(K_SKUS, []);
-    $('skuLock').style.display = (!isPro() && skus.length >= FREE_SKUS) ? 'block' : 'none';
+    $('skuLock').style.display = (!isPro() && skus.length >= FREE_SKUS && !skuLockDismissed) ? 'block' : 'none';
     var cta = $('resultCta');
-    if (cta) cta.style.display = isPro() ? 'none' : '';
+    var ctaOff = load(K_CTA_OFF, 0);
+    if (cta) cta.style.display = (isPro() || (ctaOff && Date.now() - ctaOff < 7 * 86400000)) ? 'none' : '';
     paintCtaSkus();
     paintQuota();
   }
@@ -1262,7 +1290,7 @@ var AF = AF || {};
     var n = load(K_SKUS, []).length;
     el.innerHTML = n >= FREE_SKUS
       ? 'Free saved quotes used: <b>' + n + '/' + FREE_SKUS + '</b> — Pro adds unlimited saved quotes + compare CSV and unlimited spec translation.'
-      : 'Free plan: 1 translation a day (3 lines) · saved quotes <b>' + n + '/' + FREE_SKUS + '</b> · no CSV — the calculator stays free.';
+      : 'Free plan: 3 lines per translation (no daily limit) · saved quotes <b>' + n + '/' + FREE_SKUS + '</b> · no CSV — the calculator and 3-line translation stay free.';
   }
 
   function showLicStatus(el, kind, html) {
@@ -1301,6 +1329,15 @@ var AF = AF || {};
     });
   }
 
+  function paintModalNow() {
+    var el = $('modalNow');
+    if (!el || !last || !last.result) return;
+    var r = last.result, ch0 = r.channels[0];
+    el.innerHTML = 'This quote: landed cost <b>$' + usdPlain(r.unitLanded) + '</b> per unit · Amazon target price <b>' +
+      (ch0.target === null ? '—' : '$' + usdPlain(ch0.target)) + '</b> · net <b>' +
+      (ch0.net === null ? '—' : '$' + usdPlain(ch0.net)) + '</b> — save it for a supplier compare table or CSV.';
+  }
+
   function activate(key, statusEl) {
     key = String(key || '').trim();
     if (!key) { showLicStatus(statusEl, 'err', 'Enter your license key.'); return; }
@@ -1331,8 +1368,18 @@ var AF = AF || {};
   });
 
   /* modal */
-  function openModal() { $('licModal').classList.add('open'); }
+  function openModal() { paintModalNow(); $('licModal').classList.add('open'); }
   function closeModal() { $('licModal').classList.remove('open'); }
+  var ctaContinue = $('ctaContinue');
+  if (ctaContinue) ctaContinue.addEventListener('click', function () {
+    store(K_CTA_OFF, Date.now());
+    var cta = $('resultCta'); if (cta) cta.style.display = 'none';
+  });
+  var skuLockContinue = $('skuLockContinue');
+  if (skuLockContinue) skuLockContinue.addEventListener('click', function () {
+    skuLockDismissed = true;
+    $('skuLock').style.display = 'none';
+  });
   Array.prototype.forEach.call(document.querySelectorAll('[data-open-modal]'), function (b) { b.addEventListener('click', openModal); });
   Array.prototype.forEach.call(document.querySelectorAll('[data-close-modal]'), function (b) { b.addEventListener('click', closeModal); });
   $('licModal').addEventListener('click', function (e) { if (e.target === this) closeModal(); });
@@ -1346,14 +1393,8 @@ var AF = AF || {};
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   }
   function paintQuota() {
-    var q = load(K_QUOTA, null);
-    var t = todayKey();
-    var used = (q && q.date === t) ? q.used : 0;
     if (isPro()) { $('trQuota').innerHTML = '<b>Pro</b> · unlimited'; return; }
-    var left = FREE_TR_TIMES - used;
-    $('trQuota').innerHTML = left > 0
-      ? 'Free: <b>' + left + '</b> left today · ' + FREE_TR_LINES + ' lines per run'
-      : 'Free: <b>0</b> left today · Pro is unlimited';
+    $('trQuota').innerHTML = 'Free · <b>' + FREE_TR_LINES + ' lines</b> per run (no daily limit)';
   }
 
   function esc(s) {
@@ -1369,31 +1410,14 @@ var AF = AF || {};
       return;
     }
     var lines = text.split(/\r?\n/).filter(function (l) { return l.trim(); });
-    var limit = Infinity;
-    var note = '';
-    if (!isPro()) {
-      var q = load(K_QUOTA, null);
-      var t = todayKey();
-      if (q && q.date === t && q.used >= FREE_TR_TIMES) {
-        $('trOut').innerHTML = '<div class="tr-empty"><b>You have used today\'s free translations.</b><br>' +
-          'The free plan is ' + FREE_TR_TIMES + ' run a day, ' + FREE_TR_LINES + ' lines each. Pro has no line or daily limit.<br><br>' +
-          '<button class="btn accent small" type="button" onclick="document.querySelector(\'[data-open-modal]\').click()">See Pro</button></div>';
-        return;
-      }
-      limit = FREE_TR_LINES;
-      if (lines.length > FREE_TR_LINES) note = 'The free plan shows ' + FREE_TR_LINES + ' lines (you pasted ' + lines.length + '). Pro converts all of them in one run.';
-    }
+    var limit = isPro() ? Infinity : FREE_TR_LINES;
+    var truncated = lines.length > limit;
     var slice = lines.slice(0, limit);
     var res = AF.translate(slice.join('\n'));
     lastTr = res;
-    if (!isPro()) {
-      var prev = load(K_QUOTA, {});
-      var used = (prev && prev.date === todayKey() && prev.used) ? prev.used : 0;
-      store(K_QUOTA, { date: todayKey(), used: used + 1 });
-    }
     paintQuota();
 
-    var html = note ? '<div class="tr-item" style="background:#fdf7ea"><div class="tr-warn" style="margin:0">' + note + '</div></div>' : '';
+    var html = '';
     res.forEach(function (r) {
       html += '<div class="tr-item"><p class="tr-src">' + esc(r.src) + '</p>';
       html += '<p class="tr-name">' + (r.spec ? esc(r.spec) : '<span class="muted">Could not read this line — check the original.</span>') + '</p>';
@@ -1406,7 +1430,17 @@ var AF = AF || {};
       r.warnings.forEach(function (w) { html += '<p class="tr-warn">· ' + esc(w) + '</p>'; });
       html += '</div>';
     });
+    if (truncated) {
+      html += '<div class="value-note" id="trValue"><b>You pasted ' + lines.length + ' lines — the free plan showed the first ' + FREE_TR_LINES + '.</b><br>' +
+        'Pro <b>translates the whole option list in one run</b> and saves it as <b>Excel-ready CSV</b> — $7/month, cancel anytime. Free 3-line translation keeps working.' +
+        '<div class="value-actions">' +
+        '<button class="btn accent small" type="button" id="trValuePro">Open Pro →</button>' +
+        '<button class="btn ghost small" type="button" id="trValueContinue">Continue free</button>' +
+        '</div></div>';
+    }
     $('trOut').innerHTML = html || '<div class="tr-empty">Nothing to convert.</div>';
+    var pb = $('trValuePro'); if (pb) pb.addEventListener('click', openModal);
+    var cb = $('trValueContinue'); if (cb) cb.addEventListener('click', function () { var v = $('trValue'); if (v) v.style.display = 'none'; });
     $('trCsv').disabled = !isPro();
     $('trCopy').disabled = !(res && res.length);
   }
@@ -1508,7 +1542,7 @@ var AF = AF || {};
       });
     }
     var now = load(K_SKUS, []);
-    $('skuLock').style.display = (!isPro() && now.length >= FREE_SKUS) ? 'block' : 'none';
+    $('skuLock').style.display = (!isPro() && now.length >= FREE_SKUS && !skuLockDismissed) ? 'block' : 'none';
     paintCtaSkus();
   }
 
@@ -1518,6 +1552,7 @@ var AF = AF || {};
     $('skuName').style.borderColor = '';
     var skus = load(K_SKUS, []);
     if (!isPro() && skus.length >= FREE_SKUS) {
+      skuLockDismissed = false;
       $('skuLock').style.display = 'block';
       openModal();
       return;

@@ -222,7 +222,18 @@
   .save-row .field{margin:0;flex:1 1 220px;min-width:180px}
   .pro-lock{display:none}
   .pro-lock.on{display:block}
-  .lock-note{font-size:11.5px;color:var(--amber);background:#fdf7ea;border:1px solid #f0e2c4;border-radius:8px;padding:8px 10px;line-height:1.5;margin:0 0 12px}
+  .lock-note{font-size:12px;color:#6a5320;background:#fdf7ea;border:1px solid #f0e2c4;border-left:4px solid var(--amber);border-radius:10px;padding:10px 12px;line-height:1.55;margin:0 0 12px}
+  .lock-note b{color:#3f453e}
+  .lock-actions,.value-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .lock-actions .btn,.value-actions .btn{flex:0 0 auto}
+  /* value-based limit notice */
+  .value-note{font-size:12.5px;color:#3f453e;background:linear-gradient(180deg,#f2f8f4,#fff);border:1px solid #cfe3d6;border-left:4px solid var(--accent);border-radius:12px;padding:12px 14px;line-height:1.55;margin:10px 0 0}
+  .value-note b{color:var(--ink)}
+  .modal-card .modal-kicker{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 6px}
+  .modal-now{font-size:12.5px;color:#3f453e;background:#f7f9f6;border:1px solid var(--hair);border-radius:9px;padding:8px 11px;margin:0 0 12px;line-height:1.55}
+  .modal-list{list-style:none;margin:0 0 12px;padding:0;font-size:12.5px}
+  .modal-list li{display:flex;gap:8px;padding:3px 0;line-height:1.45}
+  .modal-list .ck{color:var(--accent);font-weight:700;flex:0 0 auto}
 
   /* pro */
   .pro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:start}
@@ -519,19 +530,20 @@
     <section class="pro-cta" id="resultCta" aria-label="Pro 안내">
       <div class="pro-cta-main">
         <span class="pro-cta-kicker">이 계산 결과, 다음 단계</span>
-        <h3>공장 여러 곳을 비교하고 결과를 CSV로 남기려면 <em>Pro · US$7/월</em></h3>
+        <h3>지금 계산한 이 조건, 공장 3곳과 한 표에서 비교하려면 <em>Pro · US$7/월</em></h3>
         <p class="pro-cta-now" id="ctaNow">지금 조건으로 계산 중…</p>
         <ul class="pro-cta-list">
-          <li><span class="ck">✓</span><span>공장·상품 <b>무제한 저장</b> + 비교표 CSV — A공장·B공장을 같은 표에서 단가·착지원가·순수익으로 비교</span></li>
-          <li><span class="ck">✓</span><span>옵션 번역 <b>무제한</b>(줄 수·횟수 제한 없음) + 번역 결과 CSV 다운로드</span></li>
-          <li><span class="ck">✓</span><span>비교표에 마진율·투자금 회수 수량까지 한 번에 내보내기</span></li>
+          <li><span class="ck">✓</span><span>공장·상품 <b>무제한 저장</b> + 비교표 CSV — 저장만 하면 A공장·B공장이 단가·착지원가·순수익·마진율·회수 수량으로 한 표에 정리됩니다</span></li>
+          <li><span class="ck">✓</span><span>옵션 번역 <b>무제한</b> — 5줄 옵션도 한 번에 번역하고, 결과는 엑셀에 그대로 붙는 <b>CSV</b>로 저장</span></li>
+          <li><span class="ck">✓</span><span>공장 비교표를 손으로 옮겨 적던 시간을 없앱니다 — CSV를 열면 비교가 이미 끝나 있습니다</span></li>
         </ul>
-        <p class="pro-cta-free" id="ctaFree">무료 플랜: 번역 1일 1회·3줄 · 저장 2개 · CSV 내보내기 없음 — 계산기와 번역 기본 기능은 계속 무료입니다.</p>
+        <p class="pro-cta-free" id="ctaFree">무료 플랜: 한 번에 3줄 번역(횟수 제한 없음) · 저장 2개 · CSV 없음 — 계산기와 3줄 번역은 계속 무료입니다.</p>
       </div>
       <div class="pro-cta-side">
         <div class="pro-cta-price"><b>US$7</b><span>/월 (₩9,900) · 언제든 해지</span></div>
         <a class="btn accent pro-cta-btn" id="ctaBuy" href="https://rosybloom01.gumroad.com/l/1688-margin-pro?utm_source=webtool&amp;utm_medium=result_cta" target="_blank" rel="noopener">Pro로 업그레이드 →</a>
         <button class="btn ghost small" type="button" data-open-modal>이미 구독 중? 라이선스 키 넣기</button>
+        <button class="btn ghost small" type="button" id="ctaContinue">무료로 계속 →</button>
         <p class="hint">라이선스 키 1개로 이 브라우저에 활성화됩니다. 결제 후 Gumroad 영수증 메일의 키를 넣어 주세요.</p>
       </div>
     </section>
@@ -565,7 +577,7 @@
         </div>
         <div class="tr-bar">
           <button class="btn ghost small" type="button" id="trCsv" disabled>CSV로 저장</button>
-          <span class="quota" id="trProHint">CSV 저장은 Pro 기능입니다.</span>
+          <span class="quota" id="trProHint">CSV 저장은 Pro(US$7/월) — 옵션 전체를 한 번에 번역하고 엑셀 CSV로. 무료 3줄 번역은 계속 무료.</span>
         </div>
       </div>
       <div>
@@ -596,7 +608,12 @@
       <button class="btn accent small" type="button" id="skuSave">현재 조건 저장</button>
       <button class="btn ghost small" type="button" id="skuCsv" disabled>비교표 CSV</button>
     </div>
-    <p class="lock-note" id="skuLock" style="display:none">무료 플랜은 최대 <b>2개</b>까지 저장됩니다. Pro 라이선스를 활성화하면 무제한 저장 + 비교표 CSV 내보내기가 열립니다.</p>
+    <div class="lock-note" id="skuLock" style="display:none"><b>무료 저장 2/2를 다 썼어요.</b> Pro면 <b>공장·상품 저장 무제한 + 비교표 CSV</b> — A공장·B공장을 한 표에서 단가·착지원가·순수익으로 비교합니다. US$7/월(₩9,900), 언제든 해지.
+      <div class="lock-actions">
+        <button class="btn accent small" type="button" data-open-modal>Pro로 열기 →</button>
+        <button class="btn ghost small" type="button" id="skuLockContinue">무료로 계속</button>
+      </div>
+    </div>
 
     <div class="scroll-x">
       <table class="tbl">
@@ -674,17 +691,25 @@
 <div class="modal" id="licModal" role="dialog" aria-modal="true" aria-labelledby="licModalTitle">
   <div class="modal-card">
     <button class="modal-close" type="button" data-close-modal aria-label="닫기">×</button>
-    <h3 id="licModalTitle">Pro 라이선스</h3>
-    <p>월 ₩9,900(US$7) 구독이면 옵션 번역 무제한·CSV, 공장 비교 무제한이 열립니다. 이미 구독 중이라면 영수증의 라이선스 키를 넣어 주세요.</p>
+    <span class="modal-kicker">Pro · US$7/월 (₩9,900)</span>
+    <h3 id="licModalTitle">이 계산을 공장 비교표와 엑셀로 이어가기</h3>
+    <p class="modal-now" id="modalNow">지금 조건을 저장해 다른 공장과 비교하거나 CSV로 남기려면 Pro가 필요합니다.</p>
+    <ul class="modal-list">
+      <li><span class="ck">✓</span><span>공장·상품 <b>무제한 저장</b> + 비교표 CSV — A공장·B공장을 한 표에서 단가·착지원가·순수익으로 비교</span></li>
+      <li><span class="ck">✓</span><span>옵션 번역 <b>무제한</b> — 줄 수 제한 없이 한 번에, 결과는 엑셀에 그대로 붙는 CSV로</span></li>
+      <li><span class="ck">✓</span><span>비교표에 마진율·투자금 회수 수량까지 자동 계산 — 손으로 옮겨 적지 않아도 됩니다</span></li>
+    </ul>
+    <p style="margin-bottom:8px">이미 구독 중이라면 영수증의 라이선스 키를 넣어 주세요.</p>
     <div class="lic-inline">
       <input id="licKey2" type="text" placeholder="라이선스 키" spellcheck="false" autocomplete="off">
       <button class="btn small" type="button" id="licBtn2">활성화</button>
     </div>
     <div class="lic-status" id="licStatus2"></div>
     <div class="modal-foot">
-      <a class="btn accent" href="https://rosybloom01.gumroad.com/l/1688-margin-pro" target="_blank" rel="noopener">구독하기</a>
-      <button class="btn ghost" type="button" data-close-modal>닫기</button>
+      <a class="btn accent" href="https://rosybloom01.gumroad.com/l/1688-margin-pro?utm_source=webtool&amp;utm_medium=pro_modal" target="_blank" rel="noopener">Pro로 열기 — US$7/월 →</a>
+      <button class="btn ghost" type="button" data-close-modal>무료로 계속</button>
     </div>
+    <p class="hint" style="margin:10px 0 0">언제든 해지 · 라이선스 키 1개로 이 브라우저에 활성화됩니다. 무료로 계속 써도 지금 계산 결과는 그대로 남습니다.</p>
   </div>
 </div>
 <script id="core">
@@ -1024,6 +1049,8 @@ var MP = MP || {};
   var K_SKUS = 'mp_skus_v1';
   var K_PRO = 'mp_pro_v1';
   var K_QUOTA = 'mp_tr_quota_v1';
+  var K_CTA_OFF = 'mp_cta_off_v1';
+  var skuLockDismissed = false;
 
   var $ = function (id) { return document.getElementById(id); };
   var won = function (n) { return Math.round(n).toLocaleString('ko-KR'); };
@@ -1172,19 +1199,20 @@ var MP = MP || {};
       st.className = 'lic-status show err';
       st.innerHTML = '<b>사용할 수 없는 라이선스</b> — ' + p.reason;
       offBtn.style.display = '';
-      $('trProHint').textContent = 'CSV 저장은 Pro 기능입니다.';
+      $('trProHint').textContent = 'CSV 저장은 Pro(US$7/월) — 옵션 전체를 한 번에 번역하고 엑셀 CSV로. 무료 3줄 번역은 계속 무료.';
     } else {
       st.className = 'lic-status';
       st.innerHTML = '';
       offBtn.style.display = 'none';
-      $('trProHint').textContent = 'CSV 저장은 Pro 기능입니다.';
+      $('trProHint').textContent = 'CSV 저장은 Pro(US$7/월) — 옵션 전체를 한 번에 번역하고 엑셀 CSV로. 무료 3줄 번역은 계속 무료.';
     }
     $('trCsv').disabled = !isPro();
     $('skuCsv').disabled = !isPro();
     var skus = load(K_SKUS, []);
-    $('skuLock').style.display = (!isPro() && skus.length >= FREE_SKUS) ? 'block' : 'none';
+    $('skuLock').style.display = (!isPro() && skus.length >= FREE_SKUS && !skuLockDismissed) ? 'block' : 'none';
     var cta = $('resultCta');
-    if (cta) cta.style.display = isPro() ? 'none' : '';
+    var ctaOff = load(K_CTA_OFF, 0);
+    if (cta) cta.style.display = (isPro() || (ctaOff && Date.now() - ctaOff < 7 * 86400000)) ? 'none' : '';
     paintCtaSkus();
     paintQuota();
   }
@@ -1194,8 +1222,8 @@ var MP = MP || {};
     if (!el || isPro()) return;
     var n = load(K_SKUS, []).length;
     el.innerHTML = n >= FREE_SKUS
-      ? '무료 저장 <b>' + n + '/' + FREE_SKUS + '</b>를 모두 사용했습니다 — Pro는 공장·상품 저장 무제한 + 비교표 CSV · 번역 무제한.'
-      : '무료 플랜: 번역 1일 1회·3줄 · 저장 <b>' + n + '/' + FREE_SKUS + '</b> · CSV 내보내기 없음 — 계산기와 번역 기본 기능은 계속 무료입니다.';
+      ? '무료 저장 <b>' + n + '/' + FREE_SKUS + '</b>를 모두 사용했어요 — Pro면 공장·상품 저장 무제한 + 비교표 CSV, 옵션 번역 무제한.'
+      : '무료 플랜: 한 번에 3줄 번역(횟수 제한 없음) · 저장 <b>' + n + '/' + FREE_SKUS + '</b> · CSV 내보내기 없음 — 계산기와 3줄 번역은 계속 무료입니다.';
   }
 
   function showLicStatus(el, kind, html) {
@@ -1265,9 +1293,29 @@ var MP = MP || {};
     paintPro();
   });
 
+  function paintModalNow() {
+    var el = $('modalNow');
+    if (!el || !last || !last.result) return;
+    var r = last.result, ch0 = r.channels[0];
+    el.innerHTML = '지금 계산: 개당 착지원가 <b>' + won(r.unitCost) + '원</b> · 스마트스토어 목표 판매가 <b>' +
+      (ch0.target === null ? '—' : won(ch0.target) + '원') + '</b> · 개당 순수익 <b>' +
+      (ch0.net === null ? '—' : won(ch0.net) + '원') + '</b> — 이 조건을 저장해 공장 비교표나 CSV로 남기세요.';
+  }
+
   /* modal */
-  function openModal() { $('licModal').classList.add('open'); }
+  function openModal() { paintModalNow(); $('licModal').classList.add('open'); }
   function closeModal() { $('licModal').classList.remove('open'); }
+
+  var ctaContinue = $('ctaContinue');
+  if (ctaContinue) ctaContinue.addEventListener('click', function () {
+    store(K_CTA_OFF, Date.now());
+    var cta = $('resultCta'); if (cta) cta.style.display = 'none';
+  });
+  var skuLockContinue = $('skuLockContinue');
+  if (skuLockContinue) skuLockContinue.addEventListener('click', function () {
+    skuLockDismissed = true;
+    $('skuLock').style.display = 'none';
+  });
   Array.prototype.forEach.call(document.querySelectorAll('[data-open-modal]'), function (b) {
     b.addEventListener('click', openModal);
   });
@@ -1285,14 +1333,8 @@ var MP = MP || {};
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   }
   function paintQuota() {
-    var q = load(K_QUOTA, null);
-    var t = todayKey();
-    var used = (q && q.date === t) ? q.used : 0;
     if (isPro()) { $('trQuota').innerHTML = '<b>Pro</b> · 무제한'; return; }
-    var left = FREE_TR_TIMES - used;
-    $('trQuota').innerHTML = left > 0
-      ? '무료 <b>' + left + '회</b> 남음 · 1회 ' + FREE_TR_LINES + '줄까지'
-      : '오늘 무료 <b>0회</b> · Pro는 무제한';
+    $('trQuota').innerHTML = '무료 · 한 번에 <b>' + FREE_TR_LINES + '줄</b>까지 (횟수 제한 없음)';
   }
 
   function runTranslate() {
@@ -1302,29 +1344,14 @@ var MP = MP || {};
       return;
     }
     var lines = text.split(/\r?\n/).filter(function (l) { return l.trim(); });
-    var limit = Infinity;
-    var note = '';
-    if (!isPro()) {
-      var q = load(K_QUOTA, null);
-      var t = todayKey();
-      if (q && q.date === t && q.used >= FREE_TR_TIMES) {
-        $('trOut').innerHTML = '<div class="tr-empty"><b>오늘 무료 번역 횟수를 모두 사용했습니다.</b><br>' +
-          '무료 플랜은 하루 ' + FREE_TR_TIMES + '회·' + FREE_TR_LINES + '줄까지입니다. Pro는 줄 수·횟수 제한이 없습니다.<br><br>' +
-          '<button class="btn accent small" type="button" onclick="document.querySelector(\'[data-open-modal]\').click()">Pro 라이선스 보기</button></div>';
-        return;
-      }
-      limit = FREE_TR_LINES;
-      if (lines.length > FREE_TR_LINES) note = '무료 플랜은 ' + FREE_TR_LINES + '줄까지 보여 줍니다 (요청 ' + lines.length + '줄). Pro는 한 번에 전부 변환합니다.';
-    }
+    var limit = isPro() ? Infinity : FREE_TR_LINES;
+    var truncated = lines.length > limit;
     var slice = lines.slice(0, limit);
     var res = MP.translate(slice.join('\n'));
     lastTr = res;
-    if (!isPro()) {
-      store(K_QUOTA, { date: todayKey(), used: ((load(K_QUOTA, {}) || {}).date === todayKey() ? (load(K_QUOTA, {}).used || 0) : 0) + 1 });
-    }
     paintQuota();
 
-    var html = note ? '<div class="tr-item" style="background:#fdf7ea"><div class="tr-warn" style="margin:0">' + note + '</div></div>' : '';
+    var html = '';
     res.forEach(function (r) {
       html += '<div class="tr-item"><p class="tr-src">' + esc(r.src) + '</p>';
       html += '<p class="tr-name">' + (r.name ? esc(r.name) : '<span class="muted">해석하지 못했습니다</span>') + '</p>';
@@ -1337,7 +1364,17 @@ var MP = MP || {};
       r.warnings.forEach(function (w) { html += '<p class="tr-warn">· ' + esc(w) + '</p>'; });
       html += '</div>';
     });
+    if (truncated) {
+      html += '<div class="value-note" id="trValue"><b>요청하신 ' + lines.length + '줄 중 ' + FREE_TR_LINES + '줄을 무료로 보여 드렸어요.</b><br>' +
+        'Pro면 <b>옵션 전체를 한 번에</b> 번역하고 결과를 <b>CSV(엑셀)</b>로 저장합니다 — US$7/월(₩9,900), 언제든 해지. 무료 3줄 번역은 계속 쓸 수 있어요.' +
+        '<div class="value-actions">' +
+        '<button class="btn accent small" type="button" id="trValuePro">Pro로 열기 →</button>' +
+        '<button class="btn ghost small" type="button" id="trValueContinue">무료로 계속</button>' +
+        '</div></div>';
+    }
     $('trOut').innerHTML = html || '<div class="tr-empty">변환할 줄이 없습니다.</div>';
+    var pb = $('trValuePro'); if (pb) pb.addEventListener('click', openModal);
+    var cb = $('trValueContinue'); if (cb) cb.addEventListener('click', function () { var v = $('trValue'); if (v) v.style.display = 'none'; });
     $('trCsv').disabled = !isPro();
   }
 
@@ -1416,7 +1453,7 @@ var MP = MP || {};
       });
     }
     var skusNow = load(K_SKUS, []);
-    $('skuLock').style.display = (!isPro() && skusNow.length >= FREE_SKUS) ? 'block' : 'none';
+    $('skuLock').style.display = (!isPro() && skusNow.length >= FREE_SKUS && !skuLockDismissed) ? 'block' : 'none';
     paintCtaSkus();
   }
 
@@ -1426,6 +1463,7 @@ var MP = MP || {};
     $('skuName').style.borderColor = '';
     var skus = load(K_SKUS, []);
     if (!isPro() && skus.length >= FREE_SKUS) {
+      skuLockDismissed = false;
       $('skuLock').style.display = 'block';
       openModal();
       return;

@@ -310,6 +310,33 @@
     .head-link.hide-sm{display:none}
     .site-foot .spacer{margin-left:0;text-align:left}
   }
+
+  /* rwl: one-click demo + non-gating email lead capture (2026-12-19) */
+  .rwl-demo{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 0;padding:10px 14px;border:1px dashed #cfe3d6;border-radius:12px;background:#f6faf7;font-size:12.5px;color:#3f453e;line-height:1.5}
+  .rwl-demo b{color:var(--accent)}
+  .rwl-demo .btn{flex:0 0 auto}
+  .rwl-flag{display:none;margin:0 0 10px;padding:8px 12px;border-radius:10px;background:#eef5f0;border:1px solid #cfe3d6;color:#2f6b57;font-size:12.5px;line-height:1.5}
+  .rwl-flag.on{display:block}
+  @keyframes rwlPulse{0%{box-shadow:0 0 0 0 rgba(47,107,87,.35)}100%{box-shadow:0 0 0 14px rgba(47,107,87,0)}}
+  .rwl-pulse{animation:rwlPulse .9s ease-out 1}
+  .rwl-lead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;align-items:center;background:#fff;border:1px solid #d7dbd3;border-left:4px solid var(--accent);border-radius:16px;padding:18px 22px;margin:14px 0 0}
+  .rwl-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;display:block;margin-bottom:6px}
+  .rwl-lead h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.3;margin:0 0 6px}
+  .rwl-lead h3 em{font-style:normal;color:var(--accent)}
+  .rwl-lead p{font-size:12.5px;color:var(--muted);line-height:1.55;margin:0}
+  .rwl-form{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .rwl-row{display:flex;gap:8px}
+  .rwl-row input[type=email]{flex:1 1 auto;min-width:0;font:inherit;font-size:14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+  .rwl-row .btn{flex:0 0 auto;white-space:nowrap}
+  .rwl-msg{font-size:12px;line-height:1.5;min-height:1.1em;margin:0;color:var(--muted)}
+  .rwl-msg.ok{color:var(--accent);font-weight:600}
+  .rwl-msg.err{color:#a23b2a}
+  .rwl-priv{font-size:10.5px;color:var(--muted);line-height:1.45;margin:0}
+  @media (max-width:760px){.rwl-lead{grid-template-columns:1fr;padding:16px}.rwl-row{flex-direction:column}.rwl-row .btn{width:100%}}
+  .rwl-upsell{margin:8px 0 0 !important;font-size:12px;color:var(--muted);line-height:1.5}
+  .rwl-upsell a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--accent)}
+  .rwl-upsell a:hover{border-bottom-style:solid}
+
 </style>
 </head>
 <body>
@@ -346,6 +373,10 @@
     <p class="hint" style="margin-top:14px">계산 순서가 궁금하면 <a href="https://rosybloomstudio.com/guides/1688-margin-guide/" style="color:var(--accent)">사입 마진·관부가세 계산 가이드(2026)</a>를 먼저 보세요.</p>
   </div>
 
+    <div class="rwl-demo">
+      <span>처음이신가요? <b>니트 가디건 200장</b> 예시(1688 단가 ¥58 · 사업자 부가세 공제)로 계산 과정을 한 번에 볼 수 있습니다.</span>
+      <button class="btn accent small" type="button" data-rwl-demo>예시로 채워보기 →</button>
+    </div>
   <div class="ad-slot" id="adTop" data-label="AdSense · 상단" data-slot="top"></div>
 
   <!-- ============ 1. CALCULATOR ============ -->
@@ -467,6 +498,7 @@
         </div>
 
         <div class="controls-foot">
+          <button class="btn accent small" type="button" id="rwlDemoBtn">예시값</button>
           <button class="btn ghost small" type="button" id="resetBtn">기본값</button>
           <button class="btn accent small" type="button" data-save-open>이 조건 저장</button>
         </div>
@@ -474,6 +506,7 @@
 
       <!-- results -->
       <div class="results">
+        <p class="rwl-flag" id="rwlFlag" role="status" aria-live="polite"></p>
         <div class="panel">
           <h3>한눈에</h3>
           <div class="kpis">
@@ -547,6 +580,24 @@
         <p class="hint">라이선스 키 1개로 이 브라우저에 활성화됩니다. 결제 후 Gumroad 영수증 메일의 키를 넣어 주세요.</p>
       </div>
     </section>
+
+  <section class="rwl-lead" id="leadBox" aria-label="계산 결과 메일로 받기">
+    <div>
+      <span class="rwl-kicker">무료 · 가입 없음 · 결과는 화면에 그대로</span>
+      <h3>이 계산 결과와 <em>1688 공급사 검증 12항목 체크리스트</em>를 메일로 받아 두세요</h3>
+      <p>지금 조건(개당 착지원가·마켓별 손익분기 판매가·순수익·회수 수량)을 정리해서 보내드립니다. 계산 결과는 가리지 않습니다 — 저장용 사본 한 통입니다.</p>
+    </div>
+    <form class="rwl-form" id="rwlForm" novalidate>
+      <div class="rwl-row">
+        <label for="rwlEmail" style="position:absolute;left:-9999px">이메일</label>
+        <input id="rwlEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
+        <button class="btn accent" type="submit" id="rwlBtn">결과 메일로 받기</button>
+      </div>
+      <p class="rwl-msg" id="rwlMsg" role="status" aria-live="polite"></p>
+      <p class="rwl-priv">보내는 용도는 이 결과 한 통과 체크리스트뿐입니다. 뉴스레터에 자동 등록되지 않습니다.</p>
+      <p class="rwl-upsell">조금 더 깊게: <a href="https://rosybloom01.gumroad.com/l/1688-supplier-verification-margin-audit?utm_source=webtool&amp;utm_medium=lead_box&amp;utm_campaign=1688-margin-pro" target="_blank" rel="noopener">1688 공급사 검증·마진 감사 다이제스트 — $49</a> (18항목 체크리스트 · 중국어 협상 스크립트 · 엑셀 워크북)</p>
+    </form>
+  </section>
     <div class="ad-slot" id="adMid" data-label="AdSense · 계산기 아래" data-slot="mid"></div>
   </section>
 
@@ -1548,6 +1599,111 @@ var MP = MP || {};
       }
     });
   })();
+})();
+</script>
+<script id="rwl">
+(function () {
+  'use strict';
+  var LEAD_API = "https://script.google.com/macros/s/AKfycbywAGFomKtMAJHTRlhOrzko7GDEWAV7o2YilumT-of-bZOqcucLQx5bUUGMM9WKRJuwGQ/exec";
+  var CFG = {"tool": "1688-margin-pro", "lang": "ko"};
+  var DEMO = {"dutyPreset": "13", "rmbPrice": 58, "qty": 200, "inlandRmb": 120, "rate": 195, "weightKg": 140, "cbm": 0.9, "rateKg": 4500, "rateCbm": 250000, "dutyRate": 13, "fta": false, "clearanceFee": 30000, "labelCost": 150, "packCost": 250, "shipFee": 3500, "vatCredit": true, "targetMargin": 35, "rocketOn": false, "rocketFee": 1500, "myPrice": 32900};
+  var MSG = {"invalid": "이메일 주소를 확인해 주세요.", "sending": "보내는 중…", "sent": "보냈어요 ✓ 받은편지함에서 확인해 주세요.", "ok": "메일을 보냈습니다. 결과 요약과 체크리스트가 받은편지함에 도착합니다.", "err": "전송에 실패했습니다. 잠시 뒤 다시 시도해 주세요."};
+  var FLAG = "예시 시나리오를 불러왔습니다 — 니트 가디건 200장 · 1688 단가 ¥58 · 사업자(부가세 매입세액공제) 가정. 값을 바꾸면 내 조건으로 다시 계산됩니다.";
+  var $ = function (id) { return document.getElementById(id); };
+  var flagDone = false;
+
+  function setVal(id, v) {
+    var el = $(id);
+    if (!el) return;
+    if (el.type === 'checkbox') {
+      if (el.checked !== !!v) { el.checked = !!v; el.dispatchEvent(new Event('change', { bubbles: true })); }
+    } else {
+      el.value = String(v);
+      el.dispatchEvent(new Event(el.tagName === 'SELECT' ? 'change' : 'input', { bubbles: true }));
+    }
+  }
+
+  function showFlag(text) {
+    var f = $('rwlFlag');
+    if (!f) return;
+    f.textContent = text || FLAG;
+    f.className = 'rwl-flag on';
+  }
+
+  function loadDemo(scroll) {
+    Object.keys(DEMO).forEach(function (k) { setVal(k, DEMO[k]); });
+    showFlag();
+    var box = document.querySelector('.results') || $('calc');
+    if (scroll && box) {
+      box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      box.classList.remove('rwl-pulse');
+      void box.offsetWidth;
+      box.classList.add('rwl-pulse');
+    }
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rwl-demo], #rwlDemoBtn'), function (b) {
+    b.addEventListener('click', function () { loadDemo(true); });
+  });
+  if (/[?&]demo=1\b/.test(location.search)) loadDemo(true);
+
+  function summary() {
+
+    var g = function (id) { return document.getElementById(id); };
+    var F = ['rmbPrice','qty','inlandRmb','rate','weightKg','cbm','rateKg','rateCbm','dutyRate','clearanceFee','labelCost','packCost','shipFee','targetMargin','rocketFee','myPrice'];
+    var o = {}; F.forEach(function (f) { o[f] = g(f).value; });
+    o.fta = g('fta').checked; o.vatCredit = g('vatCredit').checked; o.rocketOn = g('rocketOn').checked;
+    var r = MP.calc(o);
+    var w = function (n) { return Math.round(n).toLocaleString('en-US'); };
+    var c0 = r.channels[0], c1 = r.channels[1], c2 = r.channels[2];
+    return [
+      ['1688 단가 / 수량', '¥' + o.rmbPrice + ' × ' + r.qty + '개'],
+      ['적용 환율', o.rate + '원 / RMB'],
+      ['개당 착지원가', w(r.unitCost) + '원'],
+      ['총 사입 투자금', w(r.total) + '원'],
+      ['스마트스토어 손익분기 판매가', w(c0.bep) + '원'],
+      ['스마트스토어 목표마진 ' + Math.round(r.margin) + '% 판매가', (c0.target === null ? '—' : w(c0.target) + '원') + ' · 개당 순수익 ' + (c0.net === null ? '—' : w(c0.net) + '원')],
+      ['쿠팡 손익분기 / 목표가', w(c1.bep) + '원 / ' + (c1.target === null ? '—' : w(c1.target) + '원')],
+      ['자사몰 손익분기 / 목표가', w(c2.bep) + '원 / ' + (c2.target === null ? '—' : w(c2.target) + '원')],
+      ['내 판매가 ' + w(o.myPrice) + '원 기준 순수익', '스마트스토어 ' + w(c0.myNet) + '원 · 쿠팡 ' + w(c1.myNet) + '원 · 자사몰 ' + w(c2.myNet) + '원'],
+      ['투자금 회수 수량(스마트스토어)', c0.bepQty === null ? '—' : c0.bepQty + '개']
+    ];
+  }
+
+  var form = $('rwlForm');
+  if (!form) return;
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var emailEl = $('rwlEmail'), btn = $('rwlBtn'), msg = $('rwlMsg');
+    var email = (emailEl.value || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      msg.className = 'rwl-msg err'; msg.textContent = MSG.invalid; emailEl.focus(); return;
+    }
+    var oldLabel = btn.getAttribute('data-label') || btn.textContent;
+    btn.setAttribute('data-label', oldLabel);
+    btn.disabled = true; btn.textContent = MSG.sending;
+    msg.className = 'rwl-msg'; msg.textContent = '';
+    var payload = {
+      tool: CFG.tool, lang: CFG.lang, email: email,
+      summary: summary(),
+      url: location.href.split('?')[0],
+      ref: document.referrer || '',
+      ua: navigator.userAgent
+    };
+    fetch(LEAD_API, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    }).then(function (res) { return res.json(); }).then(function (data) {
+      if (!data || !data.ok) throw new Error((data && data.error) || 'failed');
+      btn.disabled = false; btn.textContent = MSG.sent;
+      msg.className = 'rwl-msg ok'; msg.textContent = MSG.ok;
+      try { localStorage.setItem('rwl_lead_' + CFG.tool, email); } catch (e) {}
+    }).catch(function () {
+      btn.disabled = false; btn.textContent = oldLabel;
+      msg.className = 'rwl-msg err'; msg.textContent = MSG.err;
+    });
+  });
 })();
 </script>
 </body>

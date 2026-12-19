@@ -290,6 +290,33 @@
     #breakTable{min-width:0}
     #breakTable th:nth-child(3),#breakTable td:nth-child(3){display:none}
   }
+
+  /* rwl: one-click demo + non-gating email lead capture (2026-12-19) */
+  .rwl-demo{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 0;padding:10px 14px;border:1px dashed #cfe3d6;border-radius:12px;background:#f6faf7;font-size:12.5px;color:#3f453e;line-height:1.5}
+  .rwl-demo b{color:var(--accent)}
+  .rwl-demo .btn{flex:0 0 auto}
+  .rwl-flag{display:none;margin:0 0 10px;padding:8px 12px;border-radius:10px;background:#eef5f0;border:1px solid #cfe3d6;color:#2f6b57;font-size:12.5px;line-height:1.5}
+  .rwl-flag.on{display:block}
+  @keyframes rwlPulse{0%{box-shadow:0 0 0 0 rgba(47,107,87,.35)}100%{box-shadow:0 0 0 14px rgba(47,107,87,0)}}
+  .rwl-pulse{animation:rwlPulse .9s ease-out 1}
+  .rwl-lead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;align-items:center;background:#fff;border:1px solid #d7dbd3;border-left:4px solid var(--accent);border-radius:16px;padding:18px 22px;margin:14px 0 0}
+  .rwl-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;display:block;margin-bottom:6px}
+  .rwl-lead h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.3;margin:0 0 6px}
+  .rwl-lead h3 em{font-style:normal;color:var(--accent)}
+  .rwl-lead p{font-size:12.5px;color:var(--muted);line-height:1.55;margin:0}
+  .rwl-form{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .rwl-row{display:flex;gap:8px}
+  .rwl-row input[type=email]{flex:1 1 auto;min-width:0;font:inherit;font-size:14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+  .rwl-row .btn{flex:0 0 auto;white-space:nowrap}
+  .rwl-msg{font-size:12px;line-height:1.5;min-height:1.1em;margin:0;color:var(--muted)}
+  .rwl-msg.ok{color:var(--accent);font-weight:600}
+  .rwl-msg.err{color:#a23b2a}
+  .rwl-priv{font-size:10.5px;color:var(--muted);line-height:1.45;margin:0}
+  @media (max-width:760px){.rwl-lead{grid-template-columns:1fr;padding:16px}.rwl-row{flex-direction:column}.rwl-row .btn{width:100%}}
+  .rwl-upsell{margin:8px 0 0 !important;font-size:12px;color:var(--muted);line-height:1.5}
+  .rwl-upsell a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--accent)}
+  .rwl-upsell a:hover{border-bottom-style:solid}
+
 </style>
 </head>
 <body>
@@ -329,6 +356,10 @@
     </div>
   </div>
 
+    <div class="rwl-demo">
+      <span>New here? Try the <b>handmade mug, US seller</b> sample — $34.99 item, $6.50 shipping, Offsite Ads on — and see what Etsy actually keeps.</span>
+      <button class="btn accent small" type="button" data-rwl-demo>Try a sample listing →</button>
+    </div>
   <div class="ad-slot" id="adTop" data-label="AdSense · top" data-slot="top"></div>
 
   <!-- ============ 1. CALCULATOR ============ -->
@@ -523,12 +554,14 @@
         </div>
 
         <div class="controls-foot">
+          <button class="btn accent small" type="button" id="rwlDemoBtn">Sample</button>
           <button class="btn small ghost" type="button" id="resetBtn">Reset</button>
           <button class="btn small ghost" type="button" id="copyBtn">Copy summary</button>
         </div>
       </form>
 
       <div class="results">
+        <p class="rwl-flag" id="rwlFlag" role="status" aria-live="polite"></p>
         <div class="panel">
           <h3>Your take-home on this order</h3>
           <div class="kpis">
@@ -641,6 +674,24 @@
       <button class="btn ghost small" type="button" id="ctaContinue">Continue free →</button>
       <p class="hint">One license key unlocks the Pro features in the extension on this browser. After checkout, the key is in your Gumroad receipt email.</p>
     </div>
+  </section>
+
+  <section class="rwl-lead" id="leadBox" aria-label="Email me this result">
+    <div>
+      <span class="rwl-kicker">Free · no signup · the result stays on screen</span>
+      <h3>Email me this result + the <em>12-point Etsy Listing &amp; Profit Checklist</em></h3>
+      <p>We send a copy of the numbers above (fees, net payout, profit margin, break-even and target-margin price) plus a 12-point checklist for pricing and optimising an Etsy listing. The calculator stays free — this is just a saved copy.</p>
+    </div>
+    <form class="rwl-form" id="rwlForm" novalidate>
+      <div class="rwl-row">
+        <label for="rwlEmail" style="position:absolute;left:-9999px">Email</label>
+        <input id="rwlEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
+        <button class="btn accent" type="submit" id="rwlBtn">Email me the result</button>
+      </div>
+      <p class="rwl-msg" id="rwlMsg" role="status" aria-live="polite"></p>
+      <p class="rwl-priv">Used only for this one email and the checklist. No newsletter signup.</p>
+      <p class="rwl-upsell">Go deeper: <a href="https://rosybloom01.gumroad.com/l/kbeauty-export-marketplace-starter-pack?utm_source=webtool&amp;utm_medium=lead_box&amp;utm_campaign=etsy-fee-calculator" target="_blank" rel="noopener">K-Beauty Export &amp; Marketplace Starter Pack — $49</a> (Hwahae top 20 data · compliance &amp; label checklists · landed-cost workbook)</p>
+    </form>
   </section>
 
   <div class="ad-slot" id="adMid" data-label="AdSense · mid" data-slot="mid"></div>
@@ -1471,6 +1522,113 @@ var EF = EF || {};
     writeInputs(DEFAULTS);
   }
   paint();
+})();
+</script>
+<script id="rwl">
+(function () {
+  'use strict';
+  var LEAD_API = "https://script.google.com/macros/s/AKfycbywAGFomKtMAJHTRlhOrzko7GDEWAV7o2YilumT-of-bZOqcucLQx5bUUGMM9WKRJuwGQ/exec";
+  var CFG = {"tool": "etsy-fee-calculator", "lang": "en"};
+  var DEMO = {"country": "US", "price": 34.99, "qty": 1, "ship": 6.5, "wrap": 0, "discount": 0, "tax": 0, "unitCost": 9.0, "label": 5.5, "pack": 1.0, "labor": 0, "listCount": 1, "offsite": "15", "conv": false, "vatPct": 0, "targetMargin": 30, "ordersMonth": 30};
+  var MSG = {"invalid": "Please check the email address.", "sending": "Sending…", "sent": "Sent ✓ check your inbox.", "ok": "Sent — the result summary and the checklist are on their way to your inbox.", "err": "Could not send right now. Please try again in a moment."};
+  var FLAG = "Sample listing loaded — handmade mug, US seller, $34.99 + $6.50 shipping with a 15% Offsite Ads order. Change any field to price your own listing.";
+  var $ = function (id) { return document.getElementById(id); };
+  var flagDone = false;
+
+  function setVal(id, v) {
+    var el = $(id);
+    if (!el) return;
+    if (el.type === 'checkbox') {
+      if (el.checked !== !!v) { el.checked = !!v; el.dispatchEvent(new Event('change', { bubbles: true })); }
+    } else {
+      el.value = String(v);
+      el.dispatchEvent(new Event(el.tagName === 'SELECT' ? 'change' : 'input', { bubbles: true }));
+    }
+  }
+
+  function showFlag(text) {
+    var f = $('rwlFlag');
+    if (!f) return;
+    f.textContent = text || FLAG;
+    f.className = 'rwl-flag on';
+  }
+
+  function loadDemo(scroll) {
+    Object.keys(DEMO).forEach(function (k) { setVal(k, DEMO[k]); });
+    showFlag();
+    var box = document.querySelector('.results') || $('calc');
+    if (scroll && box) {
+      box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      box.classList.remove('rwl-pulse');
+      void box.offsetWidth;
+      box.classList.add('rwl-pulse');
+    }
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rwl-demo], #rwlDemoBtn'), function (b) {
+    b.addEventListener('click', function () { loadDemo(true); });
+  });
+  if (/[?&]demo=1\b/.test(location.search)) loadDemo(true);
+
+  function summary() {
+
+    var g = function (id) { return document.getElementById(id); };
+    var F = ['country','price','qty','ship','wrap','discount','tax','unitCost','label','pack','labor','listCount','offsite','conv','vatPct','targetMargin','ordersMonth'];
+    var o = {}; F.forEach(function (k) { var el = g(k); o[k] = el.type === 'checkbox' ? el.checked : (el.type === 'number' ? (el.value === '' ? 0 : parseFloat(el.value)) : el.value); });
+    var r = EF.calc(o);
+    var m = function (n) { return r.cur + ' ' + (Math.round(n * 100) / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+    var lines = [
+      ['Seller country (Etsy Payments)', r.countryName],
+      ['Order total (fee base)', m(r.revenue)],
+      ['Total Etsy fees', m(r.feesTotal) + ' (' + r.feePct.toFixed(1) + '% of order)'],
+      ['Net payout', m(r.payout)],
+      ['Your costs', m(r.costs)],
+      ['Net profit per order', m(r.profit)],
+      ['Profit margin', r.marginPct.toFixed(1) + '%'],
+      ['Break-even item price', r.breakevenPrice === null ? '—' : m(r.breakevenPrice)],
+      ['Price for ' + r.targetMargin + '% margin', r.targetPrice === null ? '—' : m(r.targetPrice)]
+    ];
+    if (r.offsiteCases && r.offsiteCases.length) {
+      var c15 = r.offsiteCases[1];
+      lines.push(['If this order came from Offsite Ads (15%)', 'fee ' + m(c15.fee) + ' → profit ' + m(c15.profit) + ' (' + c15.marginPct.toFixed(1) + '%)']);
+    }
+    return lines;
+  }
+
+  var form = $('rwlForm');
+  if (!form) return;
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var emailEl = $('rwlEmail'), btn = $('rwlBtn'), msg = $('rwlMsg');
+    var email = (emailEl.value || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      msg.className = 'rwl-msg err'; msg.textContent = MSG.invalid; emailEl.focus(); return;
+    }
+    var oldLabel = btn.getAttribute('data-label') || btn.textContent;
+    btn.setAttribute('data-label', oldLabel);
+    btn.disabled = true; btn.textContent = MSG.sending;
+    msg.className = 'rwl-msg'; msg.textContent = '';
+    var payload = {
+      tool: CFG.tool, lang: CFG.lang, email: email,
+      summary: summary(),
+      url: location.href.split('?')[0],
+      ref: document.referrer || '',
+      ua: navigator.userAgent
+    };
+    fetch(LEAD_API, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    }).then(function (res) { return res.json(); }).then(function (data) {
+      if (!data || !data.ok) throw new Error((data && data.error) || 'failed');
+      btn.disabled = false; btn.textContent = MSG.sent;
+      msg.className = 'rwl-msg ok'; msg.textContent = MSG.ok;
+      try { localStorage.setItem('rwl_lead_' + CFG.tool, email); } catch (e) {}
+    }).catch(function () {
+      btn.disabled = false; btn.textContent = oldLabel;
+      msg.className = 'rwl-msg err'; msg.textContent = MSG.err;
+    });
+  });
 })();
 </script>
 </body>

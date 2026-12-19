@@ -320,6 +320,33 @@
     .site-foot .spacer{margin-left:0;text-align:left}
     .mk-row .money-field{width:100%}
   }
+
+  /* rwl: one-click demo + non-gating email lead capture (2026-12-19) */
+  .rwl-demo{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 0;padding:10px 14px;border:1px dashed #cfe3d6;border-radius:12px;background:#f6faf7;font-size:12.5px;color:#3f453e;line-height:1.5}
+  .rwl-demo b{color:var(--accent)}
+  .rwl-demo .btn{flex:0 0 auto}
+  .rwl-flag{display:none;margin:0 0 10px;padding:8px 12px;border-radius:10px;background:#eef5f0;border:1px solid #cfe3d6;color:#2f6b57;font-size:12.5px;line-height:1.5}
+  .rwl-flag.on{display:block}
+  @keyframes rwlPulse{0%{box-shadow:0 0 0 0 rgba(47,107,87,.35)}100%{box-shadow:0 0 0 14px rgba(47,107,87,0)}}
+  .rwl-pulse{animation:rwlPulse .9s ease-out 1}
+  .rwl-lead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;align-items:center;background:#fff;border:1px solid #d7dbd3;border-left:4px solid var(--accent);border-radius:16px;padding:18px 22px;margin:14px 0 0}
+  .rwl-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;display:block;margin-bottom:6px}
+  .rwl-lead h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.3;margin:0 0 6px}
+  .rwl-lead h3 em{font-style:normal;color:var(--accent)}
+  .rwl-lead p{font-size:12.5px;color:var(--muted);line-height:1.55;margin:0}
+  .rwl-form{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .rwl-row{display:flex;gap:8px}
+  .rwl-row input[type=email]{flex:1 1 auto;min-width:0;font:inherit;font-size:14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+  .rwl-row .btn{flex:0 0 auto;white-space:nowrap}
+  .rwl-msg{font-size:12px;line-height:1.5;min-height:1.1em;margin:0;color:var(--muted)}
+  .rwl-msg.ok{color:var(--accent);font-weight:600}
+  .rwl-msg.err{color:#a23b2a}
+  .rwl-priv{font-size:10.5px;color:var(--muted);line-height:1.45;margin:0}
+  @media (max-width:760px){.rwl-lead{grid-template-columns:1fr;padding:16px}.rwl-row{flex-direction:column}.rwl-row .btn{width:100%}}
+  .rwl-upsell{margin:8px 0 0 !important;font-size:12px;color:var(--muted);line-height:1.5}
+  .rwl-upsell a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--accent)}
+  .rwl-upsell a:hover{border-bottom-style:solid}
+
 </style>
 </head>
 <body>
@@ -355,6 +382,10 @@
     </div>
   </div>
 
+    <div class="rwl-demo">
+      <span>New here? Load a <b>200-piece knit cardigan</b> sample (¥58 · 140 kg · 0.9 CBM · US import) and see how the landed cost builds up.</span>
+      <button class="btn accent small" type="button" data-rwl-demo>Try a sample order →</button>
+    </div>
   <div class="ad-slot" id="adTop" data-label="AdSense · top" data-slot="top"></div>
 
   <!-- ============ 1. CALCULATOR ============ -->
@@ -493,12 +524,14 @@
         </div>
 
         <div class="controls-foot">
+          <button class="btn accent small" type="button" id="rwlDemoBtn">Sample</button>
           <button class="btn ghost small" type="button" id="resetBtn">Reset</button>
           <button class="btn accent small" type="button" data-save-open>Save quote</button>
         </div>
       </form>
 
       <div class="results">
+        <p class="rwl-flag" id="rwlFlag" role="status" aria-live="polite"></p>
         <div class="panel">
           <h3>At a glance</h3>
           <div class="kpis">
@@ -572,6 +605,24 @@
         <p class="hint">One license key unlocks this browser. After checkout, the key is in your Gumroad receipt email.</p>
       </div>
     </section>
+
+  <section class="rwl-lead" id="leadBox" aria-label="Email me this result">
+    <div>
+      <span class="rwl-kicker">Free · no signup · the result stays on screen</span>
+      <h3>Email me this result + the <em>12-point Supplier Verification Checklist</em></h3>
+      <p>We send a copy of the numbers above (landed cost per unit, break-even and target prices, profit per unit) plus a 12-point checklist for vetting an Alibaba / 1688 supplier. The calculator stays free — this is just a saved copy.</p>
+    </div>
+    <form class="rwl-form" id="rwlForm" novalidate>
+      <div class="rwl-row">
+        <label for="rwlEmail" style="position:absolute;left:-9999px">Email</label>
+        <input id="rwlEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
+        <button class="btn accent" type="submit" id="rwlBtn">Email me the result</button>
+      </div>
+      <p class="rwl-msg" id="rwlMsg" role="status" aria-live="polite"></p>
+      <p class="rwl-priv">Used only for this one email and the checklist. No newsletter signup.</p>
+      <p class="rwl-upsell">Go deeper: <a href="https://rosybloom01.gumroad.com/l/1688-supplier-verification-margin-audit?utm_source=webtool&amp;utm_medium=lead_box&amp;utm_campaign=alibaba-fba-calculator" target="_blank" rel="noopener">1688 Supplier Verification &amp; Margin Audit Digest — $49</a> (18-point checklist · Chinese negotiation scripts · Excel workbook)</p>
+    </form>
+  </section>
     <div class="ad-slot" id="adMid" data-label="AdSense · under calculator" data-slot="mid"></div>
   </section>
 
@@ -1633,6 +1684,111 @@ var AF = AF || {};
       }
     });
   })();
+})();
+</script>
+<script id="rwl">
+(function () {
+  'use strict';
+  var LEAD_API = "https://script.google.com/macros/s/AKfycbywAGFomKtMAJHTRlhOrzko7GDEWAV7o2YilumT-of-bZOqcucLQx5bUUGMM9WKRJuwGQ/exec";
+  var CFG = {"tool": "alibaba-fba-calculator", "lang": "en"};
+  var DEMO = {"unitCur": "RMB", "unitPrice": 58, "qty": 200, "inland": 120, "exRate": 0.14, "weightKg": 140, "cbm": 0.9, "rateKg": 5.5, "rateCbm": 95, "dutyRate": 14.6, "sec301": false, "sec301Rate": 25, "vatRate": 0, "vatReclaim": false, "clearance": 150, "prepPerUnit": 0.35, "shipCost": 0, "targetMargin": 30, "referral": 15, "fbaFee": 5.6, "inbound": 0.4, "myPrice": 34.99, "region": "US"};
+  var MSG = {"invalid": "Please check the email address.", "sending": "Sending…", "sent": "Sent ✓ check your inbox.", "ok": "Sent — the result summary and the checklist are on their way to your inbox.", "err": "Could not send right now. Please try again in a moment."};
+  var FLAG = "Sample order loaded — 200 pcs at ¥58, 140 kg / 0.9 CBM, US import duty 14.6%. Change any field to recalculate with your own numbers.";
+  var $ = function (id) { return document.getElementById(id); };
+  var flagDone = false;
+
+  function setVal(id, v) {
+    var el = $(id);
+    if (!el) return;
+    if (el.type === 'checkbox') {
+      if (el.checked !== !!v) { el.checked = !!v; el.dispatchEvent(new Event('change', { bubbles: true })); }
+    } else {
+      el.value = String(v);
+      el.dispatchEvent(new Event(el.tagName === 'SELECT' ? 'change' : 'input', { bubbles: true }));
+    }
+  }
+
+  function showFlag(text) {
+    var f = $('rwlFlag');
+    if (!f) return;
+    f.textContent = text || FLAG;
+    f.className = 'rwl-flag on';
+  }
+
+  function loadDemo(scroll) {
+    Object.keys(DEMO).forEach(function (k) { setVal(k, DEMO[k]); });
+    showFlag();
+    var box = document.querySelector('.results') || $('calc');
+    if (scroll && box) {
+      box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      box.classList.remove('rwl-pulse');
+      void box.offsetWidth;
+      box.classList.add('rwl-pulse');
+    }
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rwl-demo], #rwlDemoBtn'), function (b) {
+    b.addEventListener('click', function () { loadDemo(true); });
+  });
+  if (/[?&]demo=1\b/.test(location.search)) loadDemo(true);
+
+  function summary() {
+
+    var g = function (id) { return document.getElementById(id); };
+    var F = ['unitPrice','qty','inland','exRate','weightKg','cbm','rateKg','rateCbm','dutyRate','sec301Rate','vatRate','clearance','prepPerUnit','shipCost','targetMargin','referral','fbaFee','inbound','myPrice'];
+    var o = {}; F.forEach(function (f) { o[f] = g(f).value; });
+    o.unitCur = g('unitCur').value; o.region = g('region').value; o.sec301 = g('sec301').checked; o.vatReclaim = g('vatReclaim').checked;
+    var r = AF.calc(o);
+    var m = function (n) { return '$' + (Math.round(n * 100) / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+    var c0 = r.channels[0], c1 = r.channels[1], c2 = r.channels[2];
+    return [
+      ['Unit price / order', (o.unitCur === 'USD' ? '$' : '¥') + o.unitPrice + ' × ' + r.qty + ' pcs'],
+      ['Landed cost per unit', m(r.unitLanded)],
+      ['Total landed investment', m(r.total)],
+      ['Import duty', r.dutyPct + '% = ' + m(r.duty) + (r.vat > 0 ? ' · VAT ' + m(r.vat) : '')],
+      ['Amazon FBA break-even price', m(c0.bep)],
+      ['Amazon FBA target-margin ' + Math.round(r.margin) + '% price', (c0.target === null ? '—' : m(c0.target)) + ' · profit ' + (c0.net === null ? '—' : m(c0.net))],
+      ['Shopify / DTC target price', (c1.target === null ? '—' : m(c1.target)) + ' · break-even ' + m(c1.bep)],
+      ['Etsy target price', (c2.target === null ? '—' : m(c2.target)) + ' · break-even ' + m(c2.bep)],
+      ['At your price ' + m(Number(o.myPrice)) + ' — FBA net profit', (c0.myNet === null ? '—' : m(c0.myNet)) + ' (' + (c0.myMargin === null ? '—' : c0.myMargin.toFixed(1) + '%') + ')'],
+      ['Units to break even (FBA)', c0.bepQty === null ? '—' : c0.bepQty + ' pcs']
+    ];
+  }
+
+  var form = $('rwlForm');
+  if (!form) return;
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var emailEl = $('rwlEmail'), btn = $('rwlBtn'), msg = $('rwlMsg');
+    var email = (emailEl.value || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      msg.className = 'rwl-msg err'; msg.textContent = MSG.invalid; emailEl.focus(); return;
+    }
+    var oldLabel = btn.getAttribute('data-label') || btn.textContent;
+    btn.setAttribute('data-label', oldLabel);
+    btn.disabled = true; btn.textContent = MSG.sending;
+    msg.className = 'rwl-msg'; msg.textContent = '';
+    var payload = {
+      tool: CFG.tool, lang: CFG.lang, email: email,
+      summary: summary(),
+      url: location.href.split('?')[0],
+      ref: document.referrer || '',
+      ua: navigator.userAgent
+    };
+    fetch(LEAD_API, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify(payload)
+    }).then(function (res) { return res.json(); }).then(function (data) {
+      if (!data || !data.ok) throw new Error((data && data.error) || 'failed');
+      btn.disabled = false; btn.textContent = MSG.sent;
+      msg.className = 'rwl-msg ok'; msg.textContent = MSG.ok;
+      try { localStorage.setItem('rwl_lead_' + CFG.tool, email); } catch (e) {}
+    }).catch(function () {
+      btn.disabled = false; btn.textContent = oldLabel;
+      msg.className = 'rwl-msg err'; msg.textContent = MSG.err;
+    });
+  });
 })();
 </script>
 </body>

@@ -310,6 +310,16 @@
     body.print-one .doc-sheet.active{display:block}
     .stage{height:auto!important}
   }
+
+  /* done-for-you (DFY) setup band */
+  .dfy-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:18px;align-items:center;background:#fbf7ea;border:1px solid #e4d7b4;border-left:4px solid #8a6a2f;border-radius:16px;padding:18px 22px;margin:14px 0 0}
+  .dfy-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#8a6a2f;display:block;margin-bottom:6px;font-weight:600}
+  .dfy-cta h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.3;margin:0 0 6px}
+  .dfy-cta h3 em{font-style:normal;color:#8a6a2f}
+  .dfy-cta p{margin:0;font-size:12.5px;color:#5b4a26;line-height:1.55}
+  .dfy-side{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .dfy-side .btn{width:100%;text-align:center}
+  @media (max-width:760px){.dfy-cta{grid-template-columns:1fr;padding:16px}}
 </style>
 </head>
 <body>
@@ -636,6 +646,18 @@ MADE IN CHINA</textarea>
           <p class="hint" data-i18n="cta.hint">One license key unlocks this browser. After checkout, the key is in your Gumroad receipt email.</p>
         </div>
       </section>
+        <section class="dfy-cta" id="dfyCta" aria-label="Done-for-you sheet">
+          <div class="dfy-main">
+            <span class="dfy-kicker" data-i18n="dfy.kicker">Done-for-you · landed cost + TradeDocs sheet</span>
+            <h3 data-i18n="dfy.h">Want the landed cost sheet, PI, CI and packing list kept in one Google Sheet? From $99 · 72 hours</h3>
+            <p data-i18n="dfy.p">We build a live Google Sheet with your SKUs, landed cost, duty and VAT, plus TradeDocs PI / CI / PL templates that match it. Starter $99 (5 SKUs) · Growth $149 (15 SKUs, 3 marketplaces) · Scale $199 (30 SKUs + monthly rate refresh).</p>
+          </div>
+          <div class="dfy-side">
+            <a class="btn accent" id="dfyLink" data-i18n="dfy.btn" href="https://rosybloomstudio.com/services/custom-setup/?utm_source=webtool&amp;utm_medium=result_cta&amp;utm_campaign=trade-docs-generator#margin-sheet">See done-for-you setup →</a>
+            <a class="btn ghost small" data-i18n="dfy.gum" href="https://rosybloom01.gumroad.com/l/1688-landed-cost-sheet-dfy?utm_source=webtool&amp;utm_medium=result_cta&amp;utm_campaign=trade-docs-generator" target="_blank" rel="noopener">Order on Gumroad — from $99</a>
+          </div>
+        </section>
+
     </section>
   </div>
 
@@ -1020,6 +1042,7 @@ TD.L = {
     'pro.activate': 'Activate', 'pro.off': 'Deactivate on this browser',
     'pro.licNote': 'The key is stored only in this browser and never sent anywhere except the Gumroad API. Switching machines just means entering the same key again.',
     'cta.kicker': 'Your documents, next step',
+    'dfy.kicker': "Done-for-you · landed cost + TradeDocs sheet", 'dfy.h': "Want the landed cost sheet, PI, CI and packing list kept in one Google Sheet? From $99 · 72 hours", 'dfy.p': "We build a live Google Sheet with your SKUs, landed cost, duty and VAT, plus TradeDocs PI / CI / PL templates that match it. Starter $99 (5 SKUs) · Growth $149 (15 SKUs, 3 marketplaces) · Scale $199 (30 SKUs + monthly rate refresh).", 'dfy.btn': "See done-for-you setup →", 'dfy.gum': "Order on Gumroad — from $99",
     'cta.h': 'Remove the watermark, add your seal and keep your buyers — Pro US$9/month or US$19 once',
     'cta.now': 'Live documents: {items} items · invoice total {total} — updates as you type.',
     'cta.f1': 'No watermark on the Proforma Invoice, Commercial Invoice and Packing List — clean sheets for your buyer',
@@ -1132,6 +1155,7 @@ TD.L = {
     'pro.activate': '활성화', 'pro.off': '이 브라우저에서 해제',
     'pro.licNote': '키는 이 브라우저에만 저장되고 Gumroad API 외에는 어디로도 전송되지 않습니다. 기기를 바꾸면 같은 키를 다시 넣으면 됩니다.',
     'cta.kicker': '지금 만든 서류, 다음 단계',
+    'dfy.kicker': "대행 세팅 · 1688 착지원가 + 무역 서류 시트", 'dfy.h': "착지원가표와 PI·CI·PL을 한 Google Sheet로 묶어 드립니다 — $99부터 · 72시간", 'dfy.p': "SKU별 착지원가·관세·부가세와 함께 쓸 수 있는 TradeDocs PI·CI·PL 템플릿을 고객님 Google Sheets에 세팅합니다. Starter $99(SKU 5개) · Growth $149(SKU 15개·마켓 3개) · Scale $199(SKU 30개+월 1회 요율 리프레시).", 'dfy.btn': "맞춤 세팅 보기 →", 'dfy.gum': "Gumroad에서 주문 — $99부터",
     'cta.h': '워터마크를 없애고 직인·거래처·품목을 유지하려면 Pro · US$9/월 또는 US$19 평생',
     'cta.now': '현재 서류: 품목 {items}줄 · 인보이스 합계 {total} — 입력하면 바로 바뀝니다.',
     'cta.f1': '견적송장·상업송장·포장명세서 세 장 모두 워터마크 없음 — 바이어에게 보낼 깔끔한 서류',
@@ -1244,6 +1268,7 @@ TD.L = {
     'pro.activate': '激活', 'pro.off': '在此浏览器停用',
     'pro.licNote': '密钥只保存在本浏览器，除 Gumroad API 外不会发送到任何地方。换设备时重新输入同一密钥即可。',
     'cta.kicker': '单据已生成，下一步',
+    'dfy.kicker': "代做服务 · 1688 落地成本 + 贸易单据表", 'dfy.h': "把落地成本表与 PI·CI·PL 放进同一份 Google 表格 — $99 起 · 72 小时", 'dfy.p': "按您的 SKU 制作落地成本(含关税、增值税)并用配套的 TradeDocs PI·CI·PL 模板。Starter $99(5 个 SKU) · Growth $149(15 个 SKU、3 个市场区) · Scale $199(30 个 SKU + 每月汇率/运费刷新)。", 'dfy.btn': "查看代做服务 →", 'dfy.gum': "在 Gumroad 下单 — $99 起",
     'cta.h': '去除水印，印上印章，留住客户资料 — Pro US$9/月 或 US$19 买断',
     'cta.now': '当前单据：{items} 个品项 · 发票合计 {total} — 随输入实时更新。',
     'cta.f1': '形式发票、商业发票、装箱单三份单据均无水印 — 发给买家的干净单据',

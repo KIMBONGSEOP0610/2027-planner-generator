@@ -337,6 +337,16 @@
   .rwl-upsell a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--accent)}
   .rwl-upsell a:hover{border-bottom-style:solid}
 
+
+  /* done-for-you (DFY) setup band */
+  .dfy-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:18px;align-items:center;background:#fbf7ea;border:1px solid #e4d7b4;border-left:4px solid #8a6a2f;border-radius:16px;padding:18px 22px;margin:14px 0 0}
+  .dfy-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#8a6a2f;display:block;margin-bottom:6px;font-weight:600}
+  .dfy-cta h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.3;margin:0 0 6px}
+  .dfy-cta h3 em{font-style:normal;color:#8a6a2f}
+  .dfy-cta p{margin:0;font-size:12.5px;color:#5b4a26;line-height:1.55}
+  .dfy-side{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .dfy-side .btn{width:100%;text-align:center}
+  @media (max-width:760px){.dfy-cta{grid-template-columns:1fr;padding:16px}}
 </style>
 </head>
 <body>
@@ -580,6 +590,18 @@
         <p class="hint">라이선스 키 1개로 이 브라우저에 활성화됩니다. 결제 후 Gumroad 영수증 메일의 키를 넣어 주세요.</p>
       </div>
     </section>
+    <section class="dfy-cta" id="dfyCta" aria-label="맞춤 세팅 대행">
+      <div class="dfy-main">
+        <span class="dfy-kicker">대행 세팅 · Done-for-you</span>
+        <h3>이 계산을 <em>내 SKU·내 마켓 조건</em>으로 대신 세팅해 드립니다 — <em>$99부터 · 72시간</em></h3>
+        <p>1688 착지원가·관세·부가세·마켓별 손익분기 시트를 고객님 Google Sheets에 제작합니다. SKU 5개 $99 · SKU 15개·마켓 3개 $149 · SKU 30개+환율·운임 리프레시 $199. 수정 2회 포함, 비밀번호는 묻지 않습니다.</p>
+      </div>
+      <div class="dfy-side">
+        <a class="btn accent" id="dfyLink" href="https://rosybloomstudio.com/services/custom-setup/?utm_source=webtool&amp;utm_medium=result_cta&amp;utm_campaign=1688-margin-pro&amp;lang=ko#margin-sheet-ko">맞춤 세팅 보기 →</a>
+        <a class="btn ghost small" href="https://rosybloom01.gumroad.com/l/1688-landed-cost-sheet-dfy?utm_source=webtool&amp;utm_medium=result_cta&amp;utm_campaign=1688-margin-pro" target="_blank" rel="noopener">Gumroad에서 주문하기 — $99부터</a>
+      </div>
+    </section>
+
 
   <section class="rwl-lead" id="leadBox" aria-label="계산 결과 메일로 받기">
     <div>

@@ -1,0 +1,1865 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1784227380756048">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1784227380756048" crossorigin="anonymous"></script>
+<title>조세조약 원천징수 · Gross-up 계산기 (2026) — 13개국 제한세율·지방소득세·제출의무</title>
+<meta name="description" content="한국 법인이 해외 본사에 배당·이자·사용료를 지급할 때: 조세조약 제한세율(미국·중국·일본·베트남·싱가포르·홍콩·영국·독일·프랑스·네덜란드·캐나다·호주·인도 13개국 무료), 지방소득세 포함 여부(미국만 별도 +10% → 10%→11%), 총 원천징수세액, 납부기한(다음 달 10일), 2026-01-01 신설 법인세법 §98의6④ 제출의무(다음 해 2월 말일)를 계산합니다. Gross-up 역산·지방세 분해·전체 조약국 비교표·4쪽 리포트는 Treaty WHT Pro. 무료, 가입 없음.">
+<meta name="keywords" content="조세조약 제한세율, 제한세율 계산기, 조세조약 제한세율 적용신청서, 제한세율 지방소득세, 외국법인 원천징수, 배당 원천징수, 사용료 원천징수, 이자 원천징수, gross up 계산, gross-up 역산, 법인세법 98조의6, 제한세율 적용신청서 제출, 2026 제한세율 신청서 제출, 미국 배당 11%, 한미조세조약, korea withholding tax, korea treaty withholding rate, korea gross up calculator">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#f4f4ef">
+<link rel="canonical" href="https://rosybloomstudio.com/2027-planner-generator/treaty-wht-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RosyBloom Tools">
+<meta property="og:title" content="조세조약 원천징수 · Gross-up 계산기 — 13개국 제한세율 · 지방소득세 · 2026 제출의무">
+<meta property="og:description" content="배당·이자·사용료를 해외 법인에 지급할 때 조약 제한세율, 지방소득세 포함 여부(미국만 별도 +10%), 총 원천징수세액, 납부기한, 2026년 신설 제출의무까지 한 화면에. 무료.">
+<meta property="og:image" content="https://rosybloomstudio.com/2027-planner-generator/treaty-wht-calculator/treaty-wht-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://rosybloomstudio.com/2027-planner-generator/treaty-wht-calculator/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="조세조약 원천징수 · Gross-up 계산기 — 13개국 제한세율">
+<meta name="twitter:description" content="조약 제한세율·지방소득세 포함 여부(미국만 별도)·총 원천징수세액·납부기한·2026 제출의무를 한 화면에.">
+<meta name="twitter:image" content="https://rosybloomstudio.com/2027-planner-generator/treaty-wht-calculator/treaty-wht-preview.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6b57'/%3E%3Cpath d='M8 23V9h7.5a4.2 4.2 0 0 1 0 8.4H8' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round'/%3E%3Cpath d='M19 13.5l2.5 3 4-5' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "조세조약 원천징수·Gross-up 계산기 (Korea Treaty WHT & Gross-Up Calculator)",
+  "url": "https://rosybloomstudio.com/2027-planner-generator/treaty-wht-calculator/",
+  "description": "한국 법인이 외국 법인에 배당·이자·사용료를 지급할 때 적용되는 조세조약 제한세율(13개국 무료 + 16개국 상세), 지방소득세 포함 여부(미국만 별도 +10%), 총 원천징수세액, 납부기한(다음 달 10일)과 2026-01-01 시행 법인세법 §98의6④ 제출의무(다음 해 2월 말일)를 계산하는 무료 웹 도구. Gross-up 역산·지방세 분해·다국가 비교·4쪽 리포트는 Treaty WHT Pro(US$29).",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "Korean withholding tax and treaty rate calculator",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "inLanguage": [
+    "ko",
+    "en"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "featureList": [
+    "13개국 무료 조세조약 제한세율(배당·이자·사용료)과 요건별 세부 세율",
+    "지방소득세 포함/별도(미국 +10% → 10%→11%, 15%→16.5%) 반영",
+    "총 원천징수세액·실지급액·납부기한(지급일이 속하는 달의 다음 달 10일) 계산",
+    "서류 미제출 시 국내법 세율(22%·15.4%) 비교와 절감액",
+    "2026-01-01 신설 제한세율 적용신청서·실질귀속자 증빙 세무서 제출의무(다음 해 2월 말일)와 체크리스트",
+    "Pro: 세후 순액 약정 Gross-up 역산 상세표·민감도, 지방소득세 분해와 근거 조문, 룩셈부르크·스위스·대만 + 전체 조약국 비교표, 4쪽 근거 PDF 리포트 인쇄"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "RosyBloom Studio",
+    "url": "https://rosybloomstudio.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "조세조약 제한세율을 적용받으려면 무엇을 해야 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "지급 전에 실질귀속자인 외국 법인이 「제한세율 적용신청서」와 실질귀속자 증빙(거주자증명서 등)을 한국 지급자에게 제출해야 합니다(법인세법 §98의6①). 서류가 없거나 실질귀속자를 파악할 수 없으면 국내법 세율(배당·사용료·일반이자 22%, 국가·지자체·내국법인 발행 채권 이자 15.4%)로 원천징수합니다(§98의6③). 신청서는 낸 날부터 3년 유효하고 내용이 바뀌면 다시 내야 합니다(시행령 §138의7⑥)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2026년부터 새로 생긴 제출 의무는 무엇이고 언제까지인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "원천징수의무자(한국 지급 법인)가 외국 법인·국외투자기구에서 받은 신청서등과 국외투자기구 신고서를 지급일이 속하는 연도의 다음 연도 2월 말일까지 납세지 관할 세무서장에게 제출해야 합니다(법인세법 §98의6④, 2026-01-01 시행). 예: 2026년 12월 지급분은 2027년 2월 말일까지. 2026-01-01 이후 제한세율 적용을 신청한 경우부터 적용됩니다(부칙 제13조). 휴업·폐업 시에는 휴업일·폐업일이 속하는 달의 다음다음 달 말일입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "시행일이 2026년 1월 1일인가요, 7월 1일인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2026년 1월 1일입니다. 법률 제21217호 부칙 제1조는 원칙적으로 2026-01-01 시행, 다만 제90조 개정규정만 2026-07-01 시행으로 정합니다. 제98조의6④은 2026-01-01 시행이고, 국세청 「2026년 개정세법 해설」도 적용시기를 '2026.1.1. 이후 제한세율 적용 신청분부터'로 적습니다. 7월 1일로 적은 글은 법인세법 전체의 시행일을 옮긴 것입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "지방소득세는 제한세율에 포함되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "주요 13개국 중 12개국은 포함됩니다. 조약의 대상조세 조항에 지방소득세(구 주민세)가 들어 있으면 제한세율 자체가 법인세와 지방소득세를 합친 상한입니다(예: 국세청 서면-2020-국제세원-2515는 한·중 배당 5%를 '지방소득세 포함'으로 회신). 미국만 예외로, 한·미 조약 제1조 대상조세는 소득세·법인세뿐이라 지방소득세를 별도로 징수합니다(서이46017-11633). 그래서 미국 배당 10%의 실제 부담은 11%, 이자 12%는 13.2%, 사용료 15%는 16.5%가 됩니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "미국 배당 10% 세율은 아무 미국 법인에나 적용되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. ① 지급 법인의 의결권 주식 10% 이상을 해당 과세연도 중 지급일 전까지와 직전 과세연도 내내 보유하고, ② 지급 법인의 직전 연도 총소득 중 이자·배당이 25% 이하여야 합니다(한·미 조약 제12조②(b)). 요건을 못 갖추면 15%(실효 16.5%)입니다. 투자회사·지주회사 제한 규정(제17조)도 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "배당 1억 원을 일본 모회사에 보내면 세금은 얼마인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "회계기간 종료 직전 6개월 동안 의결권 주식 25% 이상을 보유한 법인이면 제한세율 5%(지방소득세 포함)입니다. 1억 원 기준 원천징수세액 500만 원(법인세 약 4,545,455원 + 지방소득세 약 454,545원), 실지급액 9,500만 원입니다. 요건을 못 갖추면 15%입니다. 신청서를 받지 못했다면 22%(2,200만 원)로 원천징수합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "세후 순액으로 약정하면 어떻게 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "과세표준(총액) = 순액 ÷ (1 − 적용세율)로 역산합니다. 예: 순액 1억 원, 적용세율 15% → 과세표준 117,647,059원, 원천징수세액 17,647,059원. 미국(지방소득세 별도)이면 적용세율을 먼저 ×1.1로 계산합니다(예: 15% → 16.5%). 역산 상세표와 민감도는 계산기 안의 Treaty WHT Pro에서 볼 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "서류를 못 받았거나 지급 후에 받았다면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "먼저 국내법 세율로 원천징수하고, 실질귀속자 또는 원천징수의무자가 세액이 원천징수된 날이 속하는 달의 다음 달 11일부터 5년 이내에 경정청구를 할 수 있습니다(법인세법 §98의6⑤). 세무서는 6개월 안에 결과를 알려야 합니다(§98의6⑥). 지방소득세는 별도 절차로 환급받습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "조세조약 제한세율은 언제나 국내법 세율보다 낮은가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아닙니다. 제한세율은 상한이므로 국내법 세율이 더 낮으면 낮은 쪽을 적용합니다. 예: 국가·지자체·내국법인 발행 채권 이자는 국내법 15.4%(14%+1.4%)라서 조약 상한이 15%인 국가(호주 등)와는 15%가 적용됩니다. 이 계산기는 자동으로 낮은 쪽을 적용해 표시합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "이 계산기를 실제 신고에 그대로 쓸 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "실무 검토용 참고 도구이며 세무 자문이 아닙니다. 조약 원문(의정서 포함), 최신 개정, 개별 사실관계(실질귀속자, 수익적 소유자, 특수관계, 사용료 정의, 고정사업장 등)에 따라 달라질 수 있으므로 실제 신고·지급 전 담당 세무사와 원문을 확인하세요."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "RosyBloom Tools",
+      "item": "https://rosybloomstudio.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "조세조약 원천징수·Gross-up 계산기",
+      "item": "https://rosybloomstudio.com/2027-planner-generator/treaty-wht-calculator/"
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#1f221e;
+    --muted:#79807a;
+    --accent:#2f6b57;
+    --accent-soft:#8fb3a4;
+    --amber:#a8792a;
+    --danger:#9c4a34;
+    --line:#d7dbd3;
+    --hair:#e6e8e1;
+    --fill:#f7f8f4;
+    --paper:#fff;
+    --bg:#f4f4ef;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Times New Roman",serif;
+    --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+  a{color:inherit}
+  .wrap{width:min(1200px,100% - 36px);margin:0 auto}
+  .num{font-variant-numeric:tabular-nums}
+  [hidden]{display:none !important}
+
+  /* header */
+  .site-head{border-bottom:1px solid var(--hair);background:rgba(244,244,239,.94);backdrop-filter:blur(6px);position:sticky;top:0;z-index:30}
+  .site-head .wrap{display:flex;align-items:center;gap:14px;min-height:60px;flex-wrap:wrap}
+  .brand{font-family:var(--serif);font-size:18.5px;letter-spacing:.01em;text-decoration:none;display:flex;align-items:baseline;gap:8px}
+  .brand small{font-family:var(--sans);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .head-right{margin-left:auto;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .head-link{font-size:12.5px;color:var(--muted);text-decoration:none;padding:6px 2px}
+  .head-link:hover{color:var(--ink)}
+  .lang-switch{font-size:11.5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 11px;text-decoration:none;color:#5d635a;white-space:nowrap;cursor:pointer}
+  .lang-switch:hover{border-color:var(--accent);color:var(--accent)}
+  .lang-btns{display:inline-flex;border:1px solid var(--line);background:#fff;border-radius:999px;overflow:hidden}
+  .lang-btns button{font:inherit;font-size:11.5px;padding:5px 10px;border:0;background:transparent;color:#5d635a;cursor:pointer}
+  .lang-btns button[aria-pressed="true"]{background:var(--accent);color:#fff}
+  .pro-badge{font-size:11px;border:1px solid #cfe3d6;background:#eef5f0;color:var(--accent);border-radius:999px;padding:4px 10px;white-space:nowrap}
+  .btn{font:inherit;font-size:14px;cursor:pointer;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:#fff;padding:10px 20px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.18s ease}
+  .btn:hover{background:#111;border-color:#111}
+  .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn.ghost:hover{background:#fff;border-color:var(--muted)}
+  .btn.accent{background:var(--accent);border-color:var(--accent)}
+  .btn.accent:hover{filter:brightness(.94)}
+  .btn.small{font-size:12.5px;padding:7px 14px}
+  .btn[disabled]{opacity:.55;cursor:not-allowed}
+
+  /* hero */
+  .hero{padding:40px 0 18px;max-width:920px}
+  .eyebrow{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--muted);margin:0 0 13px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+  .eyebrow::after{content:"";height:1px;width:42px;background:var(--line)}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4.2vw,44px);line-height:1.12;letter-spacing:-.015em;margin:0 0 14px}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{font-size:16.5px;color:#4c5049;margin:0;max-width:760px}
+  .hero-tags{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0;padding:0;list-style:none}
+  .hero-tags li{font-size:11.5px;color:var(--accent);background:#eaf1ec;border:1px solid #d5e3da;border-radius:999px;padding:4px 11px}
+  .jump{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 0}
+  .jump a{font-size:12.5px;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px}
+  .jump a:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* ads */
+  .ad-slot{display:none;margin:24px 0;text-align:center}
+  .ad-slot[data-show="1"]{display:block;border:1px dashed var(--line);border-radius:12px;background:#fafaf6;padding:16px;min-height:96px}
+  .ad-slot[data-show="1"]::before{content:attr(data-label);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#b3b7ac}
+
+  /* section */
+  section.block{padding:26px 0 6px;scroll-margin-top:74px}
+  .sec-head{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin:0 0 16px}
+  .sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(21px,2.4vw,27px);margin:0;letter-spacing:-.01em}
+  .sec-head p{margin:0;font-size:13.5px;color:var(--muted);max-width:660px}
+  .sec-num{font-size:10.5px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
+
+  /* tool layout */
+  .tool{display:grid;grid-template-columns:372px minmax(0,1fr);gap:22px;align-items:start}
+  .controls{position:sticky;top:74px;background:#fff;border:1px solid var(--hair);border-radius:16px;padding:18px;max-height:calc(100vh - 96px);overflow:auto}
+  .controls h3{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:500;display:flex;align-items:center;gap:8px}
+  .controls h3::after{content:"";flex:1;height:1px;background:var(--hair)}
+  .grp{margin:0 0 16px}
+  .field{margin-bottom:12px}
+  .field:last-child{margin-bottom:0}
+  .field > label,.field-label{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+  select,input[type=text],input[type=number],input[type=date],input[type=email],textarea{width:100%;font:inherit;font-size:14px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 10px}
+  select{cursor:pointer}
+  input:focus,select:focus,textarea:focus,button:focus-visible{outline:2px solid var(--accent-soft);outline-offset:1px}
+  .hint{font-size:11px;color:#9aa096;margin:5px 0 0;line-height:1.45}
+  .money-field{display:flex;align-items:stretch;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#fff}
+  .money-field .sym{padding:9px 0 9px 10px;font-size:12.5px;color:var(--muted);flex:0 0 auto;display:flex;align-items:center;white-space:nowrap}
+  .money-field input{border:0;border-radius:0;padding:9px 10px 9px 6px;font-size:14.5px;font-variant-numeric:tabular-nums;min-width:0}
+  .money-field:focus-within{outline:2px solid var(--accent-soft);outline-offset:-1px}
+  input[type=number]{-moz-appearance:textfield;appearance:textfield}
+  input[type=number]::-webkit-outer-spin-button,input[type=number]::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .check{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;line-height:1.45;color:#3d403b;cursor:pointer}
+  .check input{margin:3px 0 0;flex:0 0 auto;width:15px;height:15px;accent-color:var(--accent)}
+  .controls-foot{display:flex;gap:7px;margin-top:14px;flex-wrap:wrap}
+  .controls-foot .btn{flex:1 1 0;min-width:0;padding:8px 6px;font-size:12px;white-space:nowrap}
+  .rate-note{font-size:11.5px;color:var(--accent);background:#f2f7f3;border:1px solid #d7e5db;border-radius:8px;padding:7px 9px;line-height:1.45;margin:6px 0 0}
+  .rate-note.warn{color:var(--amber);background:#fdf6ea;border-color:#f0e2c4}
+  .rate-note.off{color:#8d9389;background:#fafaf5;border-color:var(--hair)}
+
+  /* segmented */
+  .seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .seg.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .seg button{font:inherit;font-size:12.5px;padding:8px 6px;border:1px solid var(--line);background:#fff;border-radius:9px;color:#4c5049;cursor:pointer;line-height:1.25}
+  .seg button[aria-pressed="true"]{border-color:var(--accent);background:#eef5f0;color:var(--accent);font-weight:600}
+  .seg button .pro-tag{display:inline-block;font-size:9px;letter-spacing:.08em;background:#fdf6ea;border:1px solid #f0e2c4;color:var(--amber);border-radius:999px;padding:0 5px;margin-left:3px;vertical-align:1px}
+
+  /* results */
+  .results{min-width:0;display:flex;flex-direction:column;gap:16px}
+  .panel{background:#fff;border:1px solid var(--hair);border-radius:16px;padding:20px}
+  .panel h3{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 14px;font-weight:500}
+  .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .kpis.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .kpi{background:var(--fill);border:1px solid var(--hair);border-radius:13px;padding:14px 15px;min-width:0}
+  .kpi .k{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:6px}
+  .kpi .v{font-family:var(--serif);font-size:clamp(19px,2.4vw,26px);line-height:1.1;display:flex;align-items:baseline;gap:3px;letter-spacing:-.01em;flex-wrap:wrap}
+  .kpi .v small{font-family:var(--sans);font-size:11.5px;color:var(--muted)}
+  .kpi .sub{font-size:11px;color:#8d9389;margin-top:5px;line-height:1.4}
+  .kpi.hero-kpi{background:#f2f7f3;border-color:#d7e5db}
+  .kpi.hero-kpi .v{color:var(--accent)}
+  .kpi.warn{background:#fdf6ea;border-color:#f0e2c4}
+  .kpi.warn .v{color:var(--amber)}
+
+  table.tbl{width:100%;border-collapse:collapse;font-size:13px}
+  table.tbl th,table.tbl td{padding:8px 9px;border-bottom:1px solid var(--hair);text-align:right;white-space:nowrap}
+  table.tbl th{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;border-bottom-color:var(--line)}
+  table.tbl th:first-child,table.tbl td:first-child{text-align:left;white-space:normal}
+  table.tbl tbody tr:last-child td{border-bottom:0}
+  table.tbl td.num{font-variant-numeric:tabular-nums}
+  table.tbl.tight th,table.tbl.tight td{padding:8px 6px;font-size:12.5px}
+  table.tbl.tight th{font-size:9.5px;letter-spacing:.04em}
+  table.tbl tr.total td{font-weight:600;border-top:1px solid var(--line)}
+  table.tbl tr.cur td{background:#f2f7f3;color:var(--accent);font-weight:600}
+  table.tbl td .muted{font-weight:400;color:var(--muted);font-size:11.5px}
+  table.tbl td.l,table.tbl th.l{text-align:left;white-space:normal}
+  .scroll-x{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .scroll-x table{min-width:560px}
+  .muted{color:var(--muted)}
+  .neg{color:var(--danger)}
+  .pos{color:var(--accent)}
+  .callout{font-size:12.5px;color:#55605a;background:#f2f7f3;border:1px solid #d7e5db;border-left:3px solid var(--accent);border-radius:8px;padding:10px 12px;line-height:1.55;margin:14px 0 0}
+  .callout b{color:var(--ink)}
+  .callout.warn{color:#6b5a35;background:#fdf6ea;border-color:#f0e2c4;border-left-color:var(--amber)}
+  .callout.off{color:#6b7168;background:#fafaf5;border-color:var(--hair);border-left-color:var(--accent-soft)}
+  .export-row{display:flex;gap:8px;flex-wrap:wrap}
+
+  /* lock / gate */
+  .lock-wrap{position:relative;border-radius:12px;overflow:hidden}
+  .lock-blur{filter:blur(5px);-webkit-filter:blur(5px);pointer-events:none;user-select:none;opacity:.72}
+  .lock-veil{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:16px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.86));border:1px dashed #cfd6cc;border-radius:12px}
+  .lock-veil .lk-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);font-weight:600}
+  .lock-veil .lk-title{font-family:var(--serif);font-size:16px;color:var(--ink);line-height:1.3}
+  .lock-veil .lk-row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+  .pro-panel{border:1px solid #e4d7b4;background:linear-gradient(180deg,#fbf7ea,#fff);border-radius:16px;padding:20px}
+  .pro-panel h3{color:#8a6a2f}
+  .pro-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#8a6a2f;font-weight:600;display:block;margin-bottom:6px}
+  .pro-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;margin-bottom:10px}
+  .pro-head h4{font-family:var(--serif);font-weight:400;font-size:18px;margin:0 0 4px;line-height:1.3}
+  .pro-head p{margin:0;font-size:12.5px;color:#6b5a35;line-height:1.55}
+  .pro-unlocked{border-color:#cfe3d6;background:linear-gradient(180deg,#f2f8f4,#fff)}
+  .pro-unlocked .pro-kicker{color:var(--accent)}
+  .pro-unlocked h3{color:var(--accent)}
+  .pro-unlocked .pro-head p{color:#55605a}
+  .pro-table-box{margin-top:12px}
+  .pro-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:18px;align-items:start;background:linear-gradient(180deg,#f2f8f4,#fff);border:1px solid #cfe3d6;border-left:4px solid var(--accent);border-radius:16px;padding:20px 22px;margin:0}
+  .pro-cta-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:6px;font-weight:600}
+  .pro-cta h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.35;margin:0 0 8px}
+  .pro-cta p{font-size:13px;color:#4c5049;margin:0 0 10px;line-height:1.6}
+  .pro-cta-side{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .pro-cta-side .btn{width:100%;text-align:center}
+
+  /* guide */
+  .prose{max-width:860px;font-size:14.5px;color:#3d403b}
+  .prose h3{font-family:var(--serif);font-weight:400;font-size:19px;margin:22px 0 8px}
+  .prose p{margin:0 0 10px}
+  .prose ul,.prose ol{padding-left:18px;margin:6px 0 12px}
+  .prose li{margin:4px 0}
+  .prose a, .src-list a{color:var(--accent);text-decoration:none;border-bottom:1px dotted var(--accent)}
+  .prose a:hover{border-bottom-style:solid}
+  .formula{background:#fff;border:1px solid var(--hair);border-left:3px solid var(--accent);border-radius:10px;padding:12px 14px;font-size:13.5px;margin:10px 0 14px;line-height:1.7}
+  .formula code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;background:#f4f6f2;border:1px solid var(--hair);border-radius:5px;padding:1px 5px}
+  .faq{max-width:860px;margin-top:8px}
+  .faq details{background:#fff;border:1px solid var(--hair);border-radius:12px;padding:12px 16px;margin:0 0 8px}
+  .faq summary{cursor:pointer;font-size:14.5px;font-weight:600;list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{content:"+ ";color:var(--accent)}
+  .faq details[open] summary::before{content:"− "}
+  .faq p{margin:8px 0 0;font-size:13.5px;color:#4c5049;line-height:1.65}
+
+  /* footer */
+  .site-foot{border-top:1px solid var(--hair);margin-top:40px;padding:26px 0 40px;font-size:12.5px;color:var(--muted)}
+  .site-foot .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}
+  .site-foot a{color:#5d635a;text-decoration:none;border-bottom:1px solid var(--line)}
+  .site-foot .spacer{margin-left:auto;text-align:right}
+
+  /* rwl: demo + email lead capture */
+  .rwl-demo{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 0;padding:10px 14px;border:1px dashed #cfe3d6;border-radius:12px;background:#f6faf7;font-size:12.5px;color:#3f453e;line-height:1.5}
+  .rwl-demo b{color:var(--accent)}
+  .rwl-lead{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px;align-items:center;background:#fff;border:1px solid #d7dbd3;border-left:4px solid var(--accent);border-radius:16px;padding:18px 22px;margin:14px 0 0}
+  .rwl-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;display:block;margin-bottom:6px}
+  .rwl-lead h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.3;margin:0 0 6px}
+  .rwl-lead h3 em{font-style:normal;color:var(--accent)}
+  .rwl-lead p{font-size:12.5px;color:var(--muted);line-height:1.55;margin:0}
+  .rwl-form{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .rwl-row{display:flex;gap:8px}
+  .rwl-row input[type=email]{flex:1 1 auto;min-width:0;font:inherit;font-size:14px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+  .rwl-row .btn{flex:0 0 auto;white-space:nowrap}
+  .rwl-msg{font-size:12px;line-height:1.5;min-height:1.1em;margin:0;color:var(--muted)}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .rwl-msg.ok{color:var(--accent);font-weight:600}
+  .rwl-msg.err{color:#a23b2a}
+  .rwl-priv{font-size:10.5px;color:var(--muted);line-height:1.45;margin:0}
+  .rwl-upsell{margin:8px 0 0 !important;font-size:12px;color:var(--muted);line-height:1.5}
+  .rwl-upsell a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--accent)}
+
+  /* done-for-you (DFY) setup band */
+  .dfy-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:18px;align-items:center;background:#fbf7ea;border:1px solid #e4d7b4;border-left:4px solid #8a6a2f;border-radius:16px;padding:18px 22px;margin:14px 0 0}
+  .dfy-kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#8a6a2f;display:block;margin-bottom:6px;font-weight:600}
+  .dfy-cta h3{font-family:var(--serif);font-weight:400;font-size:20px;line-height:1.3;margin:0 0 6px}
+  .dfy-cta h3 em{font-style:normal;color:#8a6a2f}
+  .dfy-cta p{margin:0;font-size:12.5px;color:#5b4a26;line-height:1.55}
+  .dfy-side{display:flex;flex-direction:column;gap:8px;min-width:0}
+  .dfy-side .btn{width:100%;text-align:center}
+
+  .badge{display:inline-block;font-size:10.5px;font-weight:600;letter-spacing:.04em;padding:2px 8px;border-radius:999px;border:1px solid #cfe3d6;background:#eef5f0;color:var(--accent);white-space:nowrap}
+  .badge.warn{background:#fdf6ea;border-color:#f0e2c4;color:var(--amber)}
+  .badge.off{background:#f4f4ef;border-color:var(--line);color:var(--muted)}
+  .src-list{max-width:860px;font-size:12.5px;color:#4c5049;line-height:1.7;padding-left:18px;margin:0}
+  .src-list li{margin:0 0 4px}
+  .qs{font-size:12px;color:var(--muted);margin:8px 0 0}
+  .disc{font-size:11.5px;color:#7a5a22;background:#fdf8ec;border:1px solid #efe2c4;border-radius:9px;padding:9px 12px;line-height:1.55;margin:14px 0 0}
+
+  /* license modal */
+  .modal{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(24,28,25,.45)}
+  .modal-card{background:#fff;border:1px solid var(--hair);border-radius:16px;padding:22px;max-width:480px;width:100%;box-shadow:0 18px 50px rgba(0,0,0,.18);max-height:92vh;overflow:auto}
+  .modal-card h3{font-family:var(--serif);font-weight:400;font-size:21px;margin:0 0 6px}
+  .modal-card p{font-size:12.5px;color:#5d635a;line-height:1.55;margin:0 0 10px}
+  .modal-card .lic-row{display:flex;gap:8px}
+  .modal-card .lic-row input{flex:1 1 auto;min-width:0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}
+  .lic-status{display:none;font-size:12px;border-radius:8px;padding:8px 10px;margin-top:8px;line-height:1.5}
+  .lic-status.show{display:block}
+  .lic-status.ok{background:#eef5f0;border:1px solid #cfe3d6;color:var(--accent)}
+  .lic-status.err{background:#fbefe9;border:1px solid #edc9bb;color:#a23b2a}
+  .lic-status.info{background:#f4f6f2;border:1px solid var(--hair);color:#55605a}
+
+  /* matrix filter */
+  .matrix-filter{display:flex;gap:8px;align-items:center;margin:0 0 10px;flex-wrap:wrap}
+  .matrix-filter input{flex:1 1 200px;max-width:320px}
+
+  /* print report (hidden on screen) */
+  #printReport{display:none}
+
+  @media (max-width:1000px){
+    .tool{grid-template-columns:1fr}
+    .controls{position:static;max-height:none}
+    .kpis{grid-template-columns:1fr 1fr}
+    .kpi.hero-kpi{grid-column:1 / -1}
+    .pro-cta,.pro-head{grid-template-columns:1fr}
+    .dfy-cta,.rwl-lead{grid-template-columns:1fr}
+  }
+  @media (max-width:600px){
+    .wrap{width:min(1200px,100% - 24px)}
+    .hero{padding:26px 0 8px}
+    .kpis,.kpis.two{grid-template-columns:1fr}
+    .kpi.hero-kpi{grid-column:auto}
+    .panel{padding:16px}
+    .controls{padding:15px}
+    .head-link.hide-sm{display:none}
+    .site-foot .spacer{margin-left:0;text-align:left}
+    .rwl-row{flex-direction:column}
+    .rwl-row .btn{width:100%}
+    .dfy-cta,.rwl-lead{padding:16px}
+  }
+  @media print{
+    body{background:#fff}
+    body > *:not(#printReport){display:none !important}
+    #printReport{display:block !important;font-family:var(--sans);color:#1f221e;font-size:10.5pt;line-height:1.5}
+    #printReport .pr-page{page-break-after:always;break-after:page;padding:0 0 8mm}
+    #printReport .pr-page:last-child{page-break-after:auto;break-after:auto}
+    #printReport h1{font-size:20pt;margin:0 0 4mm}
+    #printReport h2{font-family:var(--serif);font-size:14pt;font-weight:400;border-bottom:1.5pt solid #2f6b57;padding-bottom:1.5mm;margin:6mm 0 3mm}
+    #printReport h3{font-size:11pt;margin:4mm 0 1.5mm}
+    #printReport table{width:100%;border-collapse:collapse;font-size:9pt}
+    #printReport th,#printReport td{border:0.5pt solid #c9cec6;padding:1.8mm 2mm;text-align:left;vertical-align:top}
+    #printReport th{background:#f2f5f1}
+    #printReport .pr-muted{color:#6b7168}
+    #printReport .pr-disc{font-size:8pt;color:#7a5a22;border:0.5pt solid #d8c79a;background:#fdf8ec;padding:2mm 3mm;margin-top:3mm}
+    #printReport .pr-kpi{display:inline-block;width:31%;border:0.5pt solid #c9cec6;border-radius:2mm;padding:2mm 3mm;margin:0 1% 2mm 0;vertical-align:top}
+    #printReport .pr-kpi b{display:block;font-size:13pt;color:#2f6b57}
+    #printReport .pr-foot{font-size:8pt;color:#6b7168;border-top:0.5pt solid #c9cec6;padding-top:1.5mm;margin-top:4mm;display:flex;justify-content:space-between}
+    #printReport ol{padding-left:5mm;margin:2mm 0}
+    #printReport li{margin:0.8mm 0}
+  }
+
+</style>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="../">RosyBloom<span aria-hidden="true">·</span>Tools<small>tax &amp; trade calculators</small></a>
+    <nav class="head-right">
+      <a class="head-link hide-sm" href="#calc" data-i18n="nav.calc">계산기</a>
+      <a class="head-link hide-sm" href="#guide" data-i18n="nav.guide">2026 제출의무</a>
+      <a class="head-link hide-sm" href="#rates" data-i18n="nav.rates">조약 세율표</a>
+      <a class="head-link hide-sm" href="#grossup" data-i18n="nav.grossup">Gross-up</a>
+      <a class="head-link hide-sm" href="#faq" data-i18n="nav.faq">FAQ</a>
+      <span class="pro-badge" id="proBadge" hidden>Pro ✓</span>
+      <span class="lang-btns" role="group" aria-label="Language">
+        <button type="button" id="langKo" data-lang="ko" aria-pressed="true">한국어</button>
+        <button type="button" id="langEn" data-lang="en" aria-pressed="false">EN</button>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <p class="eyebrow" data-i18n="hero.eyebrow">Korea treaty withholding · Gross-up · 2026 filing</p>
+    <h1 data-i18n-html="hero.h1">해외 본사에 배당·이자·사용료를 보낼 때,<br><em>조약 제한세율</em>과 실제 원천징수액을.</h1>
+    <p class="lede" data-i18n-html="hero.lede">한국 법인이 외국 법인에 배당·이자·사용료를 지급할 때 적용되는 <b>조세조약 제한세율</b>, 지방소득세 포함 여부(미국만 별도 +10%), 총 원천징수세액, 납부기한(다음 달 10일)과 2026년 신설된 <b>신청서 세무서 제출의무</b>(다음 해 2월 말일)를 한 화면에서 계산합니다. 무료 · 가입 없음.</p>
+    <ul class="hero-tags">
+      <li data-i18n="tag.1">무료 · 가입 없음</li>
+      <li data-i18n="tag.2">브라우저에서만 계산</li>
+      <li data-i18n="tag.3">13개국 무료 + 16개국 상세 · 전체 조약국 표</li>
+      <li data-i18n="tag.4">2026-01-01 시행 제출의무 반영</li>
+      <li data-i18n="tag.5">검토용 참고 도구 — 세무 자문 아님</li>
+    </ul>
+    <div class="jump">
+      <a href="#calc" data-i18n="jump.1">① 세율·세액 계산</a>
+      <a href="#guide" data-i18n="jump.2">② 2026 제출의무·절차</a>
+      <a href="#rates" data-i18n="jump.3">③ 13개국 세율표</a>
+      <a href="#grossup" data-i18n="jump.4">④ Gross-up 역산</a>
+      <a href="#faq" data-i18n="jump.5">⑤ FAQ</a>
+    </div>
+  </div>
+
+  <div class="rwl-demo">
+    <span data-i18n-html="demo.text">처음이신가요? <b>일본 모회사에 배당 1억 원</b>(의결권 25% 이상 보유) 예시로 채워 보세요 — 제한세율 5%(지방소득세 포함), 원천징수세액 500만 원이 나옵니다.</span>
+    <button class="btn accent small" type="button" id="demoBtn" data-i18n="demo.btn">예시로 채워보기 →</button>
+  </div>
+
+  <div class="ad-slot" id="adTop" data-label="AdSense · top" data-slot="top"></div>
+
+  <!-- ============ 1. CALCULATOR ============ -->
+  <section class="block" id="calc">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Step 01</span>
+        <h2 data-i18n="calc.h2">내 지급의 조약 제한세율 · 원천징수세액</h2>
+      </div>
+      <p data-i18n="calc.sub">값을 바꾸면 즉시 다시 계산합니다. 입력값은 이 브라우저에만 저장됩니다.</p>
+    </div>
+
+    <div class="tool">
+      <form class="controls" id="calcForm" autocomplete="off" onsubmit="return false">
+
+        <div class="grp">
+          <h3 data-i18n="grp.1">① 어디에 · 무엇을 지급하나요</h3>
+          <div class="field">
+            <label for="country" data-i18n="f.country">받는 법인의 거주지국</label>
+            <select id="country"><option value="US">미국 (United States)</option>
+              <option value="JP">일본 (Japan)</option>
+              <option value="CN">중국 (China)</option>
+              <option value="VN">베트남 (Vietnam)</option>
+              <option value="SG">싱가포르 (Singapore)</option>
+              <option value="HK">홍콩 (Hong Kong)</option>
+              <option value="GB">영국 (United Kingdom)</option>
+              <option value="DE">독일 (Germany)</option>
+              <option value="FR">프랑스 (France)</option>
+              <option value="NL">네덜란드 (Netherlands)</option>
+              <option value="CA">캐나다 (Canada)</option>
+              <option value="AU">호주 (Australia)</option>
+              <option value="IN">인도 (India)</option>
+              <option value="LU">룩셈부르크 (Luxembourg) · Pro</option>
+              <option value="CH">스위스 (Switzerland) · Pro</option>
+              <option value="TW">대만 (Taiwan) · Pro</option></select>
+            <p class="hint" data-i18n="h.country">미국·중국·일본·베트남·싱가포르·홍콩·영국·독일·프랑스·네덜란드·캐나다·호주·인도는 무료. 룩셈부르크·스위스·대만은 Pro에 포함됩니다.</p>
+          </div>
+
+          <div class="field">
+            <span class="field-label" data-i18n="f.income">소득 종류</span>
+            <div class="seg" role="group" aria-label="Income type">
+              <button type="button" data-income="div" aria-pressed="true" data-i18n="inc.div">배당</button>
+              <button type="button" data-income="int" aria-pressed="false" data-i18n="inc.int">이자</button>
+              <button type="button" data-income="roy" aria-pressed="false" data-i18n="inc.roy">사용료</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="opt" data-i18n="f.opt">세부 유형 · 요건</label>
+            <select id="opt"></select>
+            <p class="rate-note off" id="optNote"></p>
+          </div>
+
+          <div class="field" id="intKindWrap" hidden>
+            <label for="intKind" data-i18n="f.intkind">국내법 기준 이자 구분 (서류 미비 시 세율)</label>
+            <select id="intKind">
+              <option value="gen" data-i18n="intk.gen">그 밖의 이자 — 법인세 20% + 지방소득세 2% = 22%</option>
+              <option value="bond" data-i18n="intk.bond">국가·지자체·내국법인 발행 채권 이자 — 14% + 1.4% = 15.4%</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grp">
+          <h3 data-i18n="grp.2">② 금액 · 지급일 · 약정</h3>
+          <div class="field">
+            <label for="amount" data-i18n="f.amount">지급액 (원)</label>
+            <div class="money-field"><span class="sym">₩</span><input id="amount" type="number" inputmode="decimal" step="1" min="0" value="100000000"></div>
+            <p class="hint" id="amountHint" data-i18n="h.amount">기본은 지급총액(gross) 기준입니다. 세후 순액 약정(Gross-up)은 Pro 기능입니다.</p>
+          </div>
+          <div class="pair">
+            <div class="field">
+              <label for="payDate" data-i18n="f.paydate">지급일</label>
+              <input id="payDate" type="date" value="2026-12-31">
+            </div>
+            <div class="field">
+              <label for="fx" data-i18n="f.fx">참고 환율 (1 USD = ? 원)</label>
+              <div class="money-field"><span class="sym">₩</span><input id="fx" type="number" inputmode="decimal" step="1" min="1" value="1450"></div>
+            </div>
+          </div>
+          <div class="field">
+            <label class="check"><input type="checkbox" id="docs" checked><span data-i18n="f.docs">지급 전에 제한세율 적용신청서와 실질귀속자 증빙을 받았다</span></label>
+          </div>
+          <div class="field">
+            <span class="field-label" data-i18n="f.agree">약정 형태</span>
+            <div class="seg two" role="group" aria-label="Agreement type">
+              <button type="button" data-agree="gross" aria-pressed="true" data-i18n="ag.gross">지급총액 기준</button>
+              <button type="button" data-agree="net" aria-pressed="false"><span data-i18n="ag.net">세후 순액 약정 (Gross-up)</span><span class="pro-tag">PRO</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls-foot">
+          <button class="btn accent small" type="button" id="demoBtn2" data-i18n="btn.demo">예시</button>
+          <button class="btn small ghost" type="button" id="resetBtn" data-i18n="btn.reset">초기화</button>
+          <button class="btn small ghost" type="button" id="copyBtn" data-i18n="btn.copy">요약 복사</button>
+        </div>
+      </form>
+
+      <div class="results">
+        <p class="callout warn" id="flag" role="status" aria-live="polite" hidden></p>
+
+        <!-- Pro-only gate (pro country or net agreement without a licence) -->
+        <section class="pro-panel" id="proGate" hidden>
+          <span class="pro-kicker">Treaty WHT Pro</span>
+          <h4 id="proGateTitle" data-i18n="gate.title">이 결과는 Treaty WHT Pro 기능입니다</h4>
+          <p id="proGateBody" data-i18n="gate.body">룩셈부르크·스위스·대만 세율과 세후 순액 약정(Gross-up) 역산은 Pro에서 열립니다. 무료 13개국 · 총액 기준 결과는 그대로 볼 수 있습니다.</p>
+          <div class="pro-cta-side" style="margin-top:10px">
+            <a class="btn accent" href="https://rosybloom01.gumroad.com/l/treaty-wht-pro?utm_source=webtool&amp;utm_medium=gate&amp;utm_campaign=treaty-wht-calculator" target="_blank" rel="noopener" data-i18n="cta.buy">Treaty WHT Pro — US$29 평생 열기</a>
+            <button class="btn ghost small" type="button" data-open-lic data-i18n="cta.key">라이선스 키 입력</button>
+            <button class="btn ghost small" type="button" id="gateBack" data-i18n="gate.back">무료 조건으로 돌아가기</button>
+          </div>
+        </section>
+
+        <div id="resultMain">
+          <div class="panel">
+            <h3 data-i18n="res.h3">이 지급의 원천징수세액</h3>
+            <div class="kpis">
+              <div class="kpi hero-kpi">
+                <span class="k" data-i18n="res.k1">적용 세율 (총 부담)</span>
+                <div class="v"><span id="kRate">—</span></div>
+                <div class="sub" id="kRateSub"></div>
+              </div>
+              <div class="kpi">
+                <span class="k" data-i18n="res.k2">총 원천징수세액</span>
+                <div class="v"><span id="kTax">—</span><small id="kTaxCur">원</small></div>
+                <div class="sub" id="kTaxSub"></div>
+              </div>
+              <div class="kpi">
+                <span class="k" data-i18n="res.k3">실지급액 (세후)</span>
+                <div class="v"><span id="kNet">—</span><small data-i18n="unit.krw">원</small></div>
+                <div class="sub" id="kNetSub"></div>
+              </div>
+              <div class="kpi">
+                <span class="k" data-i18n="res.k4">납부기한</span>
+                <div class="v" style="font-size:clamp(15px,1.7vw,19px)"><span id="kDue">—</span></div>
+                <div class="sub" id="kDueSub"></div>
+              </div>
+            </div>
+
+            <p class="callout" id="rateBanner"></p>
+
+            <div class="scroll-x" style="margin-top:14px">
+              <table class="tbl tight" id="sumTbl">
+                <thead>
+                  <tr><th data-i18n="th.item">항목</th><th data-i18n="th.basis">세율 · 근거</th><th data-i18n="th.amt">금액 (원)</th></tr>
+                </thead>
+                <tbody id="sumBody"></tbody>
+              </table>
+            </div>
+            <p class="qs" id="sumNote"></p>
+            <p class="disc" data-i18n="disc.text">본 계산기는 실무 검토용 참고 도구이며, 세무 자문이 아닙니다. 실제 신고·지급 전 조문 원문과 담당 세무사 확인이 필요합니다.</p>
+          </div>
+
+          <div class="panel" id="docsPanel">
+            <h3 data-i18n="docs.h3">서류를 받지 못했거나 지급 후에 받았다면</h3>
+            <div class="scroll-x">
+              <table class="tbl tight">
+                <thead>
+                  <tr><th data-i18n="th.case">상황</th><th data-i18n="th.rate">세율</th><th data-i18n="th.tax">원천징수세액 (원)</th></tr>
+                </thead>
+                <tbody id="docsBody"></tbody>
+              </table>
+            </div>
+            <p class="qs" id="docsNote"></p>
+          </div>
+
+          <div class="panel" id="filingPanel">
+            <h3 data-i18n="filing.h3">납부기한 · 2026년 신설 제출의무</h3>
+            <div id="filingBody"></div>
+            <div class="lock-wrap" id="checkLock" style="margin-top:12px">
+              <div class="lock-blur" id="checkBlur"><ol class="steps" id="checkListPreview"></ol></div>
+              <div class="lock-veil" id="checkVeil">
+                <span class="lk-kicker">Treaty WHT Pro</span>
+                <span class="lk-title" data-i18n="lock.check">제출의무 체크리스트 10항목 · 근거 조문은 Pro에서 열립니다</span>
+                <span class="lk-row">
+                  <a class="btn accent small" href="https://rosybloom01.gumroad.com/l/treaty-wht-pro?utm_source=webtool&amp;utm_medium=lock&amp;utm_campaign=treaty-wht-calculator" target="_blank" rel="noopener" data-i18n="cta.buy">Treaty WHT Pro — US$29 평생 열기</a>
+                  <button class="btn ghost small" type="button" data-open-lic data-i18n="cta.key">라이선스 키 입력</button>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pro: gross-up -->
+          <section class="pro-panel" id="grossPanel">
+            <div class="pro-head">
+              <div>
+                <span class="pro-kicker" data-i18n="gross.kicker">Pro · Gross-up reverse calculation</span>
+                <h4 data-i18n="gross.h4">세후 순액 약정 — Gross-up 역산 상세표</h4>
+                <p data-i18n="gross.p">"세후 1억 원을 보내 달라"는 약정이면 과세표준을 ÷(1−세율)로 되돌려 법인세·지방소득세·검산까지 계산합니다.</p>
+              </div>
+            </div>
+            <div class="pro-table-box" id="grossBody"></div>
+          </section>
+
+          <!-- Pro: local tax split -->
+          <section class="pro-panel" id="splitPanel">
+            <div class="pro-head">
+              <div>
+                <span class="pro-kicker" data-i18n="split.kicker">Pro · Local income tax breakdown</span>
+                <h4 data-i18n="split.h4">지방소득세 포함/별도 분해와 근거</h4>
+                <p data-i18n="split.p">제한세율이 지방소득세까지 포함한 상한인지(12개국), 미국만 별도로 10%를 더 얹는지 — 법인세와 지방소득세로 나눈 금액과 조문 근거를 보여줍니다.</p>
+              </div>
+            </div>
+            <div class="pro-table-box" id="splitBody"></div>
+          </section>
+
+          <!-- Pro: multi-country comparison -->
+          <section class="pro-panel" id="comparePanel">
+            <div class="pro-head">
+              <div>
+                <span class="pro-kicker" data-i18n="cmp.kicker">Pro · Multi-country comparison</span>
+                <h4 data-i18n="cmp.h4">같은 지급액을 다른 조약국에 보내면 — 다국가 비교표</h4>
+                <p data-i18n="cmp.p">선택한 소득 종류·금액으로 16개국 상세 세율과 전체 조약국 요약표를 비교합니다(요건 충족 시 낮은 세율 기준).</p>
+              </div>
+            </div>
+            <div class="pro-table-box" id="compareBody"></div>
+          </section>
+
+          <div class="panel" id="printPanel">
+            <h3 data-i18n="print.h3">인쇄 · 리포트</h3>
+            <div class="export-row">
+              <button class="btn accent small" type="button" id="printBtn" data-i18n="print.btn">4쪽 근거 PDF 리포트 인쇄 (Pro)</button>
+              <button class="btn ghost small" type="button" id="copyBtn2" data-i18n="btn.copy">요약 복사</button>
+            </div>
+            <p class="qs" id="printNote" data-i18n="print.note">리포트는 ① 요약 ② 세율·지방세 분해 근거 ③ Gross-up 상세 ④ 2026 제출의무 체크리스트·조문 발췌 4쪽입니다. 인쇄 대화상자에서 "PDF로 저장"을 고르세요.</p>
+          </div>
+        </div>
+
+        <section class="rwl-lead" id="leadBox" aria-label="결과 메일로 받기">
+          <div>
+            <span class="rwl-kicker" data-i18n="lead.kicker">무료 · 가입 없음 · 결과는 화면에 그대로</span>
+            <h3 data-i18n-html="lead.h3">이 계산 결과와 <em>2026년 제출의무 요약</em>을 메일로 받아 두세요</h3>
+            <p data-i18n="lead.p">지금 조건(국가·소득 종류·제한세율·지방소득세 포함 여부·총 원천징수세액·납부기한·제출기한)을 정리해서 보내드립니다. 계산 결과는 가리지 않습니다 — 저장용 사본 한 통입니다.</p>
+          </div>
+          <form class="rwl-form" id="rwlForm" novalidate>
+            <div class="rwl-row">
+              <label for="rwlEmail" class="sr-only">Email</label>
+              <input id="rwlEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
+              <button class="btn accent" type="submit" id="rwlBtn" data-i18n="lead.btn">결과 메일로 받기</button>
+            </div>
+            <p class="rwl-msg" id="rwlMsg" role="status" aria-live="polite"></p>
+            <p class="rwl-priv" data-i18n="lead.priv">보내는 용도는 이 결과 한 통뿐입니다. 뉴스레터에 자동 등록되지 않습니다.</p>
+            <p class="rwl-upsell"><span data-i18n="lead.upsell">자주 쓰는 조건이면:</span> <a href="https://rosybloom01.gumroad.com/l/treaty-wht-pro?utm_source=webtool&amp;utm_medium=lead_box&amp;utm_campaign=treaty-wht-calculator" target="_blank" rel="noopener">Treaty WHT Pro — US$29</a></p>
+          </form>
+        </section>
+
+        <section class="pro-cta" id="resultCta" aria-label="Treaty WHT Pro">
+          <div>
+            <span class="pro-cta-kicker" data-i18n="cta.kicker">웹툴 안에서 바로 열립니다 · 엑셀 파일 없음</span>
+            <h3 data-i18n-html="cta.h3">이 계산기 그대로, <em>Gross-up 역산 · 지방세 분해 · 다국가 비교 · 4쪽 리포트</em>까지</h3>
+            <p data-i18n="cta.p">Treaty WHT Pro는 별도 파일이 아니라 이 웹툴의 잠금을 여는 라이선스입니다. 결제 후 받은 키를 이 화면에 한 번 입력하면 같은 브라우저에서 바로 열립니다: ① 세후 순액 약정 Gross-up 역산 상세표와 민감도 ② 법인세·지방소득세 분해와 근거 조문 ③ 룩셈부르크·스위스·대만 + 전체 조약국 비교표 ④ 제출의무 체크리스트 10항목 ⑤ 4쪽 근거 PDF 리포트 인쇄.</p>
+            <p class="muted" style="font-size:12px" data-i18n="cta.small">일회 결제 US$29 · 평생 사용 · 같은 기기에서 재입력 가능 · 30% 제휴</p>
+          </div>
+          <div class="pro-cta-side">
+            <a class="btn accent" href="https://rosybloom01.gumroad.com/l/treaty-wht-pro?utm_source=webtool&amp;utm_medium=result_cta&amp;utm_campaign=treaty-wht-calculator" target="_blank" rel="noopener" data-i18n="cta.buy">Treaty WHT Pro — US$29 평생 열기</a>
+            <button class="btn ghost small" type="button" data-open-lic data-i18n="cta.key">라이선스 키 입력</button>
+            <a class="btn ghost small" href="https://rosybloomstudio.com/services/custom-setup/?utm_source=webtool&amp;utm_medium=result_cta&amp;utm_campaign=treaty-wht-calculator&amp;lang=ko" data-i18n="cta.dfy">맞춤 세팅 문의 — $100부터</a>
+          </div>
+        </section>
+
+        <section class="dfy-cta" id="dfyCta" aria-label="맞춤 세팅 대행">
+          <div class="dfy-main">
+            <span class="dfy-kicker" data-i18n="dfy.kicker">대행 세팅 · Done-for-you · 크몽 / Gumroad</span>
+            <h3 data-i18n-html="dfy.h3">이 계산을 <em>내 지급 스케줄·내 조약국 조건</em>으로 대신 세팅해 드립니다 — <em>$100부터 · 72시간</em></h3>
+            <p data-i18n="dfy.p">조약국별 월간 원천징수 시트(세율·지방세 포함 여부·납부일·2월 말 제출 체크·경정청구 5년), 신청서 접수·보관 대장, 2026년 제출의무 체크리스트를 고객님 Google Sheets에 제작합니다. 세무 판단은 담당 세무사 확인을 전제로 합니다.</p>
+          </div>
+          <div class="dfy-side">
+            <a class="btn accent" href="https://rosybloomstudio.com/services/custom-setup/?utm_source=webtool&amp;utm_medium=dfy&amp;utm_campaign=treaty-wht-calculator&amp;lang=ko" data-i18n="dfy.btn1">맞춤 세팅 보기 →</a>
+            <a class="btn ghost small" href="https://kmong.com/gig/922913" target="_blank" rel="noopener" data-i18n="dfy.btn2">크몽에서 자동화 외주 — 250,000원~</a>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="ad-slot" id="adMid" data-label="AdSense · mid" data-slot="mid"></div>
+  </section>
+
+  <!-- ============ 2. GUIDE ============ -->
+  <section class="block" id="guide">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Step 02</span>
+        <h2 data-i18n="guide.h2">2026년 신설 — 제한세율 적용신청서 세무서 제출의무</h2>
+      </div>
+      <p data-i18n="guide.sub">법인세법 §98의6④ · 소득세법 §156의6④ (법률 제21217호, 2025-12-23 공포, 2026-01-01 시행)</p>
+    </div>
+
+    <div class="prose" data-lb="ko">
+      <p>한국 법인이 외국 법인에 배당·이자·사용료를 지급할 때, 조세조약 제한세율을 적용받으려면 <b>실질귀속자인 외국 법인이 지급 전에</b> 제한세율 적용신청서와 실질귀속자 증빙(거주자증명서 등)을 한국 지급자에게 내야 합니다(법인세법 §98의6①, 시행령 §138의7①). 서류가 없거나 실질귀속자를 파악할 수 없으면 지급자는 제한세율을 적용하지 않고 국내법 세율로 원천징수합니다(§98의6③).</p>
+
+      <div class="callout"><b>2026년 1월 1일부터 새로 생긴 의무</b> — 원천징수의무자(한국 지급 법인)는 외국 법인·국외투자기구에서 받은 <b>신청서등 및 국외투자기구 신고서</b>를 <b>해당 국내원천소득 지급일이 속하는 연도의 다음 연도 2월 말일</b>까지 납세지 관할 세무서장에게 제출해야 합니다(법인세법 §98의6④ 신설). 원천징수의무자가 휴업·폐업한 경우에는 휴업일·폐업일이 속하는 달의 다음다음 달 말일이 기한입니다.</div>
+
+      <h3>시행일이 왜 1월 1일과 7월 1일로 엇갈려 보이나</h3>
+      <p>법률 제21217호 부칙 제1조는 "이 법은 2026년 1월 1일부터 시행한다. 다만 제90조의 개정규정은 2026년 7월 1일부터 시행한다"고 정합니다. 일부 자료가 보이는 2026-07-01은 법인세법 전체(제90조)의 시행일이고, <b>제98조의6④은 2026-01-01 시행</b>입니다. 부칙 제13조의 적용례도 "이 법 시행(2026-01-01) 이후 조세조약에 따른 제한세율의 적용을 신청하는 경우부터 적용"입니다. 국세청 「2026년 개정세법 해설」도 적용시기를 "2026.1.1. 이후 제한세율 적용 신청분부터"로 적습니다. PwC Tax Summaries(2026-06-04 검토), 회계법인 리파인드(2026-11-25 수정), 김·장 법률사무소(2026-03-31) 모두 2026-01-01 시행으로 정리합니다.</p>
+      <p>같은 구조가 소득세법에도 들어갔습니다 — 비거주자 개인에 대해서는 소득세법 §156의6④이 같은 제출의무를 규정하며, 시행일·적용례도 같습니다.</p>
+
+      <h3>지급 전 → 지급 시 → 다음 달 10일 → 다음 해 2월 말일</h3>
+      <ol class="steps">
+        <li><b>지급 전</b> — 실질귀속자(외국 본사)가 제한세율 적용신청서 + 실질귀속자 증빙을 한국 지급자에게 제출. 신청서는 낸 날부터 <b>3년</b> 동안 유효하고, 내용이 바뀌면 다음 지급 전에 다시 내야 합니다(시행령 §138의7⑥).</li>
+        <li><b>지급할 때</b> — 지급자가 서류를 확인하고 제한세율로 원천징수. 서류가 없거나 보완 요구에 응하지 않으면 국내법 세율(22% 또는 15.4%)로 원천징수합니다(§98의6③).</li>
+        <li><b>지급일이 속하는 달의 다음 달 10일까지</b> — 법인세는 세무서에, 지방소득세는 지방자치단체에 납부합니다(법인세법 §98①, 지방세법 §103의52).</li>
+        <li><b>지급 연도의 다음 연도 2월 말일까지</b> — 받아 둔 신청서등과 국외투자기구 신고서를 관할 세무서장에게 제출합니다(§98의6④ 신설). 지급자가 관련 서류를 보관하는 의무는 종전대로 원천징수 납부기한 다음 날부터 <b>5년</b>입니다(시행령 §138의7⑧).</li>
+      </ol>
+
+      <h3>제한세율을 적용받지 못했다면 — 경정청구 5년</h3>
+      <p>실질귀속자 또는 원천징수의무자가 세액이 원천징수된 날이 속하는 달의 <b>다음 달 11일부터 5년 이내</b>에 원천징수의무자의 납세지 관할 세무서장에게 경정청구를 할 수 있습니다(§98의6⑤). 국세기본법 §45조의2②의 후발적 사유가 생기면 안 날부터 3개월 이내. 세무서는 청구를 받은 날부터 6개월 안에 결과를 알려야 합니다(§98의6⑥). 지방소득세 부분은 법인세와 별도로 지방세 절차로 환급받습니다.</p>
+    </div>
+
+    <div class="prose" data-lb="en" hidden>
+      <p>When a Korean company pays dividends, interest or royalties to a foreign company, the <b>beneficial owner must submit</b> the application for the reduced treaty rate and documents evidencing beneficial ownership (e.g. a certificate of residence) to the Korean payer <b>before payment</b> (Corporate Tax Act §98-6(1); Enforcement Decree §138-7(1)). Without those documents, or if the beneficial owner cannot be identified, the payer must withhold at the domestic rate (§98-6(3)).</p>
+
+      <div class="callout"><b>New from 1 January 2026</b> — the withholding agent (the Korean payer) must file the <b>application and supporting documents (and any OIV report)</b> received from the foreign company or overseas investment vehicle with the competent district tax office <b>by the end of February of the year following the year in which the income was paid</b> (Corporate Tax Act §98-6(4), newly added). If the withholding agent closes or suspends business, the due date is the end of the second month following the month of closure or suspension.</div>
+
+      <h3>Why you see both 1 January and 1 July 2026</h3>
+      <p>Article 1 of the Addenda to Act No. 21217 provides: "This Act enters into force on 1 January 2026; however, the amended Article 90 enters into force on 1 July 2026." Some articles quote 1 July 2026 — that is the effective date of the wider Act (Article 90). <b>§98-6(4) took effect on 1 January 2026.</b> Article 13 of the Addenda applies it to treaty-rate applications made after that date. The NTS 2026 Tax Reform Guide, PwC Tax Summaries (reviewed 4 June 2026), Refined Accounting Corp. (updated 25 Nov 2026) and Kim &amp; Chang (31 Mar 2026) all state 1 January 2026. The same rule for non-resident individuals is in Income Tax Act §156-6(4).</p>
+
+      <h3>Before payment → at payment → 10th of next month → end of February next year</h3>
+      <ol class="steps">
+        <li><b>Before payment</b> — the beneficial owner (the foreign parent) submits the reduced-rate application and beneficial-ownership evidence to the Korean payer. An application is valid for <b>3 years</b> and must be resubmitted if the facts change (Enforcement Decree §138-7(6)).</li>
+        <li><b>At payment</b> — the payer checks the documents and withholds at the treaty rate; without valid documents it withholds at the domestic rate (22% or 15.4%) (§98-6(3)).</li>
+        <li><b>By the 10th of the month after payment</b> — corporate tax to the tax office, local income tax to the local government (CTA §98(1); Local Tax Act §103-52).</li>
+        <li><b>By the end of February of the following year</b> — file the applications and OIV reports with the competent district tax office (§98-6(4), new). The 5-year record-keeping duty from the day after the withholding due date continues (Enforcement Decree §138-7(8)).</li>
+      </ol>
+
+      <h3>If the treaty rate was not applied — 5-year refund claim</h3>
+      <p>The beneficial owner or withholding agent may request a correction from the withholding agent's competent district tax office within <b>5 years starting on the 11th day of the month following the month of withholding</b> (§98-6(5)); a later-arising ground under Framework Act §45-2(2) allows 3 months from discovery. The tax office must notify its decision within 6 months (§98-6(6)). Local income tax is refunded separately through the local tax procedure.</p>
+    </div>
+  </section>
+
+  <!-- ============ 3. RATES ============ -->
+  <section class="block" id="rates">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Step 03</span>
+        <h2 data-i18n="rates.h2">주요 13개국 조세조약 제한세율 (한국 원천징수)</h2>
+      </div>
+      <p data-i18n="rates.sub">2026년 10월 기준 조문 확인(안세회계법인 국제조세센터 2026-10-24) · 국세청 제한세율 요약표(2025-08) · 개정의정서 반영</p>
+    </div>
+    <div class="prose">
+      <p data-i18n="rates.intro">아래 표는 개정의정서까지 반영한 조약별 한국 원천징수 상한입니다. 별표가 없는 국가는 제한세율 자체가 법인세와 지방소득세를 합친 상한입니다(12개국). <b>미국만 지방소득세가 별도</b>로 붙어 10%·12%·15%가 실제로는 11%·13.2%·16.5%가 됩니다. 낮은 세율은 지분율·보유기간 등 요건을 충족할 때 적용됩니다.</p>
+    </div>
+    <div class="scroll-x" style="margin-top:6px">
+      <table class="tbl tight" id="rateTable">
+        <thead>
+          <tr>
+            <th data-i18n="rt.country">국가</th>
+            <th class="l" data-i18n="rt.div">배당</th>
+            <th class="l" data-i18n="rt.int">이자</th>
+            <th class="l" data-i18n="rt.roy">사용료</th>
+            <th data-i18n="rt.local">지방소득세</th>
+          </tr>
+        </thead>
+        <tbody><tbody data-lb="ko">
+<tr><td><b>미국</b></td><td class="l">10%(의결권 10%↑·요건) / 15%</td><td class="l">12%</td><td class="l">저작권·영화 10% / 그 밖 15%</td><td>별도 +10% (실효 11%·13.2%·16.5%)</td></tr>
+<tr><td><b>일본</b></td><td class="l">5%(의결권 25%↑, 6개월) / 15%</td><td class="l">10%</td><td class="l">10%</td><td>포함</td></tr>
+<tr><td><b>중국</b></td><td class="l">5%(자본 25%↑ 법인) / 10%</td><td class="l">10%</td><td class="l">10%</td><td>포함</td></tr>
+<tr><td><b>베트남</b></td><td class="l">10%</td><td class="l">10%</td><td class="l">특허·장비·노하우 5% / 그 밖 10% / 기술용역 7.5%</td><td>포함 (제2의정서)</td></tr>
+<tr><td><b>싱가포르</b></td><td class="l">10%(자본 25%↑ 법인) / 15%</td><td class="l">10%</td><td class="l">5%</td><td>포함</td></tr>
+<tr><td><b>홍콩</b></td><td class="l">10%(자본 25%↑ 법인) / 15%</td><td class="l">10%</td><td class="l">10%</td><td>포함</td></tr>
+<tr><td><b>영국</b></td><td class="l">5%(의결권 25%↑ 법인) / 15%</td><td class="l">10%</td><td class="l">장비 2% / 그 밖 10%</td><td>포함</td></tr>
+<tr><td><b>독일</b></td><td class="l">5%(자본 25%↑ 법인) / 15%</td><td class="l">10%</td><td class="l">장비 2% / 그 밖 10%</td><td>포함</td></tr>
+<tr><td><b>프랑스</b></td><td class="l">10%(자본 10%↑ 법인) / 15%</td><td class="l">정부채권 등 0% / 그 밖 10%</td><td class="l">10%</td><td>포함</td></tr>
+<tr><td><b>네덜란드</b></td><td class="l">10%(자본 25%↑ 법인) / 15%</td><td class="l">7년 초과 대부 10% / 그 밖 15%</td><td class="l">저작권 15% / 그 밖 10%</td><td>포함</td></tr>
+<tr><td><b>캐나다</b></td><td class="l">5%(의결권 25%↑ 지배) / 15%</td><td class="l">10%</td><td class="l">10%</td><td>포함</td></tr>
+<tr><td><b>호주</b></td><td class="l">15%</td><td class="l">15%</td><td class="l">15%</td><td>포함</td></tr>
+<tr><td><b>인도</b></td><td class="l">15%</td><td class="l">10%</td><td class="l">10%</td><td>포함 (국세청 해석)</td></tr>
+            </tbody>
+            <tbody data-lb="en" hidden>
+<tr><td><b>United States</b></td><td class="l">10%（10%+ voting · test）/ 15%</td><td class="l">12%</td><td class="l">Copyrights 10% / other 15%</td><td>Separate +10% (eff. 11 / 13.2 / 16.5%)</td></tr>
+<tr><td><b>Japan</b></td><td class="l">5% (25%+ voting, 6 months) / 15%</td><td class="l">10%</td><td class="l">10%</td><td>Included</td></tr>
+<tr><td><b>China</b></td><td class="l">5% (25%+ capital, company) / 10%</td><td class="l">10%</td><td class="l">10%</td><td>Included</td></tr>
+<tr><td><b>Vietnam</b></td><td class="l">10%</td><td class="l">10%</td><td class="l">Patents/equipment 5% / other 10% / tech services 7.5%</td><td>Included (2nd Protocol)</td></tr>
+<tr><td><b>Singapore</b></td><td class="l">10% (25%+ capital) / 15%</td><td class="l">10%</td><td class="l">5%</td><td>Included</td></tr>
+<tr><td><b>Hong Kong</b></td><td class="l">10% (25%+ capital) / 15%</td><td class="l">10%</td><td class="l">10%</td><td>Included</td></tr>
+<tr><td><b>United Kingdom</b></td><td class="l">5% (25%+ voting) / 15%</td><td class="l">10%</td><td class="l">Equipment 2% / other 10%</td><td>Included</td></tr>
+<tr><td><b>Germany</b></td><td class="l">5% (25%+ capital) / 15%</td><td class="l">10%</td><td class="l">Equipment 2% / other 10%</td><td>Included</td></tr>
+<tr><td><b>France</b></td><td class="l">10% (10%+ capital) / 15%</td><td class="l">Gov. bonds 0% / other 10%</td><td class="l">10%</td><td>Included</td></tr>
+<tr><td><b>Netherlands</b></td><td class="l">10% (25%+ capital) / 15%</td><td class="l">Loans &gt;7 yrs 10% / other 15%</td><td class="l">Copyrights 15% / other 10%</td><td>Included</td></tr>
+<tr><td><b>Canada</b></td><td class="l">5% (25%+ voting) / 15%</td><td class="l">10%</td><td class="l">10%</td><td>Included</td></tr>
+<tr><td><b>Australia</b></td><td class="l">15%</td><td class="l">15%</td><td class="l">15%</td><td>Included</td></tr>
+<tr><td><b>India</b></td><td class="l">15%</td><td class="l">10%</td><td class="l">10%</td><td>Included (NTS ruling)</td></tr>
+            </tbody></tbody>
+      </table>
+    </div>
+    <p class="qs" data-i18n="rates.qs">정부·중앙은행·수출신용기관이 받는 이자 면제 규정은 표에서 뺐습니다. 사용료 정의는 조약마다 달라 장비 임대료·소프트웨어 대가가 다른 칸에 해당하거나 사용료 밖으로 빠질 수 있습니다. 표의 출처: 안세회계법인 국제조세센터 「외국 본사에 배당·이자·사용료를 줄 때」(2026-10-24, 수정 10-28) · 국세청 「조세조약상 이자·배당·사용료 등 제한세율 요약표」(2025-08) · 한-베트남 제2의정서(조약 제2466호) · 한-인도 개정협정(2016-09-12 발효) · 기획재정부 조세정책과-141(2020-02-05) · 국세청 서면-2022-국제세원-3910(2023-02-23) · 서면-2020-국제세원-2515 · 서이46017-11633(2003).</p>
+    <p class="qs" data-i18n="rates.pro"><b>전체 조약국(약 100개국)</b> 배당·이자·사용료 요약표와 룩셈부르크·스위스·대만(약정) 상세 세율은 계산기 안의 Treaty WHT Pro에서 검색·비교할 수 있습니다.</p>
+  </section>
+
+  <!-- ============ 4. GROSS-UP ============ -->
+  <section class="block" id="grossup">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Step 04</span>
+        <h2 data-i18n="gu.h2">세후 순액 약정(Gross-up) 역산 — 공식과 예시</h2>
+      </div>
+      <p data-i18n="gu.sub">계약서에 "세후 ○○원"으로 적혀 있으면 지급자가 세금을 부담하는 것으로 보고 과세표준에 세금을 포함해 되돌립니다.</p>
+    </div>
+    <div class="prose" data-lb="ko">
+      <div class="formula">
+        <b>① 지급총액 기준</b> — 원천징수세액 = <code>지급액 × 적용세율</code> · 실지급액 = <code>지급액 − 세액</code><br>
+        <b>② 세후 순액 약정 (Gross-up)</b> — 과세표준(총액) = <code>순액 ÷ (1 − 적용세율)</code> · 원천징수세액 = <code>과세표준 × 적용세율 = 과세표준 − 순액</code>
+      </div>
+      <p><b>예시 1 — 일본 모회사에 배당, 순액 1억 원 약정 (조약상한 5%, 지방소득세 포함).</b> 과세표준 = 100,000,000 ÷ 0.95 = <b>105,263,158원</b>(원 미만 반올림) · 원천징수세액 = 5,263,158원 (법인세 약 4,784,689원 + 지방소득세 약 478,469원으로 나누면 합계 5,263,158원).</p>
+      <p><b>예시 2 — 미국 모회사에 배당 1억 원, 15% 적용(지방소득세 별도).</b> 실효세율 = 15% × 1.1 = <b>16.5%</b> → 세액 16,500,000원(법인세 15,000,000원 + 지방소득세 1,500,000원), 실지급액 83,500,000원. 의결권 주식 10% 이상 보유 + 직전 연도 총소득 중 이자·배당 25% 이하 요건을 갖추면 10% → 실효 11%로 내려갑니다.</p>
+      <p><b>왜 과세표준에 세금을 넣나.</b> 지급자가 원천징수세액을 부담하기로 약정한 경우(세후 순액 약정)에는 그 부담액이 외국법인에 지급한 소득에 포함되므로, 세금을 뺀 순액을 과세표준으로 삼는 것이 아니라 세금까지 포함한 금액(총액)을 과세표준으로 삼아 원천징수합니다. 그래서 순액에서 출발하면 <code>÷(1 − 세율)</code>로 역산합니다.</p>
+      <p><b>주의.</b> 적용세율은 지방소득세 포함 여부에 따라 달라집니다(미국은 ×1.1). 원 미만 단수 처리와 신고서의 법인세·지방소득세 배분은 실무상 세부 사항이므로 신고 프로그램·세무사 확인이 필요합니다. 세후 순액 약정은 특수관계 거래에서 이전가격·손금불산입 쟁점이 될 수 있습니다.</p>
+    </div>
+    <div class="prose" data-lb="en" hidden>
+      <div class="formula">
+        <b>① Gross amount agreed</b> — withholding tax = <code>gross × applied rate</code> · net paid = <code>gross − tax</code><br>
+        <b>② Net-of-tax agreement (gross-up)</b> — taxable base (gross) = <code>net ÷ (1 − applied rate)</code> · tax = <code>gross × applied rate = gross − net</code>
+      </div>
+      <p><b>Example 1 — dividend to a Japanese parent, net KRW 100,000,000 (treaty cap 5%, local tax included).</b> Gross = 100,000,000 ÷ 0.95 = <b>KRW 105,263,158</b> (rounded to the won); withholding tax = KRW 5,263,158 (corporate tax ≈ 4,784,689 + local income tax ≈ 478,469).</p>
+      <p><b>Example 2 — dividend of KRW 100,000,000 to a US parent at 15% (local tax separate).</b> Effective rate = 15% × 1.1 = <b>16.5%</b> → tax KRW 16,500,000 (corporate 15,000,000 + local 1,500,000), net KRW 83,500,000. With 10%+ voting shares and the 25%-of-gross-income test met, 10% applies → 11% effective.</p>
+      <p><b>Why the tax is included in the base.</b> Where the payer agrees to bear the withholding tax (net-of-tax agreement), the tax borne is part of the income paid to the foreign company, so the base is the grossed-up amount — the net amount ÷ (1 − rate).</p>
+      <p><b>Caveats.</b> The applied rate depends on whether local income tax is included (×1.1 for the US). Rounding below the won and the corporate/local split on the return are practice-level details to confirm with the filing software and your tax adviser. Net-of-tax agreements with related parties can raise transfer-pricing and non-deductibility issues.</p>
+    </div>
+  </section>
+
+  <!-- ============ 5. FAQ ============ -->
+  <section class="block" id="faq">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Step 05</span>
+        <h2 data-i18n="faq.h2">자주 묻는 질문</h2>
+      </div>
+      <p data-i18n="faq.sub">조문 원문·국세청 해석·회계법인 정리를 대조한 2026년 12월 20일 기준 답변입니다.</p>
+    </div>
+    <div class="faq" id="faqList"><div data-lb="ko"><details open><summary>조세조약 제한세율을 적용받으려면 무엇을 해야 하나요?</summary><p>지급 전에 실질귀속자인 외국 법인이 「제한세율 적용신청서」와 실질귀속자 증빙(거주자증명서 등)을 한국 지급자에게 제출해야 합니다(법인세법 §98의6①). 서류가 없거나 실질귀속자를 파악할 수 없으면 국내법 세율(배당·사용료·일반이자 22%, 국가·지자체·내국법인 발행 채권 이자 15.4%)로 원천징수합니다(§98의6③). 신청서는 낸 날부터 3년 유효하고 내용이 바뀌면 다시 내야 합니다(시행령 §138의7⑥).</p></details>
+<details><summary>2026년부터 새로 생긴 제출 의무는 무엇이고 언제까지인가요?</summary><p>원천징수의무자(한국 지급 법인)가 외국 법인·국외투자기구에서 받은 신청서등과 국외투자기구 신고서를 지급일이 속하는 연도의 다음 연도 2월 말일까지 납세지 관할 세무서장에게 제출해야 합니다(법인세법 §98의6④, 2026-01-01 시행). 예: 2026년 12월 지급분은 2027년 2월 말일까지. 2026-01-01 이후 제한세율 적용을 신청한 경우부터 적용됩니다(부칙 제13조). 휴업·폐업 시에는 휴업일·폐업일이 속하는 달의 다음다음 달 말일입니다.</p></details>
+<details><summary>시행일이 2026년 1월 1일인가요, 7월 1일인가요?</summary><p>2026년 1월 1일입니다. 법률 제21217호 부칙 제1조는 원칙적으로 2026-01-01 시행, 다만 제90조 개정규정만 2026-07-01 시행으로 정합니다. 제98조의6④은 2026-01-01 시행이고, 국세청 「2026년 개정세법 해설」도 적용시기를 &#x27;2026.1.1. 이후 제한세율 적용 신청분부터&#x27;로 적습니다. 7월 1일로 적은 글은 법인세법 전체의 시행일을 옮긴 것입니다.</p></details>
+<details><summary>지방소득세는 제한세율에 포함되나요?</summary><p>주요 13개국 중 12개국은 포함됩니다. 조약의 대상조세 조항에 지방소득세(구 주민세)가 들어 있으면 제한세율 자체가 법인세와 지방소득세를 합친 상한입니다(예: 국세청 서면-2020-국제세원-2515는 한·중 배당 5%를 &#x27;지방소득세 포함&#x27;으로 회신). 미국만 예외로, 한·미 조약 제1조 대상조세는 소득세·법인세뿐이라 지방소득세를 별도로 징수합니다(서이46017-11633). 그래서 미국 배당 10%의 실제 부담은 11%, 이자 12%는 13.2%, 사용료 15%는 16.5%가 됩니다.</p></details>
+<details><summary>미국 배당 10% 세율은 아무 미국 법인에나 적용되나요?</summary><p>아닙니다. ① 지급 법인의 의결권 주식 10% 이상을 해당 과세연도 중 지급일 전까지와 직전 과세연도 내내 보유하고, ② 지급 법인의 직전 연도 총소득 중 이자·배당이 25% 이하여야 합니다(한·미 조약 제12조②(b)). 요건을 못 갖추면 15%(실효 16.5%)입니다. 투자회사·지주회사 제한 규정(제17조)도 있습니다.</p></details>
+<details><summary>배당 1억 원을 일본 모회사에 보내면 세금은 얼마인가요?</summary><p>회계기간 종료 직전 6개월 동안 의결권 주식 25% 이상을 보유한 법인이면 제한세율 5%(지방소득세 포함)입니다. 1억 원 기준 원천징수세액 500만 원(법인세 약 4,545,455원 + 지방소득세 약 454,545원), 실지급액 9,500만 원입니다. 요건을 못 갖추면 15%입니다. 신청서를 받지 못했다면 22%(2,200만 원)로 원천징수합니다.</p></details>
+<details><summary>세후 순액으로 약정하면 어떻게 계산하나요?</summary><p>과세표준(총액) = 순액 ÷ (1 − 적용세율)로 역산합니다. 예: 순액 1억 원, 적용세율 15% → 과세표준 117,647,059원, 원천징수세액 17,647,059원. 미국(지방소득세 별도)이면 적용세율을 먼저 ×1.1로 계산합니다(예: 15% → 16.5%). 역산 상세표와 민감도는 계산기 안의 Treaty WHT Pro에서 볼 수 있습니다.</p></details>
+<details><summary>서류를 못 받았거나 지급 후에 받았다면 어떻게 되나요?</summary><p>먼저 국내법 세율로 원천징수하고, 실질귀속자 또는 원천징수의무자가 세액이 원천징수된 날이 속하는 달의 다음 달 11일부터 5년 이내에 경정청구를 할 수 있습니다(법인세법 §98의6⑤). 세무서는 6개월 안에 결과를 알려야 합니다(§98의6⑥). 지방소득세는 별도 절차로 환급받습니다.</p></details>
+<details><summary>조세조약 제한세율은 언제나 국내법 세율보다 낮은가요?</summary><p>아닙니다. 제한세율은 상한이므로 국내법 세율이 더 낮으면 낮은 쪽을 적용합니다. 예: 국가·지자체·내국법인 발행 채권 이자는 국내법 15.4%(14%+1.4%)라서 조약 상한이 15%인 국가(호주 등)와는 15%가 적용됩니다. 이 계산기는 자동으로 낮은 쪽을 적용해 표시합니다.</p></details>
+<details><summary>이 계산기를 실제 신고에 그대로 쓸 수 있나요?</summary><p>실무 검토용 참고 도구이며 세무 자문이 아닙니다. 조약 원문(의정서 포함), 최신 개정, 개별 사실관계(실질귀속자, 수익적 소유자, 특수관계, 사용료 정의, 고정사업장 등)에 따라 달라질 수 있으므로 실제 신고·지급 전 담당 세무사와 원문을 확인하세요.</p></details></div>
+<div data-lb="en" hidden><details open><summary>What do I need to do to apply the treaty limited rate?</summary><p>Before payment, the beneficial owner (the foreign company) must give the Korean payer the reduced-rate application and beneficial-ownership evidence (e.g. a certificate of residence) — Corporate Tax Act §98-6(1). Without them, or if the beneficial owner cannot be identified, the payer withholds at the domestic rate (22% on dividends, royalties and other interest; 15.4% on government/local/Korean-corporation bond interest) (§98-6(3)). An application is valid for 3 years and must be resubmitted when facts change (Enforcement Decree §138-7(6)).</p></details>
+<details><summary>What is the new filing duty from 2026, and when is it due?</summary><p>The withholding agent (the Korean payer) must file the applications and OIV reports received from the foreign company or overseas investment vehicle with the competent district tax office by the end of February of the year following the year of payment (Corporate Tax Act §98-6(4), in force 1 January 2026). Example: a December 2026 payment is filed by the end of February 2027. It applies to applications made on or after 1 January 2026 (Addenda Art. 13). If the payer closes or suspends business, the due date is the end of the second month after that month.</p></details>
+<details><summary>Is the effective date 1 January 2026 or 1 July 2026?</summary><p>1 January 2026. Addenda Art. 1 of Act No. 21217 sets 1 January 2026 as the general date, with only the amended Article 90 deferred to 1 July 2026. §98-6(4) took effect on 1 January 2026, and the NTS 2026 Tax Reform Guide applies it to treaty-rate applications from 1 January 2026. Articles showing 1 July are quoting the effective date of the wider Act.</p></details>
+<details><summary>Is local income tax included in the treaty limited rate?</summary><p>For 12 of the 13 major partners, yes. Where the treaty&#x27;s covered-taxes article includes local income tax (formerly inhabitant tax), the ceiling itself is the combined cap for corporate and local income tax (e.g. NTS ruling 2020-2515 reads the 5% Korea–China dividend rate as including local income tax). The US is the exception: Art. 1 of the Korea–US treaty covers only income and corporation taxes, so local income tax is collected separately (NTS 2003-11633). A 10% US dividend rate therefore costs 11%, interest 12% costs 13.2%, royalties 15% cost 16.5%.</p></details>
+<details><summary>Does the 10% US dividend rate apply to any US company?</summary><p>No. (1) The recipient company must own shares representing at least 10% of the payer&#x27;s voting power on the payment date and throughout the prior taxable year, and (2) not more than 25% of the payer&#x27;s prior-year gross income may be interest and dividends (Korea–US treaty Art. 12(2)(b)). Otherwise 15% (16.5% effective). There is also an investment/holding-company limitation (Art. 17).</p></details>
+<details><summary>What is the withholding tax on a KRW 100 million dividend to a Japanese parent?</summary><p>If the parent has held 25%+ of the voting shares throughout the six months before the end of the accounting period, the treaty rate is 5% (local tax included): withholding tax KRW 5,000,000 (corporate ≈ 4,545,455 + local ≈ 454,545), net KRW 95,000,000. Otherwise 15%. Without the application documents the payer withholds 22% (KRW 22,000,000).</p></details>
+<details><summary>How does a net-of-tax (gross-up) agreement work?</summary><p>Taxable base (gross) = net ÷ (1 − applied rate). Example: net KRW 100,000,000 at 15% → base KRW 117,647,059 and withholding tax KRW 17,647,059. For the US (local tax separate) multiply the treaty rate by 1.1 first (15% → 16.5%). The detailed gross-up table and sensitivity run inside Treaty WHT Pro in this calculator.</p></details>
+<details><summary>What if the documents arrive late or not at all?</summary><p>Withhold at the domestic rate first. The beneficial owner or the withholding agent may then claim a refund within 5 years starting on the 11th day of the month following the month of withholding (CTA §98-6(5)); the tax office must decide within 6 months (§98-6(6)). Local income tax is refunded through a separate local procedure.</p></details>
+<details><summary>Is the treaty rate always lower than the domestic rate?</summary><p>No. The treaty rate is a ceiling, so the lower of the two applies. Example: domestic bond interest (government, local authority, Korean corporation) is 15.4% (14% + 1.4%), so for a country whose treaty ceiling is 15% (e.g. Australia) the 15% treaty rate applies. This calculator applies the lower rate automatically.</p></details>
+<details><summary>Can I file using this calculator as-is?</summary><p>It is a practical reference tool, not tax advice. The result depends on the treaty text (including protocols), later amendments and the facts of the case (beneficial owner, substance, related-party issues, royalty definition, permanent establishment). Confirm with your tax adviser and the statutory text before filing or paying.</p></details></div></div>
+  </section>
+
+  <!-- ============ 6. SOURCES ============ -->
+  <section class="block" id="sources">
+    <div class="sec-head">
+      <div>
+        <span class="sec-num">Step 06</span>
+        <h2 data-i18n="src.h2">근거 조문 · 출처</h2>
+      </div>
+      <p data-i18n="src.sub">법령 확인일 2026-12-20. 실제 적용은 개별 사실관계에 따라 달라질 수 있습니다.</p>
+    </div>
+    <ul class="src-list">
+      <li>법인세법 §98①(원천징수세율·납부기한), §98의6(조세조약상 제한세율 적용을 위한 원천징수 절차 특례: 제1항 신청서 제출, 제3항 미제출 시 국내법 세율, <b>제4항 2026-01-01 신설 세무서 제출의무</b>, 제5항 경정청구 5년, 제6항 6개월 통지) — 법률 제21217호(2025-12-23 공포, 2026-01-01 시행; 부칙 제1조 단서의 2026-07-01은 제90조 한정, 부칙 제13조 적용례) · 국가법령정보센터</li>
+      <li>소득세법 §156①, §156의6④(비거주자 개인에 대한 같은 제출의무) — 법률 제21221호(2025-12-23 공포, 2026-01-01 시행)</li>
+      <li>법인세법 시행령 §138의7 (신청서 제출 시기·유효기간 3년·변경 시 재제출·서류 보관 5년)</li>
+      <li>지방세법 §103의52 (원천징수 법인세액·소득세액의 10% 지방소득세, 납부기한 동일)</li>
+      <li>국세청 「2026년 개정세법 해설」 p.70 (적용시기: 2026.1.1. 이후 제한세율 적용 신청분부터)</li>
+      <li>국세청 「조세조약상 이자·배당·사용료 등 제한세율 요약표(2025년 8월 현재)」(게시글 1344917) · 국세청 상담자료 「조세조약별 제한세율 요약표 및 제한세율 적용신청서(한글·영문)」</li>
+      <li>안세회계법인 국제조세센터 「외국 본사에 배당·이자·사용료를 줄 때: 원천징수세율과 13개국 조세조약 제한세율, 신청 절차」(2026-10-24, 수정 2026-10-28)</li>
+      <li>회계법인 리파인드 「조세조약 제한세율 신청서와 2026년 세무서 제출 의무」(2026-11-25 수정) · PwC Tax Summaries — Korea corporate withholding taxes (2026-06-04 검토) · 김·장 법률사무소 「2026년 세법 및 시행령 개정사항의 주요 내용」(2026-03-31) · KPMG 「2025 Tax Reform_KOR」</li>
+      <li>국세청 서면-2020-국제세원-2515 (한·중 조약 배당 5% 지방소득세 포함) · 국세청 서이46017-11633(2003) (한·미 주민세 별도) · 국세청 서면-2022-국제세원-3910(2023-02-23)·기획재정부 조세정책과-141(2020-02-05) (한·인도 등 대상조세에 지방소득세 포함)</li>
+      <li>한·베트남 조세조약 제2의정서(조약 제2466호, 2021-01-20 발효, 2022-01-01 지급분부터 — 대상조세에 지방소득세 명시, 사용료 5%·10%, 기술용역대가 7.5%) · 한·인도 개정협정(2016-09-12 발효, 2017-01-01 지급분부터) · 한·룩셈부르크 개정의정서(2013-09-04 발효, 사용료 5%·10%)</li>
+      <li>대만: 조세조약이 아닌 대표부 간 약정(별도 이행법률) — 배당·이자·사용료 10%, 지방소득세 포함</li>
+      <li>PwC Tax Summaries Korea withholding tax 표(2026-01 기준)의 전체 조약국 요약표 — Treaty WHT Pro의 다국가 비교표에 수록(지방소득세 별도 표기 각주 포함)</li>
+    </ul>
+    <p class="disc" data-i18n="disc.text">본 계산기는 실무 검토용 참고 도구이며, 세무 자문이 아닙니다. 실제 신고·지급 전 조문 원문과 담당 세무사 확인이 필요합니다.</p>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2027 RosyBloom Studio</span>
+    <span>·</span>
+    <a href="../" data-i18n="foot.planner">2027 Planner Tools</a>
+    <span>·</span>
+    <a href="../us-export-tariff-calculator/" data-i18n="foot.tariff">미국 수출 관세 계산기</a>
+    <span>·</span>
+    <a href="../china-cosmetic-factories/">China Cosmetic Factories</a>
+    <span>·</span>
+    <a href="../etsy-fee-calculator/">Etsy Fee Calculator</a>
+    <span>·</span>
+    <a href="../trade-docs-generator/" data-i18n="foot.trade">무역 서류 생성기</a>
+    <span>·</span>
+    <span data-i18n="foot.made">Made with plain HTML, CSS and JavaScript. No trackers.</span>
+    <span>·</span>
+    <a href="https://rosybloomstudio.com/privacy/" data-i18n="foot.privacy">Privacy Policy</a>
+    <span>·</span>
+    <a href="https://rosybloomstudio.com/terms/">Terms</a>
+    <span>·</span>
+    <a href="https://rosybloomstudio.com/refund/" data-i18n="foot.refund">Refund Policy</a>
+  </div>
+</footer>
+
+<!-- license modal -->
+<div class="modal" id="licModal" hidden role="dialog" aria-modal="true" aria-labelledby="licModalTitle">
+  <div class="modal-card">
+    <h3 id="licModalTitle" data-i18n="lic.title">Treaty WHT Pro 라이선스 키</h3>
+    <p data-i18n="lic.p">키는 Gumroad 영수증 메일에 있습니다. 검증은 Gumroad 공식 API(api.gumroad.com/v2/licenses/verify)로 이 브라우저에서 직접 합니다. 키는 이 브라우저에만 저장됩니다.</p>
+    <div class="lic-row">
+      <label for="licKey" class="sr-only">License key</label>
+      <input id="licKey" type="text" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" spellcheck="false" autocomplete="off">
+      <button class="btn accent" type="button" id="licBtn" data-i18n="lic.btn">확인</button>
+    </div>
+    <div class="lic-status" id="licStatus" role="status" aria-live="polite"></div>
+    <p style="margin-top:10px"><a href="https://rosybloom01.gumroad.com/l/treaty-wht-pro?utm_source=webtool&amp;utm_medium=modal&amp;utm_campaign=treaty-wht-calculator" target="_blank" rel="noopener" data-i18n="lic.buy">아직 키가 없나요? Treaty WHT Pro — US$29</a></p>
+    <div class="lic-row" style="margin-top:12px;justify-content:space-between">
+      <button class="btn ghost small" type="button" id="licOff" data-i18n="lic.off" hidden>이 브라우저에서 Pro 해제</button>
+      <button class="btn ghost small" type="button" id="licClose" data-i18n="lic.close">닫기</button>
+    </div>
+  </div>
+</div>
+
+<!-- print report (built by JS; visible only in print) -->
+<div id="printReport" aria-hidden="true"></div>
+
+<script>
+window.__TREATY_DATA__ = {"countries": [{"code": "US", "ko": "미국", "en": "United States", "free": true, "local": false, "treaty_ko": "한·미 조세조약(1976 서명, 1979 발효) 제1조·제6조③·제12조②(b)·제17조", "treaty_en": "Korea–US treaty (signed 1976, in force 1979) Art. 1, 6(3), 12(2)(b), 17", "src_ko": "안세회계법인 국제조세센터 2026-10-24 · 국세청 서이46017-11633(2003) · PwC Tax Summaries 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · NTS ruling 2003-11633 · PwC Tax Summaries Jan 2026", "note_ko": "지방소득세 별도 10% → 실효 11%·13.2%·16.5%. 투자회사·지주회사 제한(제17조). 사용료는 재산을 한국에서 사용한 경우에만 국내원천(제6조③)이며, 국내 미등록 특허라도 국내 제조에 쓰이면 국내 사용으로 볼 수 있음(법인세법 §93⑧다목).", "note_en": "Local income tax is separate at 10% of the treaty tax → effective 11% · 13.2% · 16.5%. Investment/holding-company limitation (Art. 17). Royalties are Korean-source only if the property is used in Korea (Art. 6(3)); an unregistered patent used in Korean manufacturing may still count (CTA §93(8)(da)).", "div": {"opts": [{"ko": "의결권 주식 10% 이상 보유 + 소극적 소득 요건 충족", "en": "10%+ voting shares held + base-erosion test met", "rate": 10, "cond_ko": "지급 법인의 의결권 주식 10% 이상을 지급일 전까지 및 직전 과세연도 내내 보유(법인 수취자) + 지급 법인 직전 연도 총소득 중 이자·배당이 25% 이하 (제12조②(b))", "cond_en": "Company holds voting shares representing at least 10% of the payer's voting power on the payment date and throughout the prior taxable year, and the payer's gross income for the prior year is not more than 25% interest and dividends (Art. 12(2)(b))."}, {"ko": "그 밖의 경우 (요건 미충족)", "en": "All other cases", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 12, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "저작권·영화필름", "en": "Copyrights incl. films", "rate": 10, "cond_ko": "저작권(영화필름 포함) 사용 대가", "cond_en": "Use of copyrights, including films"}, {"ko": "그 밖 (특허·상표·장비·노하우 등)", "en": "Other (patents, trademarks, equipment, know-how)", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "table": "10%(의결권 10%↑·요건) / 15%", "table_en": "10%（10%+ voting · test）/ 15%", "t_int": "12%", "t_roy": "저작권·영화 10% / 그 밖 15%", "t_roy_en": "Copyrights 10% / other 15%", "t_local": "별도 +10% (실효 11%·13.2%·16.5%)", "t_local_en": "Separate +10% (eff. 11 / 13.2 / 16.5%)"}, {"code": "JP", "ko": "일본", "en": "Japan", "free": true, "local": true, "treaty_ko": "한·일 조세조약 제10조~제12조", "treaty_en": "Korea–Japan treaty Art. 10–12", "src_ko": "안세회계법인 국제조세센터 2026-10-24 · 국세청 제한세율 요약표 2025-08 · PwC Tax Summaries 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · NTS summary table Aug 2025 · PwC Tax Summaries Jan 2026", "note_ko": "제한세율 5%·10%·15% 모두 지방소득세를 포함한 합계 상한입니다. 5%는 회계기간 종료 직전 6개월 동안 의결권 주식 25% 이상 보유 법인 요건.", "note_en": "The 5%, 10% and 15% ceilings all include local income tax. The 5% dividend rate needs a company holding 25%+ of voting shares throughout the six months before the end of the accounting period.", "div": {"opts": [{"ko": "직전 6개월간 의결권 주식 25% 이상 보유 법인", "en": "25%+ voting shares for the prior 6 months (company)", "rate": 5, "cond_ko": "회계기간 종료 직전 6개월 동안 의결권 주식 25% 이상 보유 법인", "cond_en": "Company holding 25%+ of voting shares throughout the six months before the end of the accounting period"}, {"ko": "그 밖의 경우", "en": "All other cases", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "사용료", "en": "Royalties", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "table": "5%(의결권 25%↑, 6개월) / 15%", "table_en": "5% (25%+ voting, 6 months) / 15%", "t_int": "10%", "t_roy": "10%", "t_roy_en": "10%", "t_local": "포함", "t_local_en": "Included"}, {"code": "CN", "ko": "중국", "en": "China", "free": true, "local": true, "treaty_ko": "한·중 조세조약 제10조~제12조", "treaty_en": "Korea–China treaty Art. 10–12", "src_ko": "안세회계법인 2026-10-24 · 국세청 서면-2020-국제세원-2515(배당 5% 지방소득세 포함) · PwC 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · NTS ruling 2020-2515 · PwC Jan 2026", "note_ko": "배당 5%는 자본 25% 이상을 직접 보유한 법인(조합 제외) 요건. 국세청은 한·중 조약 배당 5%를 '지방소득세 포함'으로 회신했습니다(서면-2020-국제세원-2515).", "note_en": "The 5% dividend rate requires a company (not a partnership) directly holding 25%+ of capital. The NTS reads the 5% Korea–China dividend rate as inclusive of local income tax (ruling 2020-2515).", "div": {"opts": [{"ko": "자본 25% 이상 직접 보유 법인(조합 제외)", "en": "Company directly holding 25%+ of capital (not a partnership)", "rate": 5, "cond_ko": "자본 25% 이상을 직접 보유한 법인(조합 제외)", "cond_en": "Company (not a partnership) directly holding 25%+ of capital"}, {"ko": "그 밖의 경우", "en": "All other cases", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "사용료", "en": "Royalties", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "table": "5%(자본 25%↑ 법인) / 10%", "table_en": "5% (25%+ capital, company) / 10%", "t_int": "10%", "t_roy": "10%", "t_roy_en": "10%", "t_local": "포함", "t_local_en": "Included"}, {"code": "VN", "ko": "베트남", "en": "Vietnam", "free": true, "local": true, "treaty_ko": "한·베트남 조세조약 제10조~제12조 · 제2의정서(조약 제2466호, 2021-01-20 발효, 2022-01-01 지급분부터)", "treaty_en": "Korea–Vietnam treaty Art. 10–12 · Second Protocol (Treaty No. 2466, in force 20 Jan 2021, for payments from 1 Jan 2022)", "src_ko": "조약 제2466호 제2의정서 제1조·제6조 · 국세청 2021-02-09 주요내용 · PwC 2026-01", "src_en": "Second Protocol Art. 1, 6 · NTS note 9 Feb 2021 · PwC Jan 2026", "note_ko": "제2의정서가 제2조 대상조세에 지방소득세를 명시했습니다. 사용료는 5%(특허·의장·도면·비밀공정·산업·상업·과학 장비·경험 정보) / 10%(그 밖), 기술용역대가는 7.5%입니다. 정부·중앙은행 등이 받는 이자는 면제 규정이 있습니다.", "note_en": "The Second Protocol lists local income tax among covered taxes. Royalties: 5% (patents, designs, drawings, secret processes, industrial/commercial/scientific equipment, know-how) or 10% (other); technical service fees 7.5%. Interest received by the government or central bank is exempt.", "div": {"opts": [{"ko": "배당 (지분율 요건 없음)", "en": "Dividends (no ownership test)", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "특허·의장·도면·비밀공정·장비·경험정보", "en": "Patents, designs, equipment, know-how", "rate": 5, "cond_ko": "특허·의장·도면·비밀공식·공정, 산업·상업·과학 장비 또는 경험 정보에 대한 대가", "cond_en": "Consideration for patents, designs, drawings, secret formulas or processes, industrial/commercial/scientific equipment, or information on industrial/commercial/scientific experience"}, {"ko": "그 밖 (저작권·상표권 등)", "en": "Other (copyrights, trademarks)", "rate": 10, "cond_ko": "", "cond_en": ""}, {"ko": "기술용역대가", "en": "Technical service fees", "rate": 7.5, "cond_ko": "지급인 거주국에서 수행된 경영·기술·자문 용역 대가(지급인 직원 제외)", "cond_en": "Management, technical or consultancy services performed in the payer's state (excluding payments to the payer's employees)"}]}, "table": "10%", "table_en": "10%", "t_int": "10%", "t_roy": "특허·장비·노하우 5% / 그 밖 10% / 기술용역 7.5%", "t_roy_en": "Patents/equipment 5% / other 10% / tech services 7.5%", "t_local": "포함 (제2의정서)", "t_local_en": "Included (2nd Protocol)"}, {"code": "SG", "ko": "싱가포르", "en": "Singapore", "free": true, "local": true, "treaty_ko": "한·싱가포르 조세조약(2019 협정) 제10조~제12조", "treaty_en": "Korea–Singapore treaty (2019) Art. 10–12", "src_ko": "안세회계법인 2026-10-24 · PwC Tax Summaries 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · PwC Jan 2026", "note_ko": "배당 10%는 자본 25% 이상을 직접 보유한 법인 요건. 사용료는 5%로 주요국 중 낮은 편입니다.", "note_en": "The 10% dividend rate needs a company directly holding 25%+ of capital. Royalties at 5% are among the lowest in the table.", "div": {"opts": [{"ko": "자본 25% 이상 직접 보유 법인", "en": "Company directly holding 25%+ of capital", "rate": 10, "cond_ko": "자본 25% 이상을 직접 보유한 법인 (2019년 협정)", "cond_en": "Company directly holding 25%+ of capital (2019 treaty)"}, {"ko": "그 밖의 경우", "en": "All other cases", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "사용료", "en": "Royalties", "rate": 5, "cond_ko": "", "cond_en": ""}]}, "table": "10%(자본 25%↑ 법인) / 15%", "table_en": "10% (25%+ capital) / 15%", "t_int": "10%", "t_roy": "5%", "t_roy_en": "5%", "t_local": "포함", "t_local_en": "Included"}, {"code": "HK", "ko": "홍콩", "en": "Hong Kong", "free": true, "local": true, "treaty_ko": "한·홍콩 조세조약 제10조~제12조", "treaty_en": "Korea–Hong Kong treaty Art. 10–12", "src_ko": "안세회계법인 2026-10-24 · PwC Tax Summaries 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · PwC Jan 2026", "note_ko": "배당 10%는 자본 25% 이상을 직접 보유한 법인 요건. 이자·사용료는 10%입니다.", "note_en": "The 10% dividend rate needs a company directly holding 25%+ of capital; interest and royalties are 10%.", "div": {"opts": [{"ko": "자본 25% 이상 직접 보유 법인", "en": "Company directly holding 25%+ of capital", "rate": 10, "cond_ko": "자본 25% 이상을 직접 보유한 법인", "cond_en": "Company directly holding 25%+ of capital"}, {"ko": "그 밖의 경우", "en": "All other cases", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "사용료", "en": "Royalties", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "table": "10%(자본 25%↑ 법인) / 15%", "table_en": "10% (25%+ capital) / 15%", "t_int": "10%", "t_roy": "10%", "t_roy_en": "10%", "t_local": "포함", "t_local_en": "Included"}, {"code": "GB", "ko": "영국", "en": "United Kingdom", "free": true, "local": true, "treaty_ko": "한·영 조세조약 제10조~제12조", "treaty_en": "Korea–UK treaty Art. 10–12", "src_ko": "안세회계법인 2026-10-24 · PwC Tax Summaries 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · PwC Jan 2026", "note_ko": "배당·이자·사용료 조항(제10~12조)에 주된 목적 기준(PPT)이 있습니다. 배당 5%는 의결권 25% 이상을 지배하는 법인 요건, 사용료 2%는 산업·상업·과학 장비 사용료에만 적용됩니다.", "note_en": "The principal-purpose test applies to Art. 10–12. The 5% dividend rate needs a company controlling 25%+ of voting power; the 2% royalty rate applies only to industrial, commercial or scientific equipment.", "div": {"opts": [{"ko": "의결권 25% 이상을 지배하는 법인", "en": "Company controlling 25%+ of voting power", "rate": 5, "cond_ko": "의결권 25% 이상을 지배하는 법인", "cond_en": "Company controlling 25%+ of voting power"}, {"ko": "그 밖의 경우", "en": "All other cases", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "산업·상업·과학 장비 사용료", "en": "Industrial, commercial or scientific equipment", "rate": 2, "cond_ko": "산업·상업·과학 장비의 사용 또는 사용권 대가", "cond_en": "Use of, or right to use, industrial, commercial or scientific equipment"}, {"ko": "그 밖의 사용료", "en": "Other royalties", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "table": "5%(의결권 25%↑ 법인) / 15%", "table_en": "5% (25%+ voting) / 15%", "t_int": "10%", "t_roy": "장비 2% / 그 밖 10%", "t_roy_en": "Equipment 2% / other 10%", "t_local": "포함", "t_local_en": "Included"}, {"code": "DE", "ko": "독일", "en": "Germany", "free": true, "local": true, "treaty_ko": "한·독 조세조약 제10조~제12조", "treaty_en": "Korea–Germany treaty Art. 10–12", "src_ko": "안세회계법인 2026-10-24 · PwC Tax Summaries 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · PwC Jan 2026", "note_ko": "배당 5%는 자본 25% 이상을 직접 보유한 법인 요건, 사용료 2%는 산업·상업·과학 장비 사용료에만 적용됩니다.", "note_en": "The 5% dividend rate needs a company directly holding 25%+ of capital; the 2% royalty rate applies only to industrial, commercial or scientific equipment.", "div": {"opts": [{"ko": "자본 25% 이상 직접 보유 법인", "en": "Company directly holding 25%+ of capital", "rate": 5, "cond_ko": "자본 25% 이상을 직접 보유한 법인", "cond_en": "Company directly holding 25%+ of capital"}, {"ko": "그 밖의 경우", "en": "All other cases", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "산업·상업·과학 장비 사용료", "en": "Industrial, commercial or scientific equipment", "rate": 2, "cond_ko": "산업·상업·과학 장비의 사용 또는 사용권 대가", "cond_en": "Use of, or right to use, industrial, commercial or scientific equipment"}, {"ko": "그 밖의 사용료", "en": "Other royalties", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "table": "5%(자본 25%↑ 법인) / 15%", "table_en": "5% (25%+ capital) / 15%", "t_int": "10%", "t_roy": "장비 2% / 그 밖 10%", "t_roy_en": "Equipment 2% / other 10%", "t_local": "포함", "t_local_en": "Included"}, {"code": "FR", "ko": "프랑스", "en": "France", "free": true, "local": true, "treaty_ko": "한·프 조세조약(개정의정서 반영) 제10조~제12조", "treaty_en": "Korea–France treaty (amending protocol reflected) Art. 10–12", "src_ko": "안세회계법인 2026-10-24(개정의정서 반영) · PwC Tax Summaries 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · PwC Jan 2026", "note_ko": "개정의정서로 배당 10%(자본 10% 이상 직접 보유 법인)·15%가 적용됩니다. 정부·지자체 채권, 중앙은행 대출·보증 이자는 0% 규정이 있습니다.", "note_en": "Under the amending protocol dividends are 10% (10%+ direct capital) or 15%. Interest on government/local-authority bonds and central-bank loans or guarantees can be 0%.", "div": {"opts": [{"ko": "자본 10% 이상 직접 보유 법인", "en": "Company directly holding 10%+ of capital", "rate": 10, "cond_ko": "자본 10% 이상을 직접 보유한 법인 (개정의정서)", "cond_en": "Company directly holding 10%+ of capital (amending protocol)"}, {"ko": "그 밖의 경우", "en": "All other cases", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "정부·지자체 채권·중앙은행 대출 등", "en": "Government bonds, central-bank loans, etc.", "rate": 0, "cond_ko": "정부·지자체 채권, 중앙은행 대출·보증 등 이자", "cond_en": "Interest on government/local-authority bonds or central-bank loans or guarantees"}, {"ko": "그 밖의 이자", "en": "Other interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "사용료", "en": "Royalties", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "table": "10%(자본 10%↑ 법인) / 15%", "table_en": "10% (10%+ capital) / 15%", "t_int": "정부채권 등 0% / 그 밖 10%", "t_int_en": "Gov. bonds 0% / other 10%", "t_roy": "10%", "t_roy_en": "10%", "t_local": "포함", "t_local_en": "Included"}, {"code": "NL", "ko": "네덜란드", "en": "Netherlands", "free": true, "local": true, "treaty_ko": "한·네덜란드 조세조약 제10조~제12조", "treaty_en": "Korea–Netherlands treaty Art. 10–12", "src_ko": "안세회계법인 2026-10-24 · PwC Tax Summaries 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · PwC Jan 2026", "note_ko": "이자는 7년 초과 대부이면 10%, 그 밖에는 15%입니다. 사용료는 저작권(영화필름 포함) 15%, 그 밖(특허·상표·의장·노하우·장비 등) 10%입니다.", "note_en": "Interest is 10% for loans exceeding seven years and 15% otherwise. Royalties: copyrights incl. films 15%; other (patents, trademarks, designs, know-how, equipment) 10%.", "div": {"opts": [{"ko": "자본 25% 이상 직접 보유 법인", "en": "Company directly holding 25%+ of capital", "rate": 10, "cond_ko": "자본 25% 이상을 직접 보유한 법인", "cond_en": "Company directly holding 25%+ of capital"}, {"ko": "그 밖의 경우", "en": "All other cases", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "7년 초과 대부 이자", "en": "Loans exceeding 7 years", "rate": 10, "cond_ko": "대부 기간 7년 초과", "cond_en": "Loan term exceeding seven years"}, {"ko": "그 밖의 이자", "en": "Other interest", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "저작권(영화필름 포함)", "en": "Copyrights incl. films", "rate": 15, "cond_ko": "문학·예술·과학 저작물(영화필름 포함) 저작권", "cond_en": "Copyright of literary, artistic or scientific work, including films"}, {"ko": "그 밖 (특허·상표·의장·노하우·장비 등)", "en": "Other (patents, trademarks, designs, know-how, equipment)", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "table": "10%(자본 25%↑ 법인) / 15%", "table_en": "10% (25%+ capital) / 15%", "t_int": "7년 초과 대부 10% / 그 밖 15%", "t_int_en": "Loans >7 yrs 10% / other 15%", "t_roy": "저작권 15% / 그 밖 10%", "t_roy_en": "Copyrights 15% / other 10%", "t_local": "포함", "t_local_en": "Included"}, {"code": "CA", "ko": "캐나다", "en": "Canada", "free": true, "local": true, "treaty_ko": "한·캐나다 조세조약 제10조~제12조", "treaty_en": "Korea–Canada treaty Art. 10–12", "src_ko": "안세회계법인 2026-10-24 · PwC Tax Summaries 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · PwC Jan 2026", "note_ko": "배당 5%는 의결권 25% 이상을 직접 지배하는 법인 요건. 이자·사용료는 10%입니다.", "note_en": "The 5% dividend rate needs a company directly controlling 25%+ of voting power; interest and royalties are 10%.", "div": {"opts": [{"ko": "의결권 25% 이상 직접 지배 법인", "en": "Company directly controlling 25%+ of voting power", "rate": 5, "cond_ko": "의결권 25% 이상을 직접 지배하는 법인", "cond_en": "Company directly controlling 25%+ of voting power"}, {"ko": "그 밖의 경우", "en": "All other cases", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "사용료", "en": "Royalties", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "table": "5%(의결권 25%↑ 지배) / 15%", "table_en": "5% (25%+ voting) / 15%", "t_int": "10%", "t_roy": "10%", "t_roy_en": "10%", "t_local": "포함", "t_local_en": "Included"}, {"code": "AU", "ko": "호주", "en": "Australia", "free": true, "local": true, "treaty_ko": "한·호주 조세조약 제10조~제12조", "treaty_en": "Korea–Australia treaty Art. 10–12", "src_ko": "안세회계법인 2026-10-24 · PwC Tax Summaries 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · PwC Jan 2026", "note_ko": "배당·이자·사용료 모두 15% 단일 세율입니다. 국내법 채권이자(15.4%)보다 조약 15%가 낮아 조약이 적용됩니다.", "note_en": "A single 15% rate for dividends, interest and royalties. It is lower than the 15.4% domestic rate on bond interest, so the treaty applies.", "div": {"opts": [{"ko": "배당", "en": "Dividends", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "사용료", "en": "Royalties", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "table": "15%", "table_en": "15%", "t_int": "15%", "t_roy": "15%", "t_roy_en": "15%", "t_local": "포함", "t_local_en": "Included"}, {"code": "IN", "ko": "인도", "en": "India", "free": true, "local": true, "treaty_ko": "한·인도 조세조약(개정협정, 2016-09-12 발효, 2017-01-01 지급분부터) 제10조~제12조", "treaty_en": "Korea–India treaty (revised, in force 12 Sep 2016, for payments from 1 Jan 2017) Art. 10–12", "src_ko": "기획재정부 조세정책과-141(2020-02-05) · 국세청 서면-2022-국제세원-3910(2023-02-23) · PwC Tax Summaries 2026-01", "src_en": "MOEF 2020-02-05 · NTS ruling 2022-3910 (23 Feb 2023) · PwC Jan 2026", "note_ko": "배당 15%(지분율 요건 없음)·이자 10%·사용료 10%. 기획재정부와 국세청은 한·인도 조약 제2조 대상조세에 지방소득세가 포함된다고 해석합니다. PwC Tax Summaries는 인도에 지방소득세 별도(각주 2)를 표기하므로 실무 확인이 필요합니다.", "note_en": "Dividends 15% (no ownership test), interest 10%, royalties 10%. MOEF and the NTS read the Korea–India treaty as including local income tax in its covered taxes. PwC Tax Summaries flags India with a separate local tax (note 2), so confirm in practice.", "div": {"opts": [{"ko": "배당 (지분율 요건 없음)", "en": "Dividends (no ownership test)", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "사용료", "en": "Royalties", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "table": "15%", "table_en": "15%", "t_int": "10%", "t_roy": "10%", "t_roy_en": "10%", "t_local": "포함 (국세청 해석)", "t_local_en": "Included (NTS ruling)"}, {"code": "LU", "ko": "룩셈부르크", "en": "Luxembourg", "free": false, "local": true, "treaty_ko": "한·룩셈부르크 조세조약 · 개정의정서(2013-09-04 발효) 제6조", "treaty_en": "Korea–Luxembourg treaty · amending protocol (in force 4 Sep 2013) Art. 6", "src_ko": "안세회계법인 2026-10-24 · 한울회계법인 2013-11-28(개정의정서) · 조심 2019서2331", "src_en": "Anse Accounting 24 Oct 2026 · Crowe Korea 28 Nov 2013 · Tax Tribunal 2019seo2331", "note_ko": "2013 개정의정서에서 지방소득세가 대상조세에 명시되고, 배당 10% 요건이 25%→10%로 낮아졌습니다. 사용료는 장비·노하우 5%, 그 밖 10%입니다. 상표권 사용료는 '그 밖' 10%로 다툰 사례가 있습니다(조심 2019서2331).", "note_en": "The 2013 protocol added local income tax to the covered taxes and lowered the dividend ownership test from 25% to 10%. Royalties: equipment and know-how 5%, other 10%. A trademark royalty was held to fall in the 10% bucket (Tax Tribunal 2019seo2331).", "div": {"opts": [{"ko": "자본 10% 이상 직접 보유 법인", "en": "Company directly holding 10%+ of capital", "rate": 10, "cond_ko": "자본 10% 이상을 직접 보유한 법인 (2013 개정의정서)", "cond_en": "Company directly holding 10%+ of capital (2013 protocol)"}, {"ko": "그 밖의 경우", "en": "All other cases", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "은행에 지급하는 이자", "en": "Interest paid to a bank", "rate": 5, "cond_ko": "은행에 지급하는 이자", "cond_en": "Interest paid to a bank"}, {"ko": "그 밖의 이자", "en": "Other interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "산업·상업·과학 장비·노하우", "en": "Industrial, commercial or scientific equipment, know-how", "rate": 5, "cond_ko": "산업·상업·과학 장비·경험 정보(노하우)", "cond_en": "Industrial, commercial or scientific equipment or know-how"}, {"ko": "그 밖 (상표권·저작권 등)", "en": "Other (trademarks, copyrights, etc.)", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "table": "10%(자본 10%↑ 법인) / 15%", "table_en": "10% (10%+ capital) / 15%", "t_int": "은행 5% / 그 밖 10%", "t_int_en": "Bank 5% / other 10%", "t_roy": "장비·노하우 5% / 그 밖 10%", "t_roy_en": "Equipment/know-how 5% / other 10%", "t_local": "포함", "t_local_en": "Included"}, {"code": "CH", "ko": "스위스", "en": "Switzerland", "free": false, "local": true, "treaty_ko": "한·스위스 조세조약 · 2019 개정의정서(주요목적 기준 도입)", "treaty_en": "Korea–Switzerland treaty · 2019 amending protocol (principal-purpose test)", "src_ko": "안세회계법인 2026-10-24 · PwC Tax Summaries 2026-01", "src_en": "Anse Accounting 24 Oct 2026 · PwC Jan 2026", "note_ko": "배당 5%는 자본 10% 이상 직접 보유 법인 요건, 이자는 은행에 지급하면 5%·그 밖 10%, 사용료는 5%입니다. 2019 개정의정서로 주요목적 기준이 들어갔습니다.", "note_en": "Dividends 5% (10%+ direct capital); interest 5% to banks, 10% otherwise; royalties 5%. The 2019 protocol introduced a principal-purpose test.", "div": {"opts": [{"ko": "자본 10% 이상 직접 보유 법인", "en": "Company directly holding 10%+ of capital", "rate": 5, "cond_ko": "자본 10% 이상을 직접 보유한 법인", "cond_en": "Company directly holding 10%+ of capital"}, {"ko": "그 밖의 경우", "en": "All other cases", "rate": 15, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "은행에 지급하는 이자", "en": "Interest paid to a bank", "rate": 5, "cond_ko": "은행에 지급하는 이자", "cond_en": "Interest paid to a bank"}, {"ko": "그 밖의 이자", "en": "Other interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "사용료", "en": "Royalties", "rate": 5, "cond_ko": "", "cond_en": ""}]}, "table": "5%(자본 10%↑ 법인) / 15%", "table_en": "5% (10%+ capital) / 15%", "t_int": "은행 5% / 그 밖 10%", "t_int_en": "Bank 5% / other 10%", "t_roy": "5%", "t_roy_en": "5%", "t_local": "포함", "t_local_en": "Included"}, {"code": "TW", "ko": "대만", "en": "Taiwan", "free": false, "local": true, "treaty_ko": "조세조약이 아닌 대표부 간 약정(별도 이행법률) — 배당·이자·사용료 각 10%", "treaty_en": "Not a treaty — agreement between representative offices (separate implementing statute); dividends, interest, royalties 10% each", "src_ko": "안세회계법인 국제조세센터 2026-10-24", "src_en": "Anse Accounting 24 Oct 2026", "note_ko": "대만과는 조세조약이 없고 대표부 간 약정을 별도 이행법률로 시행합니다. 세율 상한은 배당·이자·사용료 각 10%이며 이 10%에는 지방소득세가 포함됩니다.", "note_en": "No treaty with Taiwan: an agreement between representative offices is implemented by a separate statute. The ceiling is 10% each for dividends, interest and royalties, inclusive of local income tax.", "div": {"opts": [{"ko": "배당", "en": "Dividends", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "int": {"opts": [{"ko": "이자", "en": "Interest", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "roy": {"opts": [{"ko": "사용료", "en": "Royalties", "rate": 10, "cond_ko": "", "cond_en": ""}]}, "table": "10%", "table_en": "10%", "t_int": "10%", "t_roy": "10%", "t_roy_en": "10%", "t_local": "포함 (약정)", "t_local_en": "Included (agreement)"}], "matrix": [{"code": "AL", "ko": "알바니아", "en": "Albania", "div": "5/10", "int": "10", "roy": "10", "flag": 0}, {"code": "DZ", "ko": "알제리", "en": "Algeria", "div": "5/15", "int": "10", "roy": "2/10", "flag": 0}, {"code": "AD", "ko": "안도라", "en": "Andorra", "div": "5/10", "int": "5/10", "roy": "5", "flag": 0}, {"code": "AU", "ko": "호주", "en": "Australia", "div": "15", "int": "15", "roy": "15", "flag": 0}, {"code": "AT", "ko": "오스트리아", "en": "Austria", "div": "5/15", "int": "10", "roy": "2/10", "flag": 0}, {"code": "AZ", "ko": "아제르바이잔", "en": "Azerbaijan", "div": "7", "int": "10", "roy": "5/10", "flag": 0}, {"code": "BH", "ko": "바레인", "en": "Bahrain", "div": "5/10", "int": "5", "roy": "10", "flag": 0}, {"code": "BD", "ko": "방글라데시", "en": "Bangladesh", "div": "10/15", "int": "10", "roy": "10", "flag": 0}, {"code": "BY", "ko": "벨라루스", "en": "Belarus", "div": "5/15", "int": "10", "roy": "5", "flag": 0}, {"code": "BE", "ko": "벨기에", "en": "Belgium", "div": "15", "int": "10", "roy": "10", "flag": 0}, {"code": "BR", "ko": "브라질", "en": "Brazil", "div": "10", "int": "10/15", "roy": "10/25", "flag": 0}, {"code": "BN", "ko": "브루나이", "en": "Brunei", "div": "5/10", "int": "10", "roy": "10", "flag": 0}, {"code": "BG", "ko": "불가리아", "en": "Bulgaria", "div": "5/10", "int": "10", "roy": "5", "flag": 0}, {"code": "KH", "ko": "캄보디아", "en": "Cambodia", "div": "10", "int": "10", "roy": "10", "flag": 0}, {"code": "CA", "ko": "캐나다", "en": "Canada", "div": "5/15", "int": "10", "roy": "10", "flag": 0}, {"code": "CL", "ko": "칠레", "en": "Chile", "div": "5/10", "int": "5", "roy": "5/10", "flag": 0}, {"code": "CN", "ko": "중국", "en": "China", "div": "5/10", "int": "10", "roy": "10", "flag": 0}, {"code": "CO", "ko": "콜롬비아", "en": "Colombia", "div": "5/10", "int": "10", "roy": "10", "flag": 0}, {"code": "HR", "ko": "크로아티아", "en": "Croatia", "div": "5/10", "int": "5", "roy": "0", "flag": 0}, {"code": "CZ", "ko": "체코", "en": "Czech Republic", "div": "5", "int": "5", "roy": "0/10", "flag": 0}, {"code": "DK", "ko": "덴마크", "en": "Denmark", "div": "15", "int": "15", "roy": "10/15", "flag": 0}, {"code": "EC", "ko": "에콰도르", "en": "Ecuador", "div": "5/10", "int": "12", "roy": "5/12", "flag": 0}, {"code": "EG", "ko": "이집트", "en": "Egypt", "div": "10/15", "int": "10/15", "roy": "15", "flag": 0}, {"code": "EE", "ko": "에스토니아", "en": "Estonia", "div": "5/10", "int": "10", "roy": "5/10", "flag": 0}, {"code": "ET", "ko": "에티오피아", "en": "Ethiopia", "div": "5/8", "int": "7.5", "roy": "5", "flag": 0}, {"code": "FJ", "ko": "피지", "en": "Fiji", "div": "10/15", "int": "10", "roy": "10", "flag": 0}, {"code": "FI", "ko": "핀란드", "en": "Finland", "div": "10/15", "int": "10", "roy": "10", "flag": 0}, {"code": "FR", "ko": "프랑스", "en": "France", "div": "10/15", "int": "0/10", "roy": "10", "flag": 0}, {"code": "GA", "ko": "가봉", "en": "Gabon", "div": "5/15", "int": "10", "roy": "10", "flag": 0}, {"code": "GE", "ko": "조지아", "en": "Georgia", "div": "5/10", "int": "10", "roy": "10", "flag": 0}, {"code": "DE", "ko": "독일", "en": "Germany", "div": "5/15", "int": "10", "roy": "2/10", "flag": 0}, {"code": "GR", "ko": "그리스", "en": "Greece", "div": "5/15", "int": "8", "roy": "10", "flag": 0}, {"code": "HK", "ko": "홍콩", "en": "Hong Kong", "div": "10/15", "int": "10", "roy": "10", "flag": 0}, {"code": "HU", "ko": "헝가리", "en": "Hungary", "div": "5/10", "int": "0", "roy": "0", "flag": 0}, {"code": "IS", "ko": "아이슬란드", "en": "Iceland", "div": "5/15", "int": "10", "roy": "10", "flag": 0}, {"code": "IN", "ko": "인도", "en": "India", "div": "15", "int": "10", "roy": "10", "flag": 1}, {"code": "ID", "ko": "인도네시아", "en": "Indonesia", "div": "10/15", "int": "10", "roy": "15", "flag": 0}, {"code": "IR", "ko": "이란", "en": "Iran", "div": "10", "int": "10", "roy": "10", "flag": 1}, {"code": "IE", "ko": "아일랜드", "en": "Ireland", "div": "10/15", "int": "0", "roy": "0", "flag": 0}, {"code": "IL", "ko": "이스라엘", "en": "Israel", "div": "5/10/15", "int": "7.5/10", "roy": "2/5", "flag": 0}, {"code": "IT", "ko": "이탈리아", "en": "Italy", "div": "10/15", "int": "10", "roy": "10", "flag": 0}, {"code": "JP", "ko": "일본", "en": "Japan", "div": "5/15", "int": "10", "roy": "10", "flag": 0}, {"code": "JO", "ko": "요르단", "en": "Jordan", "div": "10", "int": "10", "roy": "10", "flag": 0}, {"code": "KZ", "ko": "카자흐스탄", "en": "Kazakhstan", "div": "5/15", "int": "10", "roy": "2/10", "flag": 0}, {"code": "KE", "ko": "케냐", "en": "Kenya", "div": "8/10", "int": "12", "roy": "10", "flag": 0}, {"code": "KW", "ko": "쿠웨이트", "en": "Kuwait", "div": "5", "int": "5", "roy": "15", "flag": 0}, {"code": "KG", "ko": "키르기스스탄", "en": "Kyrgyzstan", "div": "5/10", "int": "10", "roy": "5/10", "flag": 0}, {"code": "LA", "ko": "라오스", "en": "Laos", "div": "5/10", "int": "10", "roy": "5", "flag": 0}, {"code": "LV", "ko": "라트비아", "en": "Latvia", "div": "5/10", "int": "10", "roy": "5/10", "flag": 0}, {"code": "LT", "ko": "리투아니아", "en": "Lithuania", "div": "5/10", "int": "10", "roy": "5/10", "flag": 0}, {"code": "LU", "ko": "룩셈부르크", "en": "Luxembourg", "div": "10/15", "int": "5/10", "roy": "5/10", "flag": 0}, {"code": "MY", "ko": "말레이시아", "en": "Malaysia", "div": "10/15", "int": "15", "roy": "10/15", "flag": 0}, {"code": "MT", "ko": "몰타", "en": "Malta", "div": "5/15", "int": "10", "roy": "0", "flag": 0}, {"code": "MX", "ko": "멕시코", "en": "Mexico", "div": "0/15", "int": "5/15", "roy": "10", "flag": 0}, {"code": "MN", "ko": "몽골", "en": "Mongolia", "div": "5", "int": "5", "roy": "10", "flag": 0}, {"code": "MA", "ko": "모로코", "en": "Morocco", "div": "5/10", "int": "10", "roy": "5/10", "flag": 0}, {"code": "MM", "ko": "미얀마", "en": "Myanmar", "div": "10", "int": "10", "roy": "10/15", "flag": 0}, {"code": "NP", "ko": "네팔", "en": "Nepal", "div": "5/10/15", "int": "10", "roy": "15", "flag": 0}, {"code": "NL", "ko": "네덜란드", "en": "Netherlands", "div": "10/15", "int": "10/15", "roy": "10/15", "flag": 0}, {"code": "NZ", "ko": "뉴질랜드", "en": "New Zealand", "div": "15", "int": "10", "roy": "10", "flag": 0}, {"code": "NO", "ko": "노르웨이", "en": "Norway", "div": "15", "int": "15", "roy": "10/15", "flag": 0}, {"code": "OM", "ko": "오만", "en": "Oman", "div": "5/10", "int": "5", "roy": "8", "flag": 0}, {"code": "PK", "ko": "파키스탄", "en": "Pakistan", "div": "10/12.5", "int": "12.5", "roy": "10", "flag": 0}, {"code": "PA", "ko": "파나마", "en": "Panama", "div": "5/15", "int": "5", "roy": "3/10", "flag": 0}, {"code": "PG", "ko": "파푸아뉴기니", "en": "Papua New Guinea", "div": "15", "int": "10", "roy": "10", "flag": 0}, {"code": "PE", "ko": "페루", "en": "Peru", "div": "10", "int": "15", "roy": "10/15", "flag": 0}, {"code": "PH", "ko": "필리핀", "en": "Philippines", "div": "10/25", "int": "10/15", "roy": "10/15", "flag": 1}, {"code": "PL", "ko": "폴란드", "en": "Poland", "div": "5/10", "int": "10", "roy": "5", "flag": 0}, {"code": "PT", "ko": "포르투갈", "en": "Portugal", "div": "10/15", "int": "15", "roy": "10", "flag": 0}, {"code": "QA", "ko": "카타르", "en": "Qatar", "div": "10", "int": "10", "roy": "5", "flag": 1}, {"code": "RO", "ko": "루마니아", "en": "Romania", "div": "7/10", "int": "10", "roy": "7/10", "flag": 0}, {"code": "RU", "ko": "러시아", "en": "Russia", "div": "5/10", "int": "0", "roy": "5", "flag": 0}, {"code": "RW", "ko": "르완다", "en": "Rwanda", "div": "10", "int": "10", "roy": "10", "flag": 0}, {"code": "SA", "ko": "사우디아라비아", "en": "Saudi Arabia", "div": "5/10", "int": "5", "roy": "5/10", "flag": 0}, {"code": "RS", "ko": "세르비아", "en": "Serbia", "div": "5/10", "int": "10", "roy": "5/10", "flag": 0}, {"code": "SG", "ko": "싱가포르", "en": "Singapore", "div": "10/15", "int": "10", "roy": "5", "flag": 0}, {"code": "SK", "ko": "슬로바키아", "en": "Slovak Republic", "div": "5/10", "int": "10", "roy": "0/10", "flag": 0}, {"code": "SI", "ko": "슬로베니아", "en": "Slovenia", "div": "5/15", "int": "5", "roy": "5", "flag": 0}, {"code": "ZA", "ko": "남아프리카공화국", "en": "South Africa", "div": "5/15", "int": "10", "roy": "10", "flag": 1}, {"code": "ES", "ko": "스페인", "en": "Spain", "div": "10/15", "int": "10", "roy": "10", "flag": 0}, {"code": "LK", "ko": "스리랑카", "en": "Sri Lanka", "div": "10/15", "int": "10", "roy": "10", "flag": 0}, {"code": "SE", "ko": "스웨덴", "en": "Sweden", "div": "10/15", "int": "10/15", "roy": "10/15", "flag": 0}, {"code": "CH", "ko": "스위스", "en": "Switzerland", "div": "5/15", "int": "5/10", "roy": "5", "flag": 0}, {"code": "TW", "ko": "대만", "en": "Taiwan", "div": "10", "int": "10", "roy": "10", "flag": 0}, {"code": "TJ", "ko": "타지키스탄", "en": "Tajikistan", "div": "5/10", "int": "8", "roy": "10", "flag": 0}, {"code": "TH", "ko": "태국", "en": "Thailand", "div": "10", "int": "10/15", "roy": "5/10/15", "flag": 1}, {"code": "TN", "ko": "튀니지", "en": "Tunisia", "div": "15", "int": "12", "roy": "15", "flag": 0}, {"code": "TR", "ko": "튀르키예", "en": "Turkey", "div": "15/20", "int": "10/15", "roy": "10", "flag": 0}, {"code": "TM", "ko": "투르크메니스탄", "en": "Turkmenistan", "div": "10", "int": "10", "roy": "10", "flag": 0}, {"code": "UA", "ko": "우크라이나", "en": "Ukraine", "div": "5/15", "int": "5", "roy": "5", "flag": 0}, {"code": "AE", "ko": "아랍에미리트", "en": "United Arab Emirates", "div": "5/10", "int": "10", "roy": "10", "flag": 0}, {"code": "GB", "ko": "영국", "en": "United Kingdom", "div": "5/15", "int": "10", "roy": "2/10", "flag": 0}, {"code": "US", "ko": "미국", "en": "United States", "div": "10/15", "int": "12", "roy": "10/15", "flag": 1}, {"code": "UY", "ko": "우루과이", "en": "Uruguay", "div": "5/15", "int": "10", "roy": "10", "flag": 0}, {"code": "UZ", "ko": "우즈베키스탄", "en": "Uzbekistan", "div": "5/15", "int": "5", "roy": "2/5", "flag": 0}, {"code": "VE", "ko": "베네수엘라", "en": "Venezuela", "div": "5/10", "int": "5/10", "roy": "5/10", "flag": 1}, {"code": "VN", "ko": "베트남", "en": "Vietnam", "div": "10", "int": "10", "roy": "5/7.5/10", "flag": 0}], "product": {"id": "", "url": "https://rosybloom01.gumroad.com/l/treaty-wht-pro"}, "meta": {"checked": "2026-12-20"}};
+</script>
+<script>
+(function () {
+  'use strict';
+
+  var T = window.__TREATY_DATA__ || { countries: [], matrix: [], product: {} };
+  var LEAD_API = "https://script.google.com/macros/s/AKfycbywAGFomKtMAJHTRlhOrzko7GDEWAV7o2YilumT-of-bZOqcucLQx5bUUGMM9WKRJuwGQ/exec";
+  var K_IN = 'rb_treaty_wht_v1';
+  var K_PRO = 'rb_treaty_pro_v1';
+  var K_LANG = 'rb_treaty_lang_v1';
+  var PRODUCT_ID = T.product && T.product.id ? T.product.id : '';
+  var PRODUCT_URL = (T.product && T.product.url) || 'https://rosybloom01.gumroad.com/l/treaty-wht-pro';
+
+  var CODES = T.countries.map(function (c) { return c.code; });
+  function C(code) { for (var i = 0; i < T.countries.length; i++) if (T.countries[i].code === code) return T.countries[i]; return T.countries[0]; }
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (m) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[m]; }); }
+  function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function load(k) { try { var s = localStorage.getItem(k); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
+
+  /* ---------------- i18n ---------------- */
+  var L = {
+    ko: {
+      'nav.calc': '계산기', 'nav.guide': '2026 제출의무', 'nav.rates': '조약 세율표', 'nav.grossup': 'Gross-up', 'nav.faq': 'FAQ',
+      'hero.eyebrow': 'Korea treaty withholding · Gross-up · 2026 filing',
+      'hero.h1': '해외 본사에 배당·이자·사용료를 보낼 때,<br><em>조약 제한세율</em>과 실제 원천징수액을.',
+      'hero.lede': '한국 법인이 외국 법인에 배당·이자·사용료를 지급할 때 적용되는 <b>조세조약 제한세율</b>, 지방소득세 포함 여부(미국만 별도 +10%), 총 원천징수세액, 납부기한(다음 달 10일)과 2026년 신설된 <b>신청서 세무서 제출의무</b>(다음 해 2월 말일)를 한 화면에서 계산합니다. 무료 · 가입 없음.',
+      'tag.1': '무료 · 가입 없음', 'tag.2': '브라우저에서만 계산', 'tag.3': '13개국 무료 + 16개국 상세 · 전체 조약국 표', 'tag.4': '2026-01-01 시행 제출의무 반영', 'tag.5': '검토용 참고 도구 — 세무 자문 아님',
+      'jump.1': '① 세율·세액 계산', 'jump.2': '② 2026 제출의무·절차', 'jump.3': '③ 13개국 세율표', 'jump.4': '④ Gross-up 역산', 'jump.5': '⑤ FAQ',
+      'demo.text': '처음이신가요? <b>일본 모회사에 배당 1억 원</b>(의결권 25% 이상 보유) 예시로 채워 보세요 — 제한세율 5%(지방소득세 포함), 원천징수세액 500만 원이 나옵니다.',
+      'demo.btn': '예시로 채워보기 →',
+      'calc.h2': '내 지급의 조약 제한세율 · 원천징수세액', 'calc.sub': '값을 바꾸면 즉시 다시 계산합니다. 입력값은 이 브라우저에만 저장됩니다.',
+      'grp.1': '① 어디에 · 무엇을 지급하나요', 'grp.2': '② 금액 · 지급일 · 약정',
+      'f.country': '받는 법인의 거주지국', 'h.country': '미국·중국·일본·베트남·싱가포르·홍콩·영국·독일·프랑스·네덜란드·캐나다·호주·인도는 무료. 룩셈부르크·스위스·대만은 Pro에 포함됩니다.',
+      'f.income': '소득 종류', 'inc.div': '배당', 'inc.int': '이자', 'inc.roy': '사용료',
+      'f.opt': '세부 유형 · 요건', 'f.intkind': '국내법 기준 이자 구분 (서류 미비 시 세율)',
+      'intk.gen': '그 밖의 이자 — 법인세 20% + 지방소득세 2% = 22%', 'intk.bond': '국가·지자체·내국법인 발행 채권 이자 — 14% + 1.4% = 15.4%',
+      'f.amount': '지급액 (원)', 'h.amount': '기본은 지급총액(gross) 기준입니다. 세후 순액 약정(Gross-up)은 Pro 기능입니다.',
+      'h.amount.net': '세후 순액 기준입니다. 과세표준(총액)을 ÷(1−세율)로 역산합니다.',
+      'f.paydate': '지급일', 'f.fx': '참고 환율 (1 USD = ? 원)',
+      'f.docs': '지급 전에 제한세율 적용신청서와 실질귀속자 증빙을 받았다',
+      'f.agree': '약정 형태', 'ag.gross': '지급총액 기준', 'ag.net': '세후 순액 약정 (Gross-up)',
+      'btn.demo': '예시', 'btn.reset': '초기화', 'btn.copy': '요약 복사', 'btn.copied': '복사됨 ✓',
+      'gate.title': '이 결과는 Treaty WHT Pro 기능입니다',
+      'gate.body': '룩셈부르크·스위스·대만 세율과 세후 순액 약정(Gross-up) 역산은 Pro에서 열립니다. 무료 13개국 · 총액 기준 결과는 그대로 볼 수 있습니다.',
+      'gate.back': '무료 조건으로 돌아가기',
+      'cta.buy': 'Treaty WHT Pro — US$29 평생 열기', 'cta.key': '라이선스 키 입력',
+      'res.h3': '이 지급의 원천징수세액', 'res.k1': '적용 세율 (총 부담)', 'res.k2': '총 원천징수세액', 'res.k3': '실지급액 (세후)', 'res.k4': '납부기한', 'unit.krw': '원',
+      'th.item': '항목', 'th.basis': '세율 · 근거', 'th.amt': '금액 (원)', 'th.case': '상황', 'th.rate': '세율', 'th.tax': '원천징수세액 (원)',
+      'disc.text': '본 계산기는 실무 검토용 참고 도구이며, 세무 자문이 아닙니다. 실제 신고·지급 전 조문 원문과 담당 세무사 확인이 필요합니다.',
+      'docs.h3': '서류를 받지 못했거나 지급 후에 받았다면', 'filing.h3': '납부기한 · 2026년 신설 제출의무',
+      'lock.check': '제출의무 체크리스트 10항목 · 근거 조문은 Pro에서 열립니다',
+      'gross.kicker': 'Pro · Gross-up reverse calculation', 'gross.h4': '세후 순액 약정 — Gross-up 역산 상세표',
+      'gross.p': '"세후 1억 원을 보내 달라"는 약정이면 과세표준을 ÷(1−세율)로 되돌려 법인세·지방소득세·검산까지 계산합니다.',
+      'split.kicker': 'Pro · Local income tax breakdown', 'split.h4': '지방소득세 포함/별도 분해와 근거',
+      'split.p': '제한세율이 지방소득세까지 포함한 상한인지(12개국), 미국만 별도로 10%를 더 얹는지 — 법인세와 지방소득세로 나눈 금액과 조문 근거를 보여줍니다.',
+      'cmp.kicker': 'Pro · Multi-country comparison', 'cmp.h4': '같은 지급액을 다른 조약국에 보내면 — 다국가 비교표',
+      'cmp.p': '선택한 소득 종류·금액으로 16개국 상세 세율과 전체 조약국 요약표를 비교합니다(요건 충족 시 낮은 세율 기준).',
+      'print.h3': '인쇄 · 리포트', 'print.btn': '4쪽 근거 PDF 리포트 인쇄 (Pro)',
+      'print.note': '리포트는 ① 요약 ② 세율·지방세 분해 근거 ③ Gross-up 상세 ④ 2026 제출의무 체크리스트·조문 발췌 4쪽입니다. 인쇄 대화상자에서 "PDF로 저장"을 고르세요.',
+      'print.need': '4쪽 PDF 리포트는 Pro에서 열립니다. 지금은 요약 복사만 사용할 수 있습니다.',
+      'lead.kicker': '무료 · 가입 없음 · 결과는 화면에 그대로',
+      'lead.h3': '이 계산 결과와 <em>2026년 제출의무 요약</em>을 메일로 받아 두세요',
+      'lead.p': '지금 조건(국가·소득 종류·제한세율·지방소득세 포함 여부·총 원천징수세액·납부기한·제출기한)을 정리해서 보내드립니다. 계산 결과는 가리지 않습니다 — 저장용 사본 한 통입니다.',
+      'lead.btn': '결과 메일로 받기', 'lead.priv': '보내는 용도는 이 결과 한 통뿐입니다. 뉴스레터에 자동 등록되지 않습니다.', 'lead.upsell': '자주 쓰는 조건이면:',
+      'lead.invalid': '이메일 주소를 확인해 주세요.', 'lead.sending': '보내는 중…', 'lead.sent': '보냄 ✓',
+      'lead.ok': '보냈습니다 — 계산 결과와 2026년 제출의무 요약이 메일함으로 갑니다.', 'lead.err': '지금은 보낼 수 없습니다. 잠시 뒤 다시 시도해 주세요.',
+      'cta.kicker': '웹툴 안에서 바로 열립니다 · 엑셀 파일 없음',
+      'cta.h3': '이 계산기 그대로, <em>Gross-up 역산 · 지방세 분해 · 다국가 비교 · 4쪽 리포트</em>까지',
+      'cta.p': 'Treaty WHT Pro는 별도 파일이 아니라 이 웹툴의 잠금을 여는 라이선스입니다. 결제 후 받은 키를 이 화면에 한 번 입력하면 같은 브라우저에서 바로 열립니다: ① 세후 순액 약정 Gross-up 역산 상세표와 민감도 ② 법인세·지방소득세 분해와 근거 조문 ③ 룩셈부르크·스위스·대만 + 전체 조약국 비교표 ④ 제출의무 체크리스트 10항목 ⑤ 4쪽 근거 PDF 리포트 인쇄.',
+      'cta.small': '일회 결제 US$29 · 평생 사용 · 같은 기기에서 재입력 가능 · 30% 제휴',
+      'cta.dfy': '맞춤 세팅 문의 — $100부터',
+      'dfy.kicker': '대행 세팅 · Done-for-you · 크몽 / Gumroad',
+      'dfy.h3': '이 계산을 <em>내 지급 스케줄·내 조약국 조건</em>으로 대신 세팅해 드립니다 — <em>$100부터 · 72시간</em>',
+      'dfy.p': '조약국별 월간 원천징수 시트(세율·지방세 포함 여부·납부일·2월 말 제출 체크·경정청구 5년), 신청서 접수·보관 대장, 2026년 제출의무 체크리스트를 고객님 Google Sheets에 제작합니다. 세무 판단은 담당 세무사 확인을 전제로 합니다.',
+      'dfy.btn1': '맞춤 세팅 보기 →', 'dfy.btn2': '크몽에서 자동화 외주 — 250,000원~',
+      'guide.h2': '2026년 신설 — 제한세율 적용신청서 세무서 제출의무', 'guide.sub': '법인세법 §98의6④ · 소득세법 §156의6④ (법률 제21217호, 2025-12-23 공포, 2026-01-01 시행)',
+      'rates.h2': '주요 13개국 조세조약 제한세율 (한국 원천징수)', 'rates.sub': '2026년 10월 기준 조문 확인(안세회계법인 국제조세센터 2026-10-24) · 국세청 제한세율 요약표(2025-08) · 개정의정서 반영',
+      'rates.intro': '아래 표는 개정의정서까지 반영한 조약별 한국 원천징수 상한입니다. 별표가 없는 국가는 제한세율 자체가 법인세와 지방소득세를 합친 상한입니다(12개국). <b>미국만 지방소득세가 별도</b>로 붙어 10%·12%·15%가 실제로는 11%·13.2%·16.5%가 됩니다. 낮은 세율은 지분율·보유기간 등 요건을 충족할 때 적용됩니다.',
+      'rt.country': '국가', 'rt.div': '배당', 'rt.int': '이자', 'rt.roy': '사용료', 'rt.local': '지방소득세',
+      'rates.qs': '정부·중앙은행·수출신용기관이 받는 이자 면제 규정은 표에서 뺐습니다. 사용료 정의는 조약마다 달라 장비 임대료·소프트웨어 대가가 다른 칸에 해당하거나 사용료 밖으로 빠질 수 있습니다. 표의 출처: 안세회계법인 국제조세센터 「외국 본사에 배당·이자·사용료를 줄 때」(2026-10-24, 수정 10-28) · 국세청 「조세조약상 이자·배당·사용료 등 제한세율 요약표」(2025-08) · 한-베트남 제2의정서(조약 제2466호) · 한-인도 개정협정(2016-09-12 발효) · 기획재정부 조세정책과-141(2020-02-05) · 국세청 서면-2022-국제세원-3910(2023-02-23) · 서면-2020-국제세원-2515 · 서이46017-11633(2003).',
+      'rates.pro': '<b>전체 조약국(약 100개국)</b> 배당·이자·사용료 요약표와 룩셈부르크·스위스·대만(약정) 상세 세율은 계산기 안의 Treaty WHT Pro에서 검색·비교할 수 있습니다.',
+      'gu.h2': '세후 순액 약정(Gross-up) 역산 — 공식과 예시', 'gu.sub': '계약서에 "세후 ○○원"으로 적혀 있으면 지급자가 세금을 부담하는 것으로 보고 과세표준에 세금을 포함해 되돌립니다.',
+      'faq.h2': '자주 묻는 질문', 'faq.sub': '조문 원문·국세청 해석·회계법인 정리를 대조한 2026년 12월 20일 기준 답변입니다.',
+      'src.h2': '근거 조문 · 출처', 'src.sub': '법령 확인일 2026-12-20. 실제 적용은 개별 사실관계에 따라 달라질 수 있습니다.',
+      'foot.planner': '2027 Planner Tools', 'foot.tariff': '미국 수출 관세 계산기', 'foot.trade': '무역 서류 생성기', 'foot.made': 'Made with plain HTML, CSS and JavaScript. No trackers.', 'foot.privacy': 'Privacy Policy', 'foot.refund': 'Refund Policy',
+      'lic.title': 'Treaty WHT Pro 라이선스 키',
+      'lic.p': '키는 Gumroad 영수증 메일에 있습니다. 검증은 Gumroad 공식 API(api.gumroad.com/v2/licenses/verify)로 이 브라우저에서 직접 합니다. 키는 이 브라우저에만 저장됩니다.',
+      'lic.btn': '확인', 'lic.buy': '아직 키가 없나요? Treaty WHT Pro — US$29', 'lic.off': '이 브라우저에서 Pro 해제', 'lic.close': '닫기',
+      'lic.empty': '라이선스 키를 입력해 주세요.', 'lic.checking': 'Gumroad에 확인 중…', 'lic.ok': 'Pro 활성화 완료 — 잠긴 표가 모두 열렸습니다.',
+      'lic.bad': '키를 확인할 수 없습니다.', 'lic.refunded': '환불된 구매의 키입니다.', 'lic.chargebacked': '지불거절된 구매의 키입니다.',
+      'lic.ended': '종료된 구독 키입니다.', 'lic.failed': '결제에 실패한 구독입니다.', 'lic.noProduct': '상품이 아직 연결되지 않았습니다.', 'lic.net': '네트워크 오류입니다. 잠시 뒤 다시 시도해 주세요.',
+      'lic.offmsg': '이 브라우저에서 Pro를 해제했습니다.'
+    },
+    en: {
+      'nav.calc': 'Calculator', 'nav.guide': '2026 filing', 'nav.rates': 'Treaty rates', 'nav.grossup': 'Gross-up', 'nav.faq': 'FAQ',
+      'hero.eyebrow': 'Korea treaty withholding · Gross-up · 2026 filing',
+      'hero.h1': 'Paying dividends, interest or royalties abroad?<br>See the <em>treaty rate</em> and the actual withholding.',
+      'hero.lede': 'A Korean company paying dividends, interest or royalties to a foreign company: see the <b>Korea tax-treaty limited rate</b>, whether local income tax is included (only the US adds a separate 10%), the total withholding tax, the payment deadline (10th of the next month) and the <b>new 2026 duty to file the application with the tax office</b> (end of February next year). Free, no sign-up.',
+      'tag.1': 'Free · no sign-up', 'tag.2': 'Runs in your browser only', 'tag.3': '13 countries free + 16 detailed · full treaty matrix', 'tag.4': 'Includes the filing duty effective 1 Jan 2026', 'tag.5': 'Reference tool — not tax advice',
+      'jump.1': '① Rate & tax', 'jump.2': '② 2026 filing duty', 'jump.3': '③ 13-country table', 'jump.4': '④ Gross-up', 'jump.5': '⑤ FAQ',
+      'demo.text': 'First time? Try the <b>dividend of KRW 100 million to a Japanese parent</b> (25%+ voting shares) — treaty rate 5% (local tax included), withholding tax KRW 5,000,000.',
+      'demo.btn': 'Fill the example →',
+      'calc.h2': 'Treaty rate and withholding tax for your payment', 'calc.sub': 'Results recalculate as you type. Inputs stay in this browser only.',
+      'grp.1': '① Who gets paid · what income', 'grp.2': '② Amount · payment date · agreement',
+      'f.country': 'Residence country of the recipient', 'h.country': 'US, China, Japan, Vietnam, Singapore, Hong Kong, UK, Germany, France, Netherlands, Canada, Australia and India are free. Luxembourg, Switzerland and Taiwan are included in Pro.',
+      'f.income': 'Income type', 'inc.div': 'Dividends', 'inc.int': 'Interest', 'inc.roy': 'Royalties',
+      'f.opt': 'Sub-type · conditions', 'f.intkind': 'Domestic interest class (rate without documents)',
+      'intk.gen': 'Other interest — 20% corporate + 2% local = 22%', 'intk.bond': 'Government / local / Korean-corporation bonds — 14% + 1.4% = 15.4%',
+      'f.amount': 'Amount (KRW)', 'h.amount': 'Default is the gross amount. Net-of-tax agreements (gross-up) are a Pro feature.',
+      'h.amount.net': 'Net-of-tax mode: the taxable gross is back-calculated as ÷(1 − rate).',
+      'f.paydate': 'Payment date', 'f.fx': 'Reference FX (1 USD = ? KRW)',
+      'f.docs': 'I received the reduced-rate application and beneficial-ownership evidence before payment',
+      'f.agree': 'Agreement type', 'ag.gross': 'Gross amount', 'ag.net': 'Net-of-tax (gross-up)',
+      'btn.demo': 'Example', 'btn.reset': 'Reset', 'btn.copy': 'Copy summary', 'btn.copied': 'Copied ✓',
+      'gate.title': 'This result is a Treaty WHT Pro feature',
+      'gate.body': 'Luxembourg, Switzerland and Taiwan rates and the net-of-tax (gross-up) back-calculation unlock in Pro. The free 13 countries and gross mode stay available.',
+      'gate.back': 'Back to the free inputs',
+      'cta.buy': 'Unlock Treaty WHT Pro — US$29 lifetime', 'cta.key': 'Enter licence key',
+      'res.h3': 'Withholding tax on this payment', 'res.k1': 'Applied rate (total burden)', 'res.k2': 'Total withholding tax', 'res.k3': 'Net paid', 'res.k4': 'Payment deadline', 'unit.krw': 'KRW',
+      'th.item': 'Item', 'th.basis': 'Rate · basis', 'th.amt': 'Amount (KRW)', 'th.case': 'Scenario', 'th.rate': 'Rate', 'th.tax': 'Withholding tax (KRW)',
+      'disc.text': 'This calculator is a practical reference tool and not tax advice. Before an actual filing or payment, check the statutory text and confirm with your tax adviser.',
+      'docs.h3': 'If the documents arrive late or not at all', 'filing.h3': 'Deadlines · new 2026 filing duty',
+      'lock.check': 'The 10-item filing checklist and statutory basis unlock in Pro',
+      'gross.kicker': 'Pro · Gross-up reverse calculation', 'gross.h4': 'Net-of-tax agreement — gross-up detail',
+      'gross.p': 'If the contract says "send KRW 100 million after tax", the base is back-calculated as ÷(1 − rate), with corporate tax, local tax and a check row.',
+      'split.kicker': 'Pro · Local income tax breakdown', 'split.h4': 'Local income tax included or separate — and why',
+      'split.p': 'Whether the treaty cap includes local income tax (12 countries) or the US alone adds 10% on top — split into corporate tax and local income tax with the statutory basis.',
+      'cmp.kicker': 'Pro · Multi-country comparison', 'cmp.h4': 'Same payment to other treaty partners — comparison',
+      'cmp.p': 'Compare the 16 detailed countries and the full treaty matrix for the income type and amount you chose (lowest rate when conditions are met).',
+      'print.h3': 'Print · report', 'print.btn': 'Print the 4-page basis report (Pro)',
+      'print.note': 'The report is four pages: ① summary ② rate and local-tax basis ③ gross-up detail ④ 2026 filing checklist and statutory extracts. Choose "Save as PDF" in the print dialog.',
+      'print.need': 'The 4-page PDF report unlocks in Pro. For now you can still copy the summary.',
+      'lead.kicker': 'Free · no sign-up · result stays on screen',
+      'lead.h3': 'Email yourself this result and the <em>2026 filing-duty summary</em>',
+      'lead.p': 'We send the current inputs (country, income type, treaty rate, local tax treatment, total withholding tax, payment deadline, filing deadline). Nothing is hidden — it is a copy to keep.',
+      'lead.btn': 'Email me the result', 'lead.priv': 'Used once for this result only. Not added to a newsletter.', 'lead.upsell': 'Need this often?',
+      'lead.invalid': 'Please check the email address.', 'lead.sending': 'Sending…', 'lead.sent': 'Sent ✓',
+      'lead.ok': 'Sent — the result and the 2026 filing summary are on their way to your inbox.', 'lead.err': 'Could not send now. Please try again shortly.',
+      'cta.kicker': 'Unlocks inside this web tool · no spreadsheet file to download',
+      'cta.h3': 'Same calculator — plus <em>gross-up detail · local-tax split · country comparison · 4-page report</em>',
+      'cta.p': 'Treaty WHT Pro is not a separate file; it is a licence that unlocks the locked parts of this web tool. Enter the key from your receipt once and everything opens in this browser: ① gross-up reverse table and sensitivity ② corporate vs local tax split with statutory basis ③ Luxembourg, Switzerland, Taiwan and the full treaty matrix ④ the 10-item filing checklist ⑤ the 4-page basis report to print or save as PDF.',
+      'cta.small': 'One-time US$29 · lifetime · re-enter on the same device · 30% affiliate',
+      'cta.dfy': 'Custom setup enquiry — from $100',
+      'dfy.kicker': 'Done-for-you setup · Kmong / Gumroad',
+      'dfy.h3': 'Let us build this for <em>your payment schedule and treaty partners</em> — <em>from $100 · 72 hours</em>',
+      'dfy.p': 'A monthly withholding schedule by treaty partner (rate, local-tax treatment, due date, end-February filing check, 5-year refund claim), an application log and the 2026 filing checklist in your Google Sheets. Tax positions remain subject to your tax adviser.',
+      'dfy.btn1': 'See custom setup →', 'dfy.btn2': 'Kmong automation gig — from KRW 250,000',
+      'guide.h2': 'New in 2026 — file the reduced-rate application with the tax office', 'guide.sub': 'Corporate Tax Act §98-6(4) · Income Tax Act §156-6(4) (Act No. 21217, promulgated 23 Dec 2025, in force 1 Jan 2026)',
+      'rates.h2': 'Treaty limited rates for 13 major partners (Korean withholding)', 'rates.sub': 'Checked article by article as of Oct 2026 (Anse Accounting 24 Oct 2026) · NTS summary table (Aug 2025) · amending protocols reflected',
+      'rates.intro': 'The table shows Korea-source withholding ceilings including amending protocols. Unless marked, the ceiling already includes corporate and local income tax (12 countries). <b>Only the US adds local income tax separately</b>, so 10% · 12% · 15% become 11% · 13.2% · 16.5%. Lower rates apply when ownership, holding-period and other conditions are met.',
+      'rt.country': 'Country', 'rt.div': 'Dividends', 'rt.int': 'Interest', 'rt.roy': 'Royalties', 'rt.local': 'Local income tax',
+      'rates.qs': 'Exemptions for interest received by governments, central banks and export credit agencies are omitted. Royalty definitions differ by treaty, so equipment rent or software fees may fall in another bucket or outside royalties. Sources: Anse Accounting International Tax Centre (24 Oct 2026, rev. 28 Oct) · NTS summary table (Aug 2025) · Korea–Vietnam second protocol (Treaty No. 2466) · Korea–India revised agreement (in force 12 Sep 2016) · MOEF 2020-02-05 · NTS ruling 2022-3910 (23 Feb 2023) · NTS ruling 2020-2515 · NTS 2003-11633.',
+      'rates.pro': 'The <b>full matrix (about 100 treaty partners)</b> and detailed Luxembourg, Switzerland and Taiwan (agreement) rates can be searched and compared inside Treaty WHT Pro.',
+      'gu.h2': 'Net-of-tax agreements (gross-up) — formula and examples', 'gu.sub': 'When the contract reads "KRW ○○ after tax", the payer bears the tax and the taxable base includes it.',
+      'faq.h2': 'Frequently asked questions', 'faq.sub': 'Answers as of 20 December 2026, checked against statutory text, NTS rulings and accounting-firm summaries.',
+      'src.h2': 'Statutory basis · sources', 'src.sub': 'Statutes checked 20 December 2026. Application depends on the facts of each case.',
+      'foot.planner': '2027 Planner Tools', 'foot.tariff': 'US export tariff calculator', 'foot.trade': 'Trade docs generator', 'foot.made': 'Made with plain HTML, CSS and JavaScript. No trackers.', 'foot.privacy': 'Privacy Policy', 'foot.refund': 'Refund Policy',
+      'lic.title': 'Treaty WHT Pro licence key',
+      'lic.p': 'Your key is in the Gumroad receipt email. Verification runs here in your browser against the official Gumroad API (api.gumroad.com/v2/licenses/verify). The key is stored in this browser only.',
+      'lic.btn': 'Verify', 'lic.buy': 'No key yet? Treaty WHT Pro — US$29', 'lic.off': 'Remove Pro from this browser', 'lic.close': 'Close',
+      'lic.empty': 'Enter a licence key.', 'lic.checking': 'Checking with Gumroad…', 'lic.ok': 'Pro activated — all locked tables are now open.',
+      'lic.bad': 'Could not verify the key.', 'lic.refunded': 'This key belongs to a refunded purchase.', 'lic.chargebacked': 'This key belongs to a charged-back purchase.',
+      'lic.ended': 'This subscription key has ended.', 'lic.failed': 'This subscription payment failed.', 'lic.noProduct': 'The product is not connected yet.', 'lic.net': 'Network error. Please try again shortly.',
+      'lic.offmsg': 'Pro removed from this browser.'
+    }
+  };
+
+  var state = { country: 'JP', income: 'div', optIdx: 0, amount: 100000000, payDate: '2026-12-31', intKind: 'gen', docs: true, agree: 'gross', fx: 1450, lang: 'ko' };
+  var lastResult = null;
+
+  function t(k) { var d = L[state.lang] || L.ko; return (k in d) ? d[k] : (L.ko[k] || k); }
+  function isPro() { var p = load(K_PRO); return !!(p && p.ok); }
+
+  /* ---------------- formatting ---------------- */
+  function fmtWon(n) { return Math.round(n).toLocaleString('en-US'); }
+  function fmtPct(r) { var s = (Math.round(r * 10000) / 10000).toString(); return s + '%'; }
+  function fmtDate(d) {
+    if (!(d instanceof Date) || isNaN(d.getTime())) return '—';
+    if (state.lang === 'ko') return d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일';
+    var ms = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+    return ms[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear();
+  }
+  function parseDate(v) { var m = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(v || ''); if (!m) return null; var d = new Date(+m[1], +m[2] - 1, +m[3]); return d; }
+  function optLabel(o) { return state.lang === 'ko' ? o.ko : o.en; }
+  function cName(c) { return state.lang === 'ko' ? c.ko : c.en; }
+
+  /* ---------------- inputs ---------------- */
+  function readInputs() {
+    state.country = $('country').value;
+    var incBtn = document.querySelector('[data-income][aria-pressed="true"]'); state.income = incBtn ? incBtn.getAttribute('data-income') : 'div';
+    state.optIdx = parseInt($('opt').value, 10) || 0;
+    state.amount = Math.max(0, parseFloat(String($('amount').value).replace(/,/g, '')) || 0);
+    state.payDate = $('payDate').value || state.payDate;
+    state.intKind = $('intKind').value || 'gen';
+    state.docs = !!$('docs').checked;
+    var agBtn = document.querySelector('[data-agree][aria-pressed="true"]'); state.agree = agBtn ? agBtn.getAttribute('data-agree') : 'gross';
+    state.fx = Math.max(1, parseFloat($('fx').value) || 1450);
+    return state;
+  }
+  function writeInputs() {
+    $('country').value = state.country; $('amount').value = state.amount; $('payDate').value = state.payDate;
+    $('intKind').value = state.intKind; $('docs').checked = !!state.docs; $('fx').value = state.fx;
+    setSeg('[data-income]', 'data-income', state.income); setSeg('[data-agree]', 'data-agree', state.agree);
+    rebuildOptions(true);
+  }
+  function setSeg(sel, attr, val) {
+    Array.prototype.forEach.call(document.querySelectorAll(sel), function (b) { b.setAttribute('aria-pressed', b.getAttribute(attr) === val ? 'true' : 'false'); });
+  }
+  function rebuildOptions(keepIdx) {
+    var c = C($('country').value); var inc = c[state.income] || c.div;
+    var sel = $('opt'); var prev = keepIdx ? state.optIdx : 0;
+    sel.innerHTML = '';
+    inc.opts.forEach(function (o, i) {
+      var op = document.createElement('option'); op.value = String(i);
+      op.textContent = optLabel(o) + ' — ' + fmtPct(o.rate) + (c.local ? '' : ' (+10% ' + (state.lang === 'ko' ? '지방소득세' : 'local tax') + ')');
+      sel.appendChild(op);
+    });
+    if (prev >= inc.opts.length) prev = 0;
+    sel.value = String(prev); state.optIdx = prev;
+  }
+
+  /* ---------------- calculation ---------------- */
+  function calc(s) {
+    var c = C(s.country); var inc = c[s.income] || c.div;
+    var opt = inc.opts[Math.min(s.optIdx, inc.opts.length - 1)] || inc.opts[0];
+    var r = opt.rate;                                  // treaty ceiling in %
+    var eff = c.local ? r : r * 1.1;                   // effective total incl. separate local tax (US)
+    var domCorp = (s.income === 'int' && s.intKind === 'bond') ? 14 : 20;
+    var dom = domCorp * 1.1;                            // 22 or 15.4
+    var applied = s.docs ? Math.min(eff, dom) : dom;
+    var treatyApplied = s.docs && eff <= dom + 1e-9;
+    var amount = s.amount;
+    var base, tax, net;
+    if (s.agree === 'net') {
+      var gExact = amount / (1 - applied / 100);
+      base = Math.round(gExact); tax = Math.round(gExact * applied / 100); net = amount;
+    } else {
+      base = amount; tax = Math.round(base * applied / 100); net = base - tax;
+    }
+    var corp = Math.round(tax / 1.1); var local = tax - corp;
+    var noDocsTax = Math.round((s.agree === 'net' ? amount / (1 - dom / 100) : amount) * dom / 100);
+    var effTax = Math.round((s.agree === 'net' ? amount / (1 - eff / 100) : amount) * eff / 100);
+    var pd = parseDate(s.payDate) || new Date();
+    var due = new Date(pd.getFullYear(), pd.getMonth() + 1, 10);
+    var reportDue = new Date(pd.getFullYear() + 1, 2, 0); // last day of Feb next year
+    return {
+      c: c, income: s.income, opt: opt, r: r, localIncl: !!c.local, eff: eff, dom: dom, domCorp: domCorp,
+      applied: applied, treatyApplied: treatyApplied, docs: !!s.docs, agree: s.agree,
+      base: base, tax: tax, net: net, corp: corp, local: local, netBase: s.agree === 'net' ? amount : amount,
+      noDocsTax: noDocsTax, effTax: effTax, saving: Math.max(0, noDocsTax - effTax),
+      payDate: pd, due: due, reportDue: reportDue, fx: s.fx
+    };
+  }
+
+  /* ---------------- static display helpers ---------------- */
+  function localBadge(c) { return c.local ? '<span class="badge">' + (state.lang === 'ko' ? '지방소득세 포함' : 'Local tax included') + '</span>' : '<span class="badge warn">' + (state.lang === 'ko' ? '지방소득세 별도 +10%' : 'Local tax separate +10%') + '</span>'; }
+  function rateCellTxt(o) { return fmtPct(o.rate) + (o.note ? ' <span class="muted">' + esc(o.note) + '</span>' : ''); }
+
+  /* ---------------- main render ---------------- */
+  function render() {
+    readInputs(); saveState();
+    var s = state, c = C(s.country);
+    var pro = isPro();
+    $('proBadge').hidden = !pro;
+    $('intKindWrap').hidden = s.income !== 'int';
+    $('amountHint').textContent = s.agree === 'net' ? t('h.amount.net') : t('h.amount');
+
+    // opt note
+    var optNote = $('optNote'); var inc = c[s.income] || c.div; var opt = inc.opts[Math.min(s.optIdx, inc.opts.length - 1)] || inc.opts[0];
+    var cond = state.lang === 'ko' ? opt.cond_ko : opt.cond_en;
+    optNote.className = 'rate-note' + (cond ? '' : ' off');
+    optNote.textContent = cond ? (cond) : (state.lang === 'ko' ? '이 유형은 추가 요건이 없는 세율입니다.' : 'No further condition for this line.');
+
+    // gate?
+    var gate = (!c.free || s.agree === 'net') && !pro;
+    $('proGate').hidden = !gate;
+    $('resultMain').hidden = gate;
+    if (gate) {
+      $('proGateTitle').textContent = !c.free ? (state.lang === 'ko' ? c.ko + ' 세율은 Treaty WHT Pro에 포함됩니다' : c.en + ' rates are included in Treaty WHT Pro')
+        : t('gate.title');
+      $('proGateBody').textContent = !c.free ? t('gate.body') : (state.lang === 'ko' ? '세후 순액 약정(Gross-up) 역산은 Pro 기능입니다. "지급총액 기준"으로 바꾸면 무료로 같은 세율·세액을 볼 수 있습니다.' : 'Net-of-tax (gross-up) back-calculation is a Pro feature. Switch to "Gross amount" to see the rate and tax for free.');
+      // still fill blurred previews below for when unlocked? render main hidden anyway
+      renderMain(calc(s)); renderProSections(calc(s));
+      lastResult = calc(s);
+      buildPrintReport(lastResult);
+      $('flag').hidden = true;
+      return;
+    }
+
+    var res = calc(s); lastResult = res;
+    renderMain(res);
+    renderProSections(res);
+    buildPrintReport(res);
+    $('flag').hidden = true;
+  }
+
+  function saveState() {
+    var x = { country: state.country, income: state.income, optIdx: state.optIdx, amount: state.amount, payDate: state.payDate, intKind: state.intKind, docs: state.docs, agree: state.agree, fx: state.fx };
+    store(K_IN, x);
+  }
+
+  function renderMain(res) {
+    var ko = state.lang === 'ko'; var c = res.c;
+    $('kRate').textContent = fmtPct(res.applied);
+    $('kRateSub').textContent = res.treatyApplied
+      ? (res.localIncl
+          ? (ko ? '조약 상한 ' + fmtPct(res.r) + ' · 지방소득세 포함' : 'Treaty cap ' + fmtPct(res.r) + ' · local tax included')
+          : (ko ? '조약 ' + fmtPct(res.r) + ' + 지방소득세 ' + fmtPct(res.eff - res.r) + ' (별도 10%)' : 'Treaty ' + fmtPct(res.r) + ' + local ' + fmtPct(res.eff - res.r) + ' (separate 10%)'))
+      : (ko ? '서류 미제출 → 국내법 세율 ' + fmtPct(res.dom) : 'No documents → domestic rate ' + fmtPct(res.dom));
+
+    $('kTax').textContent = fmtWon(res.tax);
+    $('kTaxSub').textContent = (ko ? '과세표준 ' + fmtWon(res.base) + '원 기준' : 'on a base of KRW ' + fmtWon(res.base)) + (res.agree === 'net' ? (ko ? ' (Gross-up 역산)' : ' (grossed up)') : '');
+    $('kNet').textContent = fmtWon(res.net);
+    $('kNetSub').textContent = ko ? ('약 $' + fmtWon(res.net / res.fx) + ' (1 USD = ' + fmtWon(res.fx) + '원)') : ('≈ $' + fmtWon(res.net / res.fx) + ' (1 USD = KRW ' + fmtWon(res.fx) + ')');
+    $('kDue').textContent = fmtDate(res.due);
+    $('kDueSub').textContent = ko ? '지급일이 속하는 달의 다음 달 10일 (법인세법 §98①)' : '10th of the month after payment (CTA §98(1))';
+
+    // banner
+    var b = $('rateBanner'); b.className = 'callout';
+    if (!res.docs) {
+      b.className = 'callout warn';
+      b.innerHTML = ko
+        ? '<b>신청서등을 받지 못해 국내법 세율 ' + fmtPct(res.dom) + '로 원천징수합니다</b>(법인세법 §98의6③). 조약 세율을 적용했다면 ' + fmtPct(res.eff) + ' — 차이 <b>' + fmtWon(res.saving) + '원</b>은 지급 후 경정청구(원천징수한 달의 다음 달 11일부터 5년)로만 돌려받을 수 있습니다.'
+        : '<b>Without the application documents the payer must withhold at the domestic rate ' + fmtPct(res.dom) + '</b> (CTA §98-6(3)). The treaty rate would be ' + fmtPct(res.eff) + ' — the difference of <b>KRW ' + fmtWon(res.saving) + '</b> can only be recovered later by a refund claim (5 years from the 11th of the month after withholding).';
+    } else if (!res.treatyApplied) {
+      b.className = 'callout off';
+      b.innerHTML = ko
+        ? '국내법 세율 ' + fmtPct(res.dom) + '이 조약 상한 ' + fmtPct(res.eff) + '보다 낮아 국내법 세율을 적용합니다(조약 제한세율은 상한입니다).'
+        : 'The domestic rate ' + fmtPct(res.dom) + ' is lower than the treaty ceiling ' + fmtPct(res.eff) + ', so the domestic rate applies (the treaty rate is a ceiling).';
+    } else if (!res.localIncl) {
+      b.className = 'callout warn';
+      b.innerHTML = ko
+        ? '<b>미국은 지방소득세가 별도입니다.</b> 한·미 조약 제1조 대상조세는 소득세·법인세뿐이라(국세청 서이46017-11633) 조약 세율 ' + fmtPct(res.r) + '에 그 10%인 <b>' + fmtPct(res.eff - res.r) + '</b>가 더해져 실효 <b>' + fmtPct(res.eff) + '</b>이 됩니다. 10%→11% · 12%→13.2% · 15%→16.5%.'
+        : '<b>The US adds local income tax separately.</b> Article 1 of the Korea–US treaty covers only income and corporation taxes (NTS 2003-11633), so 10% of the <b>' + fmtPct(res.r) + '</b> treaty rate — <b>' + fmtPct(res.eff - res.r) + '</b> — is added on top, making the effective rate <b>' + fmtPct(res.eff) + '</b>. 10%→11% · 12%→13.2% · 15%→16.5%.';
+    } else {
+      b.innerHTML = ko
+        ? '<b>지방소득세 포함 상한입니다.</b> ' + esc(cName(c)) + ' 조약의 대상조세에 지방소득세(구 주민세)가 들어 있어, 제한세율 <b>' + fmtPct(res.r) + '</b>가 법인세와 지방소득세를 합친 상한입니다. 추가로 지방소득세를 더 떼지 않습니다.'
+        : '<b>The cap includes local income tax.</b> The ' + esc(c.en) + ' treaty covers local income tax (formerly inhabitant tax), so the <b>' + fmtPct(res.r) + '</b> ceiling already includes corporate and local income tax. Nothing is added on top.';
+    }
+
+    // summary table
+    var rows = [];
+    rows.push([ko ? '지급액 (과세표준, 총액)' : 'Payment (gross taxable base)', res.agree === 'net' ? (ko ? '순액 ÷ (1 − ' + fmtPct(res.applied) + ')' : 'net ÷ (1 − ' + fmtPct(res.applied) + ')') : (ko ? '지급총액' : 'gross amount'), fmtWon(res.base)]);
+    rows.push([ko ? '조약 제한세율' : 'Treaty limited rate', fmtPct(res.r) + ' · ' + esc(optLabel(res.opt)), '—']);
+    rows.push([ko ? '적용 세율 (총 부담)' : 'Applied rate (total)', fmtPct(res.applied) + (res.localIncl ? (ko ? ' · 지방소득세 포함' : ' · local included') : (ko ? ' · 지방소득세 별도' : ' · local separate')) + (res.treatyApplied ? '' : (ko ? ' · 국내법' : ' · domestic')), '—']);
+    rows.push([ko ? '총 원천징수세액' : 'Total withholding tax', ko ? '법인세 + 지방소득세 합계 (배분은 아래 Pro)' : 'corporate + local tax (split in Pro panel below)', '<b>' + fmtWon(res.tax) + '</b>']);
+    rows.push([ko ? '실지급액' : 'Net paid', ko ? '지급액 − 세액' : 'gross − tax', fmtWon(res.net)]);
+    rows.push([ko ? 'USD 참고' : 'USD reference', ko ? '1 USD = ' + fmtWon(res.fx) + '원' : '1 USD = KRW ' + fmtWon(res.fx), '$' + fmtWon(res.net / res.fx)]);
+    $('sumBody').innerHTML = rows.map(function (r, i) { return '<tr' + (i === 3 ? ' class="total"' : '') + '><td>' + r[0] + '</td><td class="l"><span class="muted">' + r[1] + '</span></td><td class="num">' + r[2] + '</td></tr>'; }).join('');
+    $('sumNote').innerHTML = ko
+      ? '근거: ' + esc(c.treaty_ko) + '. 세율 출처: ' + esc(c.src_ko) + '. <a href="#splitPanel" style="color:var(--accent)">지방소득세 분해·근거 보기 →</a>'
+      : 'Basis: ' + esc(c.treaty_en) + '. Rates: ' + esc(c.src_en) + '. <a href="#splitPanel" style="color:var(--accent)">Local-tax split and basis →</a>';
+
+    // docs comparison
+    var d = [];
+    d.push([ko ? '서류 없이 지급 (국내법 세율)' : 'Paid without documents (domestic)', fmtPct(res.dom), fmtWon(res.noDocsTax)]);
+    d.push([ko ? '신청서등 제출 후 조약 세율' : 'Treaty rate with documents filed', fmtPct(res.eff), fmtWon(res.effTax)]);
+    d.push([ko ? '차이 (절감액)' : 'Difference (saving)', fmtPct(res.dom - res.eff) + (ko ? 'p' : 'p'), '<b class="pos">' + fmtWon(res.saving) + '</b>']);
+    $('docsBody').innerHTML = d.map(function (r, i) { return '<tr' + (i === 2 ? ' class="total"' : '') + '><td>' + r[0] + '</td><td class="num">' + r[1] + '</td><td class="num">' + r[2] + '</td></tr>'; }).join('');
+    $('docsNote').innerHTML = ko
+      ? '국내법 세율: 배당·사용료·그 밖의 이자 법인세 20% + 지방소득세 2% = 22%, 국가·지자체·내국법인 발행 채권 이자는 14% + 1.4% = 15.4% (법인세법 §98①, 지방세법 §103의52). 서류 없이 원천징수한 뒤에도 원천징수한 달의 다음 달 11일부터 5년 이내 경정청구로 차액을 돌려받을 수 있습니다(§98의6⑤). 지방소득세는 별도 절차입니다.'
+      : 'Domestic rates: dividends, royalties and other interest 20% corporate + 2% local = 22%; interest on government / local / Korean-corporation bonds 14% + 1.4% = 15.4% (CTA §98(1), Local Tax Act §103-52). After withholding without documents, a refund claim is possible within 5 years from the 11th of the month after withholding (§98-6(5)). Local tax is refunded separately.';
+
+    // filing
+    var f = $('filingBody');
+    f.innerHTML =
+      '<table class="tbl tight"><tbody>' +
+      '<tr><td>' + (ko ? '원천징수세액 납부기한' : 'Withholding tax due') + '<br><span class="muted">' + (ko ? '지급일이 속하는 달의 다음 달 10일 · 법인세는 세무서, 지방소득세는 지자체' : '10th of the month after payment · corporate tax to NTS, local tax to the local government') + '</span></td><td class="num"><b>' + fmtDate(res.due) + '</b></td></tr>' +
+      '<tr><td>' + (ko ? '신청서등 세무서 제출기한 (2026-01-01 신설)' : 'File applications with the tax office (new 1 Jan 2026)') + '<br><span class="muted">' + (ko ? '지급 연도의 다음 연도 2월 말일 · 법인세법 §98의6④ · 2026-01-01 이후 제한세율 적용 신청분부터' : 'End of February of the year after payment · CTA §98-6(4) · applications made after 1 Jan 2026') + '</span></td><td class="num"><b>' + fmtDate(res.reportDue) + '</b></td></tr>' +
+      '<tr><td>' + (ko ? '경정청구 기한' : 'Refund claim window') + '<br><span class="muted">' + (ko ? '원천징수한 달의 다음 달 11일부터 5년 (후발적 사유는 안 날부터 3개월)' : '5 years from the 11th of the month after withholding (3 months from discovery for later grounds)') + '</span></td><td class="num">' + (ko ? '5년' : '5 years') + '</td></tr>' +
+      '</tbody></table>';
+    // checklist preview (all 10 items are in the DOM; blurred for free, readable for Pro)
+    var cl = $('checkListPreview');
+    if (cl) cl.innerHTML = checklist(state.lang === 'ko').map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
+    // checklist lock state
+    var veil = $('checkVeil'), blur = $('checkBlur');
+    if (isPro()) { veil.hidden = true; blur.classList.remove('lock-blur'); blur.removeAttribute('aria-hidden'); }
+    else { veil.hidden = false; blur.classList.add('lock-blur'); blur.setAttribute('aria-hidden', 'true'); }
+  }
+
+  function lockVeilHtml(titleKey) {
+    return '<div class="lock-veil"><span class="lk-kicker">Treaty WHT Pro</span><span class="lk-title">' + esc(t(titleKey)) + '</span><span class="lk-row">' +
+      '<a class="btn accent small" href="' + PRODUCT_URL + '?utm_source=webtool&amp;utm_medium=lock&amp;utm_campaign=treaty-wht-calculator" target="_blank" rel="noopener">' + esc(t('cta.buy')) + '</a>' +
+      '<button class="btn ghost small" type="button" data-open-lic>' + esc(t('cta.key')) + '</button></span></div>';
+  }
+  function wrapLock(inner, titleKey) {
+    if (isPro()) return inner;
+    return '<div class="lock-wrap"><div class="lock-blur" aria-hidden="true">' + inner + '</div>' + lockVeilHtml(titleKey) + '</div>';
+  }
+
+  /* ---------------- pro sections ---------------- */
+  function grossTableHtml(res, netBase) {
+    var ko = state.lang === 'ko';
+    var gExact = netBase / (1 - res.applied / 100);
+    var gross = Math.round(gExact); var tax = Math.round(gExact * res.applied / 100); var corp = Math.round(tax / 1.1); var local = tax - corp;
+    var rows = [];
+    rows.push([ko ? '① 세후 약정 순액' : '① Net amount agreed', fmtWon(netBase)]);
+    rows.push([ko ? '② 적용 세율 (총 부담)' : '② Applied rate (total)', fmtPct(res.applied) + ' ' + (ko ? '(조약 ' + fmtPct(res.r) + (res.localIncl ? ' · 지방세 포함' : ' · 지방세 별도') + ')' : '(treaty ' + fmtPct(res.r) + (res.localIncl ? ' · local included' : ' · local separate') + ')')]);
+    rows.push([ko ? '③ 과세표준(총액) = ① ÷ (1 − ②)' : '③ Taxable base (gross) = ① ÷ (1 − ②)', '<b>' + fmtWon(gross) + '</b>']);
+    rows.push([ko ? '④ 법인세 (' + fmtPct(corp / gross * 100) + ')' : '④ Corporate tax (' + fmtPct(corp / gross * 100) + ')', fmtWon(corp)]);
+    rows.push([ko ? '⑤ 지방소득세 (' + fmtPct(local / gross * 100) + ')' : '⑤ Local income tax (' + fmtPct(local / gross * 100) + ')', fmtWon(local)]);
+    rows.push([ko ? '⑥ 원천징수세액 합계 = ④ + ⑤ = ③ − ①' : '⑥ Total withholding = ④ + ⑤ = ③ − ①', '<b>' + fmtWon(tax) + '</b>']);
+    rows.push([ko ? '⑦ 검산: ③ × ' + fmtPct(res.applied) : '⑦ Check: ③ × ' + fmtPct(res.applied), fmtWon(Math.round(gross * res.applied / 100))]);
+    rows.push([ko ? '⑧ 지급자 총부담 (③)' : '⑧ Total cost to payer (③)', fmtWon(gross)]);
+    var h = '<table class="tbl tight"><thead><tr><th>' + (ko ? 'Gross-up 단계' : 'Gross-up step') + '</th><th>' + (ko ? '금액 (원)' : 'Amount (KRW)') + '</th></tr></thead><tbody>' +
+      rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td class="num">' + r[1] + '</td></tr>'; }).join('') + '</tbody></table>';
+    // sensitivity
+    var rates = [5, 10, 12, 15, 20, 22];
+    h += '<p class="qs" style="margin-top:12px"><b>' + (ko ? '민감도 — 같은 순액 ' + fmtWon(netBase) + '원, 세율별 과세표준과 세액' : 'Sensitivity — same net KRW ' + fmtWon(netBase) + ', by rate') + '</b></p>';
+    h += '<div class="scroll-x"><table class="tbl tight"><thead><tr><th>' + (ko ? '적용 세율' : 'Rate') + '</th><th>' + (ko ? '과세표준(총액)' : 'Taxable base') + '</th><th>' + (ko ? '원천징수세액' : 'Withholding tax') + '</th><th>' + (ko ? '법인세' : 'Corporate') + '</th><th>' + (ko ? '지방소득세' : 'Local') + '</th></tr></thead><tbody>' +
+      rates.map(function (rp) {
+        var g = netBase / (1 - rp / 100); var tx = Math.round(g * rp / 100); var cp = Math.round(tx / 1.1);
+        return '<tr' + (Math.abs(rp - res.applied) < 0.001 ? ' class="cur"' : '') + '><td class="num">' + fmtPct(rp) + '</td><td class="num">' + fmtWon(g) + '</td><td class="num">' + fmtWon(tx) + '</td><td class="num">' + fmtWon(cp) + '</td><td class="num">' + fmtWon(tx - cp) + '</td></tr>';
+      }).join('') + '</tbody></table></div>';
+    h += '<p class="qs">' + (ko ? '공식: 과세표준 = 순액 ÷ (1 − 적용세율) · 세액 = 과세표준 × 적용세율. 법인세·지방소득세 배분은 합계세액을 10:1로 나눈 참고값(지방소득세 = 법인세액의 10%, 지방세법 §103의52)입니다. 원 미만 단수·신고서 배분은 실무 확인이 필요합니다.' : 'Formula: base = net ÷ (1 − rate); tax = base × rate. The corporate/local split divides the total 10:1 as a reference (local tax = 10% of corporate tax, Local Tax Act §103-52). Rounding and return allocation need practice-level confirmation.') + '</p>';
+    return h;
+  }
+
+  function splitTableHtml(res) {
+    var ko = state.lang === 'ko'; var c = res.c;
+    var h = '<div class="scroll-x"><table class="tbl tight"><thead><tr><th>' + (ko ? '구분' : 'Component') + '</th><th>' + (ko ? '세율 (과세표준 대비)' : 'Rate (of base)') + '</th><th>' + (ko ? '금액 (원)' : 'Amount (KRW)') + '</th></tr></thead><tbody>';
+    h += '<tr><td>' + (ko ? '법인세 (국세)' : 'Corporate tax (national)') + '</td><td class="num">' + fmtPct(res.base ? res.corp / res.base * 100 : 0) + '</td><td class="num">' + fmtWon(res.corp) + '</td></tr>';
+    h += '<tr><td>' + (ko ? '지방소득세 (법인세액의 10%)' : 'Local income tax (10% of corporate tax)') + '</td><td class="num">' + fmtPct(res.base ? res.local / res.base * 100 : 0) + '</td><td class="num">' + fmtWon(res.local) + '</td></tr>';
+    h += '<tr class="total"><td>' + (ko ? '합계 = 총 원천징수세액' : 'Total = withholding tax') + '</td><td class="num">' + fmtPct(res.applied) + '</td><td class="num">' + fmtWon(res.tax) + '</td></tr></tbody></table></div>';
+    var basis;
+    if (!res.treatyApplied) {
+      basis = ko ? '국내법 세율이 적용된 경우: 법인세 ' + fmtPct(res.domCorp) + ' + 지방소득세 ' + fmtPct(res.domCorp * 0.1) + ' = ' + fmtPct(res.dom) + ' (법인세법 §98①, 지방세법 §103의52).'
+        : 'Domestic rate applied: corporate ' + fmtPct(res.domCorp) + ' + local ' + fmtPct(res.domCorp * 0.1) + ' = ' + fmtPct(res.dom) + ' (CTA §98(1), Local Tax Act §103-52).';
+    } else if (!res.localIncl) {
+      basis = ko
+        ? '<b>지방소득세 별도(미국).</b> 한·미 조약 제1조의 대상조세는 소득세와 법인세뿐이고 주민세(현 지방소득세)가 빠져 있습니다. 국세청은 주민세를 별도로 징수한다고 회신했습니다(서이46017-11633, 2003). 그래서 조약 세율 ' + fmtPct(res.r) + '로 법인세를 원천징수하고, 그 10%인 ' + fmtPct(res.r * 0.1) + '를 지방소득세로 더해 합계 ' + fmtPct(res.eff) + '가 됩니다. <b>' + esc(c.treaty_ko) + '</b> · ' + esc(c.src_ko)
+        : '<b>Local income tax separate (US).</b> Article 1 of the Korea–US treaty covers only income tax and corporation tax; inhabitant tax (now local income tax) is not covered, and the NTS confirmed it is collected separately (2003-11633). So the ' + fmtPct(res.r) + ' treaty rate is withheld as corporate tax and 10% of it (' + fmtPct(res.r * 0.1) + ') is added as local income tax — ' + fmtPct(res.eff) + ' in total. <b>' + esc(c.treaty_en) + '</b> · ' + esc(c.src_en);
+    } else {
+      basis = ko
+        ? '<b>지방소득세 포함 상한.</b> ' + esc(c.ko) + ' 조약은 대상조세에 지방소득세(구 주민세) 또는 지방자치단체가 부과하는 소득세를 포함하므로, 제한세율 ' + fmtPct(res.r) + ' 자체가 법인세와 지방소득세를 합친 상한입니다. 합계 상한을 맞추려면 합계 세액을 10:1로 배분(법인세 ' + fmtPct(res.r / 1.1) + ' + 지방소득세 ' + fmtPct(res.r / 11) + ')하면 합계 ' + fmtPct(res.r) + '이 됩니다. <b>' + esc(c.treaty_ko) + '</b> · ' + esc(c.src_ko)
+        : '<b>Local income tax included in the cap.</b> The ' + esc(c.en) + ' treaty covers local income tax (formerly inhabitant tax) or income taxes imposed by political subdivisions, so the ' + fmtPct(res.r) + ' ceiling is the combined cap for corporate and local income tax. To stay within it, allocate the total 10:1 — corporate ' + fmtPct(res.r / 1.1) + ' + local ' + fmtPct(res.r / 11) + ' — which sums to ' + fmtPct(res.r) + '. <b>' + esc(c.treaty_en) + '</b> · ' + esc(c.src_en);
+    }
+    h += '<p class="qs" style="margin-top:10px">' + basis + '</p>';
+    if (c.code === 'IN') {
+      h += '<p class="qs" style="color:var(--amber)">' + (ko ? '주의: PwC Tax Summaries는 인도에 지방소득세 별도(각주 2)를 표기하나, 국세청 서면-2022-국제세원-3910(2023-02-23)과 기획재정부 조세정책과-141(2020-02-05)은 한·인도 조약 대상조세에 지방소득세가 포함된다고 해석합니다. 실무에서는 관할 세무서·세무사 확인이 필요합니다.' : 'Note: PwC Tax Summaries flags India with a separate local tax (note 2), while NTS ruling 2022-3910 (23 Feb 2023) and MOEF 2020-02-05 read the Korea–India treaty as including local income tax. Confirm with the district tax office or your tax adviser.') + '</p>';
+    }
+    if (c.note_ko || c.note_en) {
+      h += '<p class="qs">' + esc(ko ? (c.note_ko || '') : (c.note_en || '')) + '</p>';
+    }
+    return h;
+  }
+
+  function compareTableHtml(res) {
+    var ko = state.lang === 'ko'; var inc = res.income;
+    var rows = T.countries.map(function (c) {
+      var incd = c[inc] || c.div; var o = incd.opts[0]; var eff = c.local ? o.rate : o.rate * 1.1;
+      return { c: c, r: o.rate, eff: eff };
+    }).sort(function (a, b) { return a.eff - b.eff; });
+    var h = '<div class="scroll-x"><table class="tbl tight"><thead><tr><th>' + (ko ? '국가' : 'Country') + '</th><th>' + (ko ? '조약 세율' : 'Treaty rate') + '</th><th>' + (ko ? '지방소득세' : 'Local tax') + '</th><th>' + (ko ? '실효세율' : 'Effective') + '</th><th>' + (ko ? '세액 (원)' : 'Tax (KRW)') + '</th><th>' + (ko ? '차이' : 'Diff') + '</th></tr></thead><tbody>';
+    rows.forEach(function (x) {
+      var tx = Math.round(res.base * x.eff / 100);
+      var diff = tx - res.tax;
+      h += '<tr' + (x.c.code === res.c.code ? ' class="cur"' : '') + '><td>' + esc(cName(x.c)) + (x.c.free ? '' : ' <span class="badge warn">Pro</span>') + '</td><td class="num">' + fmtPct(x.r) + '</td><td>' + (x.c.local ? (ko ? '포함' : 'incl.') : (ko ? '별도' : 'sep.')) + '</td><td class="num">' + fmtPct(x.eff) + '</td><td class="num">' + fmtWon(tx) + '</td><td class="num">' + (diff === 0 ? '—' : (diff > 0 ? '+' : '−') + fmtWon(Math.abs(diff))) + '</td></tr>';
+    });
+    h += '</tbody></table></div>';
+    h += '<p class="qs">' + (ko ? '각 국가의 첫 번째(요건 충족 시) 세율 기준. 같은 지급총액 ' + fmtWon(res.base) + '원 기준.' : 'First (lowest, conditions met) rate of each country, on the same base of KRW ' + fmtWon(res.base) + '.') + '</p>';
+    return h;
+  }
+
+  function matrixHtml(res) {
+    var ko = state.lang === 'ko';
+    var h = '<div class="matrix-filter"><label for="mxFilter" class="sr-only">' + (ko ? '국가 검색' : 'Filter') + '</label><input id="mxFilter" type="text" placeholder="' + (ko ? '국가 이름으로 검색 (예: 오스트리아, Austria)' : 'Filter by country (e.g. Austria)') + '" autocomplete="off"><span class="muted" id="mxCount" style="font-size:11.5px"></span></div>';
+    h += '<div class="scroll-x"><table class="tbl tight" id="mxTable"><thead><tr><th>' + (ko ? '조약국' : 'Partner') + '</th><th>' + (ko ? '배당' : 'Dividends') + '</th><th>' + (ko ? '이자' : 'Interest') + '</th><th>' + (ko ? '사용료' : 'Royalties') + '</th><th>' + (ko ? '지방세' : 'Local') + '</th></tr></thead><tbody>';
+    T.matrix.forEach(function (m) {
+      var hasDetail = CODES.indexOf(m.code) >= 0;
+      var localTxt = m.flag ? (ko ? '별도?‡' : 'sep.?‡') : (ko ? '포함' : 'incl.');
+      h += '<tr data-mx="' + esc((m.ko + ' ' + m.en + ' ' + m.code).toLowerCase()) + '"' + (hasDetail ? ' style="background:#f6faf7"' : '') + '><td>' + esc(ko ? m.ko : m.en) + ' <span class="muted">' + esc(m.code) + (hasDetail ? ' · ' + (ko ? '상세' : 'detailed') : '') + '</span></td><td class="num">' + esc(m.div) + '</td><td class="num">' + esc(m.int) + '</td><td class="num">' + esc(m.roy) + '</td><td>' + localTxt + '</td></tr>';
+    });
+    h += '</tbody></table></div>';
+    h += '<p class="qs">' + (ko ? '출처: PwC Tax Summaries — Korea corporate withholding taxes (2026-01 기준 표) 표기값. "5/10"은 요건 충족 시 낮은 세율, "그 밖"은 높은 세율입니다. ‡ = PwC가 지방소득세 별도(각주 2)로 표시한 국가 — 미국 외에는 국세청 해석이 다를 수 있어(예: 인도는 포함) 조약 원문·세무사 확인이 필요합니다. 룩셈부르크 사용료는 2013 개정의정서·안세회계법인 기준 5/10으로 보정했습니다.' : 'Source: PwC Tax Summaries — Korea corporate withholding taxes (table as of January 2026). "5/10" = lower rate when conditions are met, otherwise the higher rate. ‡ = countries PwC flags with separate local income tax (note 2); outside the US the NTS reading may differ (e.g. India is included), so check the treaty text with your adviser. Luxembourg royalties corrected to 5/10 per the 2013 protocol and Anse Accounting.') + '</p>';
+    return h;
+  }
+
+  function renderProSections(res) {
+    var ko = state.lang === 'ko';
+    // gross-up
+    var netBase = res.agree === 'net' ? state.amount : (state.amount || 0);
+    var gi = grossTableHtml(res, netBase);
+    $('grossBody').innerHTML = wrapLock(gi, 'gross.h4');
+    // split
+    $('splitBody').innerHTML = wrapLock(splitTableHtml(res), 'split.h4');
+    // compare: free → blurred full; pro → full + matrix
+    var cmp = compareTableHtml(res);
+    if (isPro()) {
+      $('compareBody').innerHTML = cmp + '<div style="margin-top:16px">' + matrixHtml(res) + '</div>';
+      var f = $('mxFilter');
+      if (f) f.addEventListener('input', function () {
+        var q = f.value.trim().toLowerCase(); var n = 0;
+        Array.prototype.forEach.call(document.querySelectorAll('#mxTable tbody tr'), function (tr) {
+          var hit = !q || tr.getAttribute('data-mx').indexOf(q) >= 0; tr.hidden = !hit; if (hit) n++;
+        });
+        $('mxCount').textContent = n + (ko ? '개국' : ' partners');
+      });
+      $('mxCount').textContent = T.matrix.length + (ko ? '개국' : ' partners');
+    } else {
+      $('compareBody').innerHTML = '<div class="lock-wrap"><div class="lock-blur" aria-hidden="true">' + cmp + '</div>' + lockVeilHtml('cmp.h4') + '</div>';
+    }
+    // print note
+    $('printNote').textContent = isPro() ? t('print.note') : t('print.need');
+  }
+
+  /* ---------------- print report ---------------- */
+  function checklist(ko) {
+    if (ko) return [
+      '지급 상대국의 조약 제한세율과 요건(지분율·보유기간·소득 유형)을 조문 원문으로 확인했다.',
+      '실질귀속자(외국 법인)에게서 지급 전에 「제한세율 적용신청서」와 실질귀속자 증빙(거주자증명서 등)을 받았다 (법인세법 §98의6①).',
+      '증빙서류의 유효기간과 내용 변경 여부를 확인했다 — 신청서는 낸 날부터 3년 유효, 내용이 바뀌면 다음 지급 전에 재제출 (시행령 §138의7⑥).',
+      '국외투자기구를 통해 지급하면 국외투자기구 신고서(투자자 국가별 현황 포함)를 함께 받았다 (§98의6②).',
+      '지급일 현재 적용 세율을 지방소득세 포함/별도로 구분해 확인했다 — 미국은 별도(조약 세율 × 1.1).',
+      '서류가 없거나 미비하면 국내법 세율(22% 또는 15.4%)로 원천징수하고 보완을 요청했다 (§98의6③).',
+      '지급일이 속하는 달의 다음 달 10일까지 법인세(세무서)와 지방소득세(지방자치단체)를 납부했다 (§98①, 지방세법 §103의52).',
+      '지급 연도의 다음 연도 2월 말일까지 신청서등·국외투자기구 신고서를 관할 세무서장에게 제출했다 (§98의6④, 2026-01-01 신설).',
+      '제출·보관 증빙을 정리했다 — 제출받은 서류는 원천징수 납부기한 다음 날부터 5년 보관 (시행령 §138의7⑧).',
+      '제한세율을 잘못 적용했거나 적용받지 못했다면 원천징수한 달의 다음 달 11일부터 5년 이내 경정청구 (§98의6⑤) — 지방소득세는 별도 절차.'
+    ];
+    return [
+      'Checked the partner’s treaty ceiling and conditions (ownership, holding period, income type) against the treaty text.',
+      'Received the reduced-rate application and beneficial-ownership evidence (e.g. certificate of residence) from the beneficial owner before payment (CTA §98-6(1)).',
+      'Checked the validity and any change in the documents — an application is valid for 3 years and must be resubmitted before the next payment if facts change (Enforcement Decree §138-7(6)).',
+      'Where payment goes through an overseas investment vehicle (OIV), obtained the OIV report including investor-country details (§98-6(2)).',
+      'Confirmed whether the rate on the payment date includes or excludes local income tax — the US adds it separately (treaty rate × 1.1).',
+      'Without valid documents, withheld at the domestic rate (22% or 15.4%) and requested the missing documents (§98-6(3)).',
+      'Paid corporate tax (tax office) and local income tax (local government) by the 10th of the month after payment (CTA §98(1); Local Tax Act §103-52).',
+      'Filed the applications and OIV reports with the competent district tax office by the end of February of the following year (§98-6(4), new from 1 Jan 2026).',
+      'Kept records — documents must be retained for 5 years from the day after the withholding due date (Enforcement Decree §138-7(8)).',
+      'If the treaty rate was misapplied or not applied, claim a refund within 5 years from the 11th of the month after withholding (§98-6(5)) — local tax is refunded separately.'
+    ];
+  }
+
+  function buildPrintReport(res) {
+    var ko = state.lang === 'ko'; var c = res.c;
+    var now = new Date();
+    var gen = fmtDate(now);
+    var foot = function (n) { return '<div class="pr-foot"><span>RosyBloom Studio · Korea Treaty WHT &amp; Gross-Up Calculator · rosybloomstudio.com/2027-planner-generator/treaty-wht-calculator/</span><span>' + n + ' / 4</span></div>'; };
+    var disclaim = '<div class="pr-disc">' + esc(t('disc.text')) + '</div>';
+    var p1 = '<section class="pr-page">' +
+      '<div class="pr-muted" style="font-size:8pt;letter-spacing:.14em;text-transform:uppercase">RosyBloom Studio · ' + (ko ? '실무 검토용 리포트' : 'Practical review report') + '</div>' +
+      '<h1>' + (ko ? '조세조약 원천징수 · Gross-up 리포트' : 'Korea Treaty WHT & Gross-Up Report') + '</h1>' +
+      '<p class="pr-muted" style="font-size:9pt">' + (ko ? '생성일 ' : 'Generated ') + gen + ' · ' + (ko ? '법령 확인일 2026-12-20 · 데이터 기준 조약 세율표 2026-10' : 'Statutes checked 2026-12-20 · treaty table Oct 2026') + '</p>' +
+      '<h2>1. ' + (ko ? '입력 조건 · 결과 요약' : 'Inputs · result summary') + '</h2>' +
+      '<table><tbody>' +
+      '<tr><th style="width:34%">' + (ko ? '받는 법인 거주지국' : 'Recipient residence') + '</th><td>' + esc(cName(c)) + ' (' + c.code + ')</td></tr>' +
+      '<tr><th>' + (ko ? '소득 종류' : 'Income type') + '</th><td>' + ({ div: ko ? '배당' : 'Dividends', int: ko ? '이자' : 'Interest', roy: ko ? '사용료' : 'Royalties' }[res.income]) + '</td></tr>' +
+      '<tr><th>' + (ko ? '세부 유형 · 요건' : 'Sub-type · conditions') + '</th><td>' + esc(optLabel(res.opt)) + '</td></tr>' +
+      '<tr><th>' + (ko ? (res.agree === 'net' ? '세후 약정 순액' : '지급총액') : (res.agree === 'net' ? 'Net amount agreed' : 'Gross amount')) + '</th><td>KRW ' + fmtWon(state.amount) + '</td></tr>' +
+      '<tr><th>' + (ko ? '지급일' : 'Payment date') + '</th><td>' + fmtDate(res.payDate) + '</td></tr>' +
+      '<tr><th>' + (ko ? '신청서·증빙 제출 여부' : 'Application & evidence received') + '</th><td>' + (res.docs ? (ko ? '지급 전 제출 받음' : 'Received before payment') : (ko ? '미제출 → 국내법 세율' : 'Not received → domestic rate')) + '</td></tr>' +
+      '<tr><th>' + (ko ? '약정 형태' : 'Agreement') + '</th><td>' + (res.agree === 'net' ? (ko ? '세후 순액 (Gross-up)' : 'Net of tax (gross-up)') : (ko ? '지급총액 기준' : 'Gross amount')) + '</td></tr>' +
+      '</tbody></table>' +
+      '<h2>2. ' + (ko ? '핵심 숫자' : 'Key figures') + '</h2>' +
+      '<div><span class="pr-kpi">' + (ko ? '적용 세율' : 'Applied rate') + '<b>' + fmtPct(res.applied) + '</b>' + (res.localIncl ? (ko ? '지방소득세 포함' : 'local incl.') : (ko ? '지방소득세 별도' : 'local sep.')) + '</span>' +
+      '<span class="pr-kpi">' + (ko ? '총 원천징수세액' : 'Total withholding tax') + '<b>KRW ' + fmtWon(res.tax) + '</b>' + (ko ? '법인세 ' + fmtWon(res.corp) + ' + 지방세 ' + fmtWon(res.local) : 'corp ' + fmtWon(res.corp) + ' + local ' + fmtWon(res.local)) + '</span>' +
+      '<span class="pr-kpi">' + (ko ? '실지급액' : 'Net paid') + '<b>KRW ' + fmtWon(res.net) + '</b>≈ $' + fmtWon(res.net / res.fx) + '</span></div>' +
+      '<table><tbody>' +
+      '<tr><th style="width:34%">' + (ko ? '원천징수세액 납부기한' : 'Withholding tax due') + '</th><td><b>' + fmtDate(res.due) + '</b> — ' + (ko ? '지급일이 속하는 달의 다음 달 10일 (법인세법 §98①)' : '10th of the month after payment (CTA §98(1))') + '</td></tr>' +
+      '<tr><th>' + (ko ? '신청서등 세무서 제출기한' : 'File applications with tax office') + '</th><td><b>' + fmtDate(res.reportDue) + '</b> — ' + (ko ? '지급 연도의 다음 연도 2월 말일 (법인세법 §98의6④, 2026-01-01 신설)' : 'end of February of the following year (CTA §98-6(4), new 1 Jan 2026)') + '</td></tr>' +
+      '<tr><th>' + (ko ? '경정청구' : 'Refund claim') + '</th><td>' + (ko ? '원천징수한 달의 다음 달 11일부터 5년 이내 (§98의6⑤)' : 'within 5 years from the 11th of the month after withholding (§98-6(5))') + '</td></tr>' +
+      '</tbody></table>' +
+      '<p style="font-size:9pt;margin-top:4mm"><b>' + (ko ? '조약 근거: ' : 'Treaty basis: ') + '</b>' + esc(ko ? c.treaty_ko : c.treaty_en) + ' · ' + esc(ko ? c.src_ko : c.src_en) + '</p>' +
+      disclaim + foot(1) + '</section>';
+
+    // page 2
+    var p2 = '<section class="pr-page">' +
+      '<h2>3. ' + (ko ? '세율 근거 · 지방소득세 분해' : 'Rate basis · local-tax split') + '</h2>' +
+      '<table><thead><tr><th>' + (ko ? '구분' : 'Component') + '</th><th>' + (ko ? '세율 (과세표준 대비)' : 'Rate (of base)') + '</th><th>' + (ko ? '금액 (원)' : 'Amount (KRW)') + '</th></tr></thead><tbody>' +
+      '<tr><td>' + (ko ? '법인세 (국세)' : 'Corporate tax (national)') + '</td><td>' + fmtPct(res.base ? res.corp / res.base * 100 : 0) + '</td><td>' + fmtWon(res.corp) + '</td></tr>' +
+      '<tr><td>' + (ko ? '지방소득세 (법인세액의 10%)' : 'Local income tax (10% of corporate)') + '</td><td>' + fmtPct(res.base ? res.local / res.base * 100 : 0) + '</td><td>' + fmtWon(res.local) + '</td></tr>' +
+      '<tr><td><b>' + (ko ? '합계' : 'Total') + '</b></td><td><b>' + fmtPct(res.applied) + '</b></td><td><b>' + fmtWon(res.tax) + '</b></td></tr>' +
+      '</tbody></table>' +
+      '<h3>' + (ko ? '지방소득세 포함 여부' : 'Local income tax treatment') + '</h3>' +
+      '<p>' + (res.localIncl
+        ? (ko ? '<b>포함 상한.</b> ' + esc(c.ko) + ' 조약 대상조세에 지방소득세(구 주민세) 또는 지방자치단체 소득세가 포함 — 제한세율 ' + fmtPct(res.r) + '이 법인세+지방소득세 합계 상한. 합계 상한 유지 배분(참고): 법인세 ' + fmtPct(res.r / 1.1) + ' + 지방소득세 ' + fmtPct(res.r / 11) + ' = ' + fmtPct(res.r) + '.'
+            : '<b>Included cap.</b> The ' + esc(c.en) + ' treaty covers local income tax — the ' + fmtPct(res.r) + ' ceiling is the combined cap. Indicative 10:1 allocation: corporate ' + fmtPct(res.r / 1.1) + ' + local ' + fmtPct(res.r / 11) + ' = ' + fmtPct(res.r) + '.' + ' Local income tax law: 10% of the corporate tax withheld (Local Tax Act §103-52).')
+        : (ko ? '<b>지방소득세 별도(미국).</b> 한·미 조약 제1조 대상조세는 소득세·법인세뿐 — 국세청은 주민세 별도 징수 회신(서이46017-11633, 2003). 조약 세율 ' + fmtPct(res.r) + ' + 그 10% ' + fmtPct(res.r * 0.1) + ' = 실효 ' + fmtPct(res.eff) + '.'
+            : '<b>Local income tax separate (US).</b> Korea–US treaty Art. 1 covers income and corporation taxes only; NTS confirmed inhabitant tax is collected separately (2003-11633). Treaty ' + fmtPct(res.r) + ' + 10% (' + fmtPct(res.r * 0.1) + ') = effective ' + fmtPct(res.eff) + '.')) + '</p>' +
+      '<p style="font-size:9pt">' + esc(ko ? (c.note_ko || '') : (c.note_en || '')) + '</p>' +
+      '<h3>' + (ko ? '서류 미제출 시와 비교 (국내법 세율)' : 'Compared with no documents (domestic rate)') + '</h3>' +
+      '<table><thead><tr><th>' + (ko ? '상황' : 'Scenario') + '</th><th>' + (ko ? '세율' : 'Rate') + '</th><th>' + (ko ? '세액 (원)' : 'Tax (KRW)') + '</th></tr></thead><tbody>' +
+      '<tr><td>' + (ko ? '서류 없이 지급 (법인세 ' + fmtPct(res.domCorp) + ' + 지방소득세 ' + fmtPct(res.domCorp * 0.1) + ')' : 'Without documents (corporate ' + fmtPct(res.domCorp) + ' + local ' + fmtPct(res.domCorp * 0.1) + ')') + '</td><td>' + fmtPct(res.dom) + '</td><td>' + fmtWon(res.noDocsTax) + '</td></tr>' +
+      '<tr><td>' + (ko ? '신청서등 제출 후 조약 세율' : 'Treaty rate with documents') + '</td><td>' + fmtPct(res.eff) + '</td><td>' + fmtWon(res.effTax) + '</td></tr>' +
+      '<tr><td><b>' + (ko ? '차이 (절감액)' : 'Difference (saving)') + '</b></td><td>' + fmtPct(res.dom - res.eff) + '</td><td><b>' + fmtWon(res.saving) + '</b></td></tr></tbody></table>' +
+      '<p style="font-size:8.5pt" class="pr-muted">' + (ko ? '서류가 없으면 제한세율을 적용하지 않고 국내법 세율로 원천징수합니다(법인세법 §98의6③). 초과분은 원천징수한 달의 다음 달 11일부터 5년 이내 경정청구로만 돌려받을 수 있고, 지방소득세는 별도 절차입니다(§98의6⑤).' : 'Without documents the payer withholds at the domestic rate (CTA §98-6(3)). The excess is recoverable only by a refund claim within 5 years from the 11th of the month after withholding; local tax is handled separately (§98-6(5)).') + '</p>' +
+      '<h3>' + (ko ? '절차 순서' : 'Procedure') + '</h3>' +
+      '<ol style="font-size:9pt"><li>' + (ko ? '지급 전: 실질귀속자가 제한세율 적용신청서 + 실질귀속자 증빙을 지급자에게 제출 (§98의6①).' : 'Before payment: beneficial owner gives the application and evidence to the payer (§98-6(1)).') + '</li>' +
+      '<li>' + (ko ? '지급 시: 서류 확인 후 제한세율로 원천징수; 없으면 국내법 세율 (§98의6③).' : 'At payment: check documents and withhold at the treaty rate; otherwise domestic rate (§98-6(3)).') + '</li>' +
+      '<li>' + (ko ? '다음 달 10일까지: 법인세(세무서) + 지방소득세(지자체) 납부 (§98①, 지방세법 §103의52).' : 'By the 10th of next month: pay corporate tax and local income tax (§98(1), Local Tax Act §103-52).') + '</li>' +
+      '<li>' + (ko ? '다음 연도 2월 말일까지: 신청서등·국외투자기구 신고서를 관할 세무서에 제출 (§98의6④ 신설).' : 'By end of February next year: file applications and OIV reports with the district tax office (§98-6(4), new).') + '</li></ol>' +
+      foot(2) + '</section>';
+
+    // page 3 gross-up
+    var netBase = state.amount || 0;
+    var gExact = netBase / (1 - res.applied / 100); var gross = Math.round(gExact); var gtax = Math.round(gExact * res.applied / 100); var gcorp = Math.round(gtax / 1.1); var glocal = gtax - gcorp;
+    var p3 = '<section class="pr-page">' +
+      '<h2>4. ' + (ko ? 'Gross-up 역산 상세 (세후 순액 약정)' : 'Gross-up detail (net-of-tax agreement)') + '</h2>' +
+      '<p style="font-size:9pt">' + (ko ? '공식: 과세표준(총액) = 순액 ÷ (1 − 적용세율) · 원천징수세액 = 과세표준 × 적용세율. 아래 표는 ' + (res.agree === 'net' ? '입력한 세후 순액' : '입력한 금액을 세후 순액으로 약정했다고 가정') + '한 계산입니다.' : 'Formula: taxable base = net ÷ (1 − applied rate); tax = base × rate. The table treats ' + (res.agree === 'net' ? 'the net amount you entered' : 'your entered amount as the net amount agreed') + '.') + '</p>' +
+      '<table><thead><tr><th>' + (ko ? '단계' : 'Step') + '</th><th>' + (ko ? '금액 (원)' : 'Amount (KRW)') + '</th></tr></thead><tbody>' +
+      '<tr><td>' + (ko ? '① 세후 약정 순액' : '① Net agreed') + '</td><td>' + fmtWon(netBase) + '</td></tr>' +
+      '<tr><td>' + (ko ? '② 적용 세율' : '② Applied rate') + '</td><td>' + fmtPct(res.applied) + '</td></tr>' +
+      '<tr><td>' + (ko ? '③ 과세표준(총액) = ① ÷ (1 − ②)' : '③ Taxable base = ① ÷ (1 − ②)') + '</td><td><b>' + fmtWon(gross) + '</b></td></tr>' +
+      '<tr><td>' + (ko ? '④ 법인세' : '④ Corporate tax') + '</td><td>' + fmtWon(gcorp) + '</td></tr>' +
+      '<tr><td>' + (ko ? '⑤ 지방소득세' : '⑤ Local income tax') + '</td><td>' + fmtWon(glocal) + '</td></tr>' +
+      '<tr><td>' + (ko ? '⑥ 원천징수세액 합계 = ④ + ⑤ = ③ − ①' : '⑥ Total withholding = ④ + ⑤ = ③ − ①') + '</td><td><b>' + fmtWon(gtax) + '</b></td></tr>' +
+      '<tr><td>' + (ko ? '⑦ 검산: ③ × ②' : '⑦ Check: ③ × ②') + '</td><td>' + fmtWon(Math.round(gross * res.applied / 100)) + '</td></tr>' +
+      '<tr><td>' + (ko ? '⑧ 지급자 총부담' : '⑧ Total cost to payer') + '</td><td>' + fmtWon(gross) + '</td></tr>' +
+      '</tbody></table>' +
+      '<h3>' + (ko ? '민감도 — 세율별' : 'Sensitivity by rate') + '</h3>' +
+      '<table><thead><tr><th>' + (ko ? '세율' : 'Rate') + '</th><th>' + (ko ? '과세표준' : 'Base') + '</th><th>' + (ko ? '세액' : 'Tax') + '</th><th>' + (ko ? '법인세' : 'Corp.') + '</th><th>' + (ko ? '지방세' : 'Local') + '</th></tr></thead><tbody>' +
+      [5, 10, 12, 15, 20, 22].map(function (rp) { var g = netBase / (1 - rp / 100); var tx = Math.round(g * rp / 100); var cp = Math.round(tx / 1.1); return '<tr><td>' + fmtPct(rp) + '</td><td>' + fmtWon(g) + '</td><td>' + fmtWon(tx) + '</td><td>' + fmtWon(cp) + '</td><td>' + fmtWon(tx - cp) + '</td></tr>'; }).join('') +
+      '</tbody></table>' +
+      '<p style="font-size:8.5pt" class="pr-muted">' + (ko ? '주의: 법인세·지방소득세 배분은 합계 세액을 10:1로 나눈 참고값입니다(지방세법 §103의52). 원 미만 단수 처리와 신고서 배분은 실무상 세부 사항이므로 신고 프로그램·세무사 확인이 필요합니다. 세후 순액 약정은 특수관계 거래에서 이전가격·손금불산입 쟁점이 될 수 있습니다.' : 'Note: the corporate/local split divides the total 10:1 as a reference (Local Tax Act §103-52). Rounding and return allocation are practice details to confirm with your filing software and tax adviser. Net-of-tax agreements with related parties can raise transfer-pricing and deductibility issues.') + '</p>' +
+      foot(3) + '</section>';
+
+    // page 4 checklist + statute + sources
+    var cl = checklist(ko);
+    var p4 = '<section class="pr-page">' +
+      '<h2>5. ' + (ko ? '2026년 신설 — 제출의무 체크리스트 10항목' : 'New in 2026 — 10-item filing checklist') + '</h2>' +
+      '<ol style="font-size:9pt">' + cl.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>' +
+      '<h3>' + (ko ? '조문 발췌 — 법인세법 제98조의6 (2026-01-01 시행)' : 'Statutory extract — Corporate Tax Act §98-6 (in force 1 Jan 2026)') + '</h3>' +
+      '<p style="font-size:8.5pt">' + (ko
+        ? '④ 제1항 또는 제2항에 따라 실질귀속자 또는 국외투자기구로부터 신청서등 및 국외투자기구 신고서를 제출받은 원천징수의무자는 제출받은 신청서등 및 국외투자기구 신고서를 납세지 관할 세무서장에게 해당 국내원천소득 지급일이 속하는 연도의 다음 연도 2월 말일(원천징수의무자가 휴업하거나 폐업한 경우에는 휴업일 또는 폐업일이 속하는 달의 다음다음 달 말일)까지 제출하여야 한다. <신설 2025.12.23>'
+        : '"④ A withholding agent that has received the application and supporting documents (and any OIV report) under paragraph (1) or (2) shall file them with the competent district tax office by the end of February of the year following the year in which the relevant income was paid (where the withholding agent closes or suspends business, by the end of the second month following the month of closure or suspension)." (Added 23 Dec 2025.)') + '</p>' +
+      '<p style="font-size:8.5pt">' + (ko
+        ? '시행일: 법률 제21217호(2025-12-23 공포) 부칙 제1조 — 2026-01-01 시행(제90조 개정규정만 2026-07-01 시행). 부칙 제13조 — 2026-01-01 이후 조세조약에 따른 제한세율 적용을 신청하는 경우부터 적용. 국세청 「2026년 개정세법 해설」 적용시기 "2026.1.1. 이후 제한세율 적용 신청분부터". 비거주자 개인은 소득세법 §156의6④에 같은 의무.'
+        : 'Effective date: Act No. 21217 (promulgated 23 Dec 2025), Addenda Art. 1 — in force 1 Jan 2026 (only the amended Art. 90 on 1 Jul 2026); Addenda Art. 13 applies it to treaty-rate applications made after 1 Jan 2026. NTS 2026 Tax Reform Guide: applications from 1 Jan 2026. Non-resident individuals: Income Tax Act §156-6(4).') + '</p>' +
+      '<h3>' + (ko ? '출처' : 'Sources') + '</h3>' +
+      '<p style="font-size:8pt">' + (ko
+        ? '법인세법 §98①·§98의6, 시행령 §138의7, 소득세법 §156①·§156의6④, 지방세법 §103의52 (국가법령정보센터) · 국세청 「2026년 개정세법 해설」 p.70 · 국세청 조세조약 제한세율 요약표(2025-08) · 안세회계법인 국제조세센터(2026-10-24, 수정 10-28) · 회계법인 리파인드(2026-11-25 수정) · PwC Tax Summaries(2026-06-04 검토) · 김·장(2026-03-31) · 국세청 서면-2020-국제세원-2515 · 서이46017-11633(2003) · 서면-2022-국제세원-3910(2023-02-23) · 기획재정부 조세정책과-141(2020-02-05) · 한-베트남 제2의정서(조약 제2466호) · 한-인도 개정협정(2016) · 한-룩셈부르크 의정서(2013).'
+        : 'Corporate Tax Act §98(1), §98-6; Enforcement Decree §138-7; Income Tax Act §156(1), §156-6(4); Local Tax Act §103-52 (Korean Law Information Center) · NTS 2026 Tax Reform Guide p.70 · NTS treaty rate summary (Aug 2025) · Anse Accounting (24 Oct 2026) · Refined Accounting Corp. (25 Nov 2026) · PwC Tax Summaries (4 Jun 2026) · Kim & Chang (31 Mar 2026) · NTS rulings 2020-2515, 2003-11633, 2022-3910; MOEF 2020-02-05 · Korea–Vietnam second protocol (Treaty 2466) · Korea–India agreement (2016) · Korea–Luxembourg protocol (2013).') + '</p>' +
+      disclaim + foot(4) + '</section>';
+
+    $('printReport').innerHTML = p1 + p2 + p3 + p4;
+  }
+
+  /* ---------------- summary text ---------------- */
+  function summaryText() {
+    var res = lastResult || calc(readInputs()); var ko = state.lang === 'ko'; var c = res.c;
+    var lines = [
+      [ko ? '도구' : 'Tool', 'Korea Treaty WHT & Gross-Up Calculator (RosyBloom Studio)'],
+      [ko ? '국가' : 'Country', cName(c) + ' (' + c.code + ')'],
+      [ko ? '소득 종류' : 'Income', { div: ko ? '배당' : 'Dividends', int: ko ? '이자' : 'Interest', roy: ko ? '사용료' : 'Royalties' }[res.income] + ' · ' + optLabel(res.opt)],
+      [ko ? '조약 제한세율' : 'Treaty rate', fmtPct(res.r) + (res.localIncl ? (ko ? ' (지방소득세 포함)' : ' (local incl.)') : (ko ? ' (지방소득세 별도)' : ' (local sep.)'))],
+      [ko ? '적용 세율' : 'Applied rate', fmtPct(res.applied)],
+      [ko ? '과세표준' : 'Base', 'KRW ' + fmtWon(res.base)],
+      [ko ? '총 원천징수세액' : 'Total WHT', 'KRW ' + fmtWon(res.tax) + ' (' + (ko ? '법인세 ' : 'corp ') + fmtWon(res.corp) + ' + ' + (ko ? '지방세 ' : 'local ') + fmtWon(res.local) + ')'],
+      [ko ? '실지급액' : 'Net paid', 'KRW ' + fmtWon(res.net) + ' ≈ $' + fmtWon(res.net / res.fx)],
+      [ko ? '납부기한' : 'Payment due', fmtDate(res.due)],
+      [ko ? '신청서등 세무서 제출기한' : 'Tax-office filing due', fmtDate(res.reportDue) + (ko ? ' (지급 연도 다음 해 2월 말일 · 법인세법 §98의6④)' : ' (end of Feb next year · CTA §98-6(4))')],
+      [ko ? '서류 미제출 시' : 'Without documents', fmtPct(res.dom) + ' · KRW ' + fmtWon(res.noDocsTax) + (ko ? ' (차이 ' : ' (diff ') + fmtWon(res.saving) + ')'],
+      [ko ? '면책' : 'Disclaimer', t('disc.text')]
+    ];
+    return lines.map(function (x) { return x[0] + ': ' + x[1]; }).join('\n');
+  }
+  function copyText(txt, btn) {
+    function done() { if (btn) { var o = btn.textContent; btn.textContent = t('btn.copied'); setTimeout(function () { btn.textContent = t('btn.copy'); }, 1400); } }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () { fallbackCopy(txt); done(); });
+    else { fallbackCopy(txt); done(); }
+  }
+  function fallbackCopy(txt) { var ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} ta.remove(); }
+
+  /* ---------------- language ---------------- */
+  function applyLang(lang) {
+    state.lang = lang; try { localStorage.setItem(K_LANG, lang); } catch (e) {}
+    document.documentElement.lang = lang;
+    Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) { el.textContent = t(el.getAttribute('data-i18n')); });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-i18n-html]'), function (el) { el.innerHTML = t(el.getAttribute('data-i18n-html')); });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-lb]'), function (el) { el.hidden = el.getAttribute('data-lb') !== lang; });
+    $('langKo').setAttribute('aria-pressed', lang === 'ko' ? 'true' : 'false');
+    $('langEn').setAttribute('aria-pressed', lang === 'en' ? 'true' : 'false');
+    document.title = lang === 'ko'
+      ? '조세조약 원천징수 · Gross-up 계산기 (2026) — 13개국 제한세율·지방소득세·제출의무'
+      : 'Korea Treaty Withholding Tax & Gross-Up Calculator (2026) — 13 treaty partners, local tax, 2026 filing duty';
+    // rebuild dynamic selects labels
+    rebuildOptions(true);
+    if (lastResult || $('amount')) render();
+  }
+
+  /* ---------------- licence ---------------- */
+  function setPro(p) { if (p) store(K_PRO, p); else { try { localStorage.removeItem(K_PRO); } catch (e) {} } render(); }
+  function showLic(kind, html) { var el = $('licStatus'); if (!el) return; el.className = 'lic-status show ' + kind; el.innerHTML = html; }
+  function openLic() { $('licModal').hidden = false; $('licOff').hidden = !isPro(); setTimeout(function () { $('licKey').focus(); }, 30); }
+  function closeLic() { $('licModal').hidden = true; }
+  function verifyKey(key) {
+    if (!PRODUCT_ID) return Promise.reject(new Error(t('lic.noProduct')));
+    var body = 'product_id=' + encodeURIComponent(PRODUCT_ID) + '&license_key=' + encodeURIComponent(key) + '&increment_uses_count=false';
+    return fetch('https://api.gumroad.com/v2/licenses/verify', {
+      method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'application/json' }, body: body
+    }).then(function (res) { return res.json().then(function (d) { return { res: res, data: d }; }); }).then(function (x) {
+      var d = x.data || {};
+      if (!x.res.ok || !d.success) { var e = new Error(d.message || ('HTTP ' + x.res.status)); e.wrongProduct = true; throw e; }
+      var p = d.purchase || {};
+      if (p.refunded) throw new Error(t('lic.refunded'));
+      if (p.chargebacked) throw new Error(t('lic.chargebacked'));
+      if (p.subscription_ended_at) throw new Error(t('lic.ended'));
+      if (p.subscription_failed_at) throw new Error(t('lic.failed'));
+      return { ok: true, key: key, email: p.email || '', verifiedAt: Date.now(), saleId: p.sale_id || '', productId: PRODUCT_ID, lifetime: true };
+    });
+  }
+  function activate(key) {
+    key = String(key || '').trim();
+    if (!key) { showLic('err', esc(t('lic.empty'))); return; }
+    showLic('info', esc(t('lic.checking')));
+    verifyKey(key).then(function (p) {
+      setPro(p); showLic('ok', '<b>' + esc(t('lic.ok')) + '</b> ' + esc(p.email || '')); $('licKey').value = ''; $('licOff').hidden = false;
+      setTimeout(closeLic, 900);
+    }).catch(function (err) {
+      var msg = (err && err.message) ? err.message : 'Error';
+      if (/Failed to fetch|NetworkError|Load failed/i.test(msg)) msg = t('lic.net');
+      showLic('err', '<b>' + esc(t('lic.bad')) + '</b><br>' + esc(msg));
+    });
+  }
+
+  /* ---------------- URL params & events ---------------- */
+  function applyQuery() {
+    var q = {}; location.search.replace(/^\?/, '').split('&').forEach(function (kv) { if (!kv) return; var a = kv.split('='); q[decodeURIComponent(a[0])] = decodeURIComponent((a[1] || '').replace(/\+/g, ' ')); });
+    if (q.c && C(q.c).code === q.c) state.country = q.c;
+    if (q.i && /^(div|int|roy)$/.test(q.i)) state.income = q.i;
+    if (q.o !== undefined) state.optIdx = parseInt(q.o, 10) || 0;
+    if (q.a !== undefined) state.amount = Math.max(0, parseFloat(q.a) || 0);
+    if (q.d) state.payDate = q.d;
+    if (q.k) state.intKind = q.k;
+    if (q.docs !== undefined) state.docs = q.docs !== '0';
+    if (q.ag) state.agree = q.ag;
+    if (q.fx) state.fx = parseFloat(q.fx) || 1450;
+    if (q.lang && (q.lang === 'ko' || q.lang === 'en')) state.lang = q.lang;
+    if (q.demo === '1') { state.country = 'JP'; state.income = 'div'; state.optIdx = 0; state.amount = 100000000; state.agree = 'gross'; state.docs = true; }
+  }
+
+  function init() {
+    var saved = load(K_IN); if (saved) { Object.keys(saved).forEach(function (k) { if (saved[k] !== undefined && saved[k] !== null) state[k] = saved[k]; }); }
+    var lg = null; try { lg = localStorage.getItem(K_LANG); } catch (e) {}
+    if (lg === 'ko' || lg === 'en') state.lang = lg;
+    applyQuery();
+    writeInputs();
+    // default payDate = today if none saved
+    if (!state.payDate) { var d = new Date(); state.payDate = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); $('payDate').value = state.payDate; }
+
+    // events
+    $('country').addEventListener('change', function () { state.optIdx = 0; rebuildOptions(false); render(); });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-income]'), function (b) { b.addEventListener('click', function () { state.income = b.getAttribute('data-income'); setSeg('[data-income]', 'data-income', state.income); state.optIdx = 0; rebuildOptions(false); render(); }); });
+    $('opt').addEventListener('change', function () { state.optIdx = parseInt(this.value, 10) || 0; render(); });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-agree]'), function (b) { b.addEventListener('click', function () { state.agree = b.getAttribute('data-agree'); setSeg('[data-agree]', 'data-agree', state.agree); render(); }); });
+    ['amount', 'payDate', 'intKind', 'docs', 'fx'].forEach(function (id) { var el = $(id); if (el) { el.addEventListener('input', render); el.addEventListener('change', render); } });
+
+    function loadDemo() {
+      state.country = 'JP'; state.income = 'div'; state.optIdx = 0; state.amount = 100000000; state.payDate = state.payDate || '2026-12-31'; state.intKind = 'gen'; state.docs = true; state.agree = 'gross'; state.fx = 1450;
+      $('country').value = state.country; setSeg('[data-income]', 'data-income', state.income); setSeg('[data-agree]', 'data-agree', 'gross');
+      $('amount').value = state.amount; $('fx').value = state.fx; $('docs').checked = true; $('intKind').value = 'gen';
+      rebuildOptions(false); render();
+    }
+    $('demoBtn').addEventListener('click', loadDemo); $('demoBtn2').addEventListener('click', loadDemo);
+    $('resetBtn').addEventListener('click', function () {
+      state.country = 'JP'; state.income = 'div'; state.optIdx = 0; state.amount = 100000000; state.intKind = 'gen'; state.docs = true; state.agree = 'gross'; state.fx = 1450;
+      try { localStorage.removeItem(K_IN); } catch (e) {}
+      writeInputs(); render();
+    });
+    $('copyBtn').addEventListener('click', function () { copyText(summaryText(), this); });
+    $('copyBtn2').addEventListener('click', function () { copyText(summaryText(), this); });
+    $('printBtn').addEventListener('click', function () {
+      if (!isPro()) { showToast(t('print.need')); openLic(); return; }
+      if (lastResult) buildPrintReport(lastResult);
+      window.print();
+    });
+    $('gateBack').addEventListener('click', function () {
+      var c = C(state.country);
+      if (state.agree === 'net') { setSeg('[data-agree]', 'data-agree', 'gross'); state.agree = 'gross'; }
+      if (!c.free) { state.country = 'JP'; state.optIdx = 0; $('country').value = 'JP'; rebuildOptions(false); }
+      render();
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-open-lic]'), function (b) { b.addEventListener('click', openLic); });
+    // delegate for dynamically inserted lock buttons
+    document.addEventListener('click', function (ev) { var el = ev.target && ev.target.closest ? ev.target.closest('[data-open-lic]') : null; if (el) { ev.preventDefault(); openLic(); } });
+    $('licBtn').addEventListener('click', function () { activate($('licKey').value); });
+    $('licKey').addEventListener('keydown', function (e) { if (e.key === 'Enter') activate(this.value); });
+    $('licClose').addEventListener('click', closeLic);
+    $('licModal').addEventListener('click', function (e) { if (e.target === this) closeLic(); });
+    $('licOff').addEventListener('click', function () { setPro(null); $('licOff').hidden = true; showLic('info', esc(t('lic.offmsg'))); });
+    $('langKo').addEventListener('click', function () { applyLang('ko'); });
+    $('langEn').addEventListener('click', function () { applyLang('en'); });
+
+    // lead form
+    var form = $('rwlForm');
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var emailEl = $('rwlEmail'), btn = $('rwlBtn'), msg = $('rwlMsg');
+      var email = (emailEl.value || '').trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = 'rwl-msg err'; msg.textContent = t('lead.invalid'); emailEl.focus(); return; }
+      var old = btn.getAttribute('data-label') || btn.textContent; btn.setAttribute('data-label', old);
+      btn.disabled = true; btn.textContent = t('lead.sending'); msg.className = 'rwl-msg'; msg.textContent = '';
+      var res = lastResult || calc(readInputs()); var c = res.c;
+      var lines = [
+        [state.lang === 'ko' ? '국가' : 'Country', cName(c) + ' (' + c.code + ')'],
+        [state.lang === 'ko' ? '소득 종류' : 'Income', state.lang === 'ko' ? ({ div: '배당', int: '이자', roy: '사용료' }[res.income]) : ({ div: 'Dividends', int: 'Interest', roy: 'Royalties' }[res.income]) + ' · ' + optLabel(res.opt)],
+        [state.lang === 'ko' ? '조약 제한세율' : 'Treaty rate', fmtPct(res.r) + (res.localIncl ? (state.lang === 'ko' ? ' (지방소득세 포함)' : ' (local incl.)') : (state.lang === 'ko' ? ' (지방소득세 별도)' : ' (local sep.)'))],
+        [state.lang === 'ko' ? '적용 세율' : 'Applied rate', fmtPct(res.applied)],
+        [state.lang === 'ko' ? '총 원천징수세액' : 'Total WHT', 'KRW ' + fmtWon(res.tax)],
+        [state.lang === 'ko' ? '실지급액' : 'Net paid', 'KRW ' + fmtWon(res.net)],
+        [state.lang === 'ko' ? '납부기한' : 'Payment due', fmtDate(res.due)],
+        [state.lang === 'ko' ? '2026년 신설 제출의무' : '2026 filing duty', fmtDate(res.reportDue) + (state.lang === 'ko' ? ' (지급 연도 다음 해 2월 말일 · 법인세법 §98의6④)' : ' (end of Feb next year · CTA §98-6(4))')]
+      ];
+      var payload = { tool: 'treaty-wht-calculator', lang: state.lang, email: email, summary: lines, url: location.href.split('?')[0], ref: document.referrer || '', ua: navigator.userAgent };
+      fetch(LEAD_API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) })
+        .then(function (res2) { return res2.json(); })
+        .then(function (data) { if (!data || !data.ok) throw new Error('failed'); btn.disabled = false; btn.textContent = t('lead.sent'); msg.className = 'rwl-msg ok'; msg.textContent = t('lead.ok'); try { localStorage.setItem('rwl_lead_treaty-wht', email); } catch (e) {} })
+        .catch(function () { btn.disabled = false; btn.textContent = old; msg.className = 'rwl-msg err'; msg.textContent = t('lead.err'); });
+    });
+
+    applyLang(state.lang);
+  }
+
+  function showToast(msg) { var el = $('flag'); if (!el) return; el.hidden = false; el.textContent = msg; el.scrollIntoView({ block: 'center' }); setTimeout(function () { el.hidden = true; }, 3500); }
+
+  window.TreatyApp = { state: state, calc: calc, summaryText: summaryText, render: render, applyLang: applyLang, loadDemo: function () { $('demoBtn').click(); }, buildPrintReport: function () { buildPrintReport(lastResult || calc(readInputs())); }, isPro: isPro, verifyKey: verifyKey, activate: activate, getLastResult: function () { return lastResult; } };
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+
+</script>
+</body>
+</html>

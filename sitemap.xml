@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://rosybloomstudio.com/2027-planner-generator/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -83,6 +83,12 @@
   </url>
   <url>
     <loc>https://rosybloomstudio.com/2027-planner-generator/korea-vat-check/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://rosybloomstudio.com/2027-planner-generator/global-statutory-audit-check/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>

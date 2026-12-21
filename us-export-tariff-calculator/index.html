@@ -413,6 +413,20 @@
     .pack-line{height:1.4em;border-bottom:1px solid #d7dbd3;margin:2px 0 8px}
     .pack-wm{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-32deg);font-size:52px;font-weight:800;color:rgba(47,107,87,.16);white-space:nowrap;letter-spacing:.05em;z-index:0;pointer-events:none}
   }
+
+  /* share loop: editorial hairline button (1px border, square corners, no emoji) */
+  .share-loop{margin:16px 0 0;padding:16px 18px;border:1px solid var(--line);background:var(--paper);display:flex;align-items:center;justify-content:space-between;gap:12px 18px;flex-wrap:wrap}
+  .share-loop > div{min-width:0;flex:1 1 260px}
+  .share-loop-kicker{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
+  .share-loop-title{font-family:var(--serif);font-size:17px;line-height:1.3;letter-spacing:-.005em;margin:0}
+  .share-btn{font:inherit;font-size:13px;line-height:1.35;cursor:pointer;border:1px solid var(--ink);border-radius:0;background:transparent;color:var(--ink);padding:10px 16px;text-align:left;transition:background .15s ease,color .15s ease}
+  .share-btn:hover,.share-btn:focus-visible{background:var(--ink);color:#fff}
+  .share-btn.is-active{border-color:var(--accent);color:var(--accent)}
+  .share-btn.is-active:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .share-loop-status{flex-basis:100%;margin:0;font-size:12px;line-height:1.55;color:var(--muted)}
+  .share-loop-status b{color:var(--ink)}
+  .share-loop-inline{margin-top:12px;padding:12px 14px;background:var(--fill)}
+  .share-loop-inline .share-loop-title{font-size:15px}
 </style>
 </head>
 <body>
@@ -659,7 +673,7 @@
 
         <div class="panel lock-card" id="lockCard" hidden>
           <span class="pro-cta-kicker">오늘 무료 한도 도달</span>
-          <h3 style="font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:0;text-transform:none;color:var(--ink);margin:0 0 8px">오늘 무료 조회 3개 품목을 다 썼어요</h3>
+          <h3 id="lockTitle" style="font-family:var(--serif);font-weight:400;font-size:20px;letter-spacing:0;text-transform:none;color:var(--ink);margin:0 0 8px">오늘 무료 조회 3개 품목을 다 썼어요</h3>
           <p id="lockCardNow" style="font-size:13px;color:#3d403b;line-height:1.6;margin:0 0 12px">이 품목의 총 관세율·납부 관세액까지는 확인했습니다. MPF/HMF·총 착지원가·KORUS 절감액·분해표는 Pro에서 이어집니다 — <b>US$19 평생(1회)</b>. 내일 다시 3개 품목 무료.</p>
           <div class="modal-foot" style="margin-top:0">
             <a class="btn accent" href="https://rosybloom01.gumroad.com/l/us-export-tariff-pro?utm_source=webtool&amp;utm_medium=lock_card&amp;utm_campaign=us-export-tariff-calculator" target="_blank" rel="noopener">Pro로 열기 — US$19 평생 →</a>
@@ -667,6 +681,14 @@
             <button class="btn ghost" type="button" id="lockContinue">무료로 계속</button>
           </div>
           <p class="lock-note">Pro 전에 무료로: <a href="#leadBox">한국 수출 미국 통관 체크리스트 12항목 + 결과 사본 메일로 받기 →</a></p>
+          <div class="share-loop share-loop-inline" aria-label="공유 보너스">
+            <div>
+              <span class="share-loop-kicker">공유 보너스 · 1일 1회</span>
+              <p class="share-loop-title">공유하면 오늘 무료 품목이 3개 더 열립니다</p>
+            </div>
+            <button class="share-btn" type="button" data-share-btn>동료에게 링크 공유하고 오늘 무료 조회 +3회 열기</button>
+            <p class="share-loop-status" data-share-status role="status" aria-live="polite"></p>
+          </div>
         </div>
 
         <div class="panel" id="savedPanel" hidden>
@@ -703,6 +725,15 @@
             <a class="btn ghost small" href="https://rosybloomstudio.com/services/custom-setup/?utm_source=webtool&amp;utm_medium=result_cta&amp;utm_campaign=us-export-tariff-calculator&amp;lang=ko#margin-sheet-ko">맞춤 세팅 보기 →</a>
             <a class="btn ghost small" href="../trade-docs-generator/?utm_source=webtool&amp;utm_medium=result_cta&amp;utm_campaign=us-export-tariff-calculator">무역 서류 생성기 (PI·CI·PL)</a>
           </div>
+        </section>
+
+        <section class="share-loop" id="shareLoop" aria-label="공유 보너스">
+          <div>
+            <span class="share-loop-kicker">공유 보너스 · 1일 1회</span>
+            <p class="share-loop-title">동료에게 공유하고 오늘 무료 조회 +3회 받기</p>
+          </div>
+          <button class="share-btn" type="button" id="shareBtn">동료에게 링크 공유하고 오늘 무료 조회 +3회 열기</button>
+          <p class="share-loop-status" id="shareStatus" role="status" aria-live="polite"></p>
         </section>
       </div>
     </div>
@@ -1600,7 +1631,7 @@ window.TR_DATA = {
     if (isPro()) return { locked: false, codes: q.codes, c: c, pro: true };
     if (!c || c === DEFAULT_HTS_CODE) return { locked: false, codes: q.codes, c: c, pro: false };
     if (q.codes.indexOf(c) >= 0) return { locked: false, codes: q.codes, c: c, pro: false };
-    if (q.codes.length < FREE_HTS_PER_DAY) return { locked: false, codes: q.codes, c: c, pro: false };
+    if (q.codes.length < freeHtsPerDay()) return { locked: false, codes: q.codes, c: c, pro: false };
     return { locked: true, codes: q.codes, c: c, pro: false };
   }
   function registerHts(hts) {
@@ -1610,7 +1641,7 @@ window.TR_DATA = {
       var c = quotaCode(hts);
       if (c && c !== DEFAULT_HTS_CODE) {
         var q = loadQuota();
-        if (q.codes.indexOf(c) < 0 && q.codes.length < FREE_HTS_PER_DAY) { q.codes.push(c); saveQuota(q); }
+        if (q.codes.indexOf(c) < 0 && q.codes.length < freeHtsPerDay()) { q.codes.push(c); saveQuota(q); }
       }
     }
     paint();
@@ -1797,18 +1828,19 @@ window.TR_DATA = {
     $('flagsBody').innerHTML = flags.join('');
 
     /* quota note + lock card */
-    var qn = $('quotaNote');
+    var qn = $('quotaNote'), fp = freeHtsPerDay(), sb = getShareBonus();
     if (qn) {
       if (isPro()) qn.innerHTML = '<b>Pro</b> · HTS 무제한 · 선적 10건 비교 + CSV · 통관 PDF 4쪽 열림';
-      else if (locked) qn.innerHTML = '오늘 무료 품목 <b>' + FREE_HTS_PER_DAY + '/' + FREE_HTS_PER_DAY + '</b> 사용 — 이 HTS는 잠금 상태(MPF/HMF·착지원가·KORUS 비교는 Pro) · 내일 다시 3개 무료';
-      else if (qs.codes.length >= FREE_HTS_PER_DAY) qn.innerHTML = '오늘 무료 품목 <b>' + FREE_HTS_PER_DAY + '/' + FREE_HTS_PER_DAY + '</b> 사용 · 이 HTS는 오늘 조회한 품목이라 계속 무료 · 새 HTS는 내일(Pro는 무제한)';
-      else qn.innerHTML = '오늘 무료 품목 <b>' + qs.codes.length + '/' + FREE_HTS_PER_DAY + '</b> 사용 · 새 HTS <b>' + (FREE_HTS_PER_DAY - qs.codes.length) + '개</b> 더 무료';
+      else if (locked) qn.innerHTML = '오늘 무료 품목 <b>' + fp + '/' + fp + '</b> 사용 — 이 HTS는 잠금 상태(MPF/HMF·착지원가·KORUS 비교는 Pro) · 내일 다시 ' + FREE_HTS_PER_DAY + '개 무료' + (sb ? ' · 공유 보너스 +' + sb + '회 적용됨' : '');
+      else if (qs.codes.length >= fp) qn.innerHTML = '오늘 무료 품목 <b>' + fp + '/' + fp + '</b> 사용 · 이 HTS는 오늘 조회한 품목이라 계속 무료 · 새 HTS는 내일(Pro는 무제한)' + (sb ? ' · 공유 보너스 +' + sb + '회 포함' : '');
+      else qn.innerHTML = '오늘 무료 품목 <b>' + qs.codes.length + '/' + fp + '</b> 사용 · 새 HTS <b>' + (fp - qs.codes.length) + '개</b> 더 무료' + (sb ? ' (기본 ' + FREE_HTS_PER_DAY + ' + 공유 보너스 +' + sb + ')' : '');
     }
     var lc = $('lockCard');
     if (lc) {
       var showLc = locked && !lockDismissed;
       lc.hidden = !showLc;
-      if (showLc) $('lockCardNow').innerHTML = '이 품목(HTS ' + esc(TR.fmtHts(i.hts) || '—') + ')의 <b>총 관세율 ' + esc(pct(r.totalRate)) + ' · 납부 관세액 ' + esc(usd(r.duty)) + '</b>까지는 확인했습니다. MPF/HMF·총 착지원가·개당 원가·KORUS 절감액·분해표는 Pro에서 이어집니다 — <b>US$19 평생(1회)</b>. 내일 다시 3개 품목 무료.';
+      var lt = $('lockTitle'); if (lt) lt.textContent = '오늘 무료 조회 ' + fp + '개 품목을 다 썼어요';
+      if (showLc) $('lockCardNow').innerHTML = '이 품목(HTS ' + esc(TR.fmtHts(i.hts) || '—') + ')의 <b>총 관세율 ' + esc(pct(r.totalRate)) + ' · 납부 관세액 ' + esc(usd(r.duty)) + '</b>까지는 확인했습니다. MPF/HMF·총 착지원가·개당 원가·KORUS 절감액·분해표는 Pro에서 이어집니다 — <b>US$19 평생(1회)</b>. 내일 다시 3개 품목 무료.' + (sb ? ' (오늘 공유 보너스 +' + sb + '회 적용)' : '');
     }
 
     /* CTA live line — locked state must not leak MPF/HMF or landed cost */
@@ -2153,6 +2185,73 @@ window.TR_DATA = {
   $('licKey2').addEventListener('keydown', function (e) { if (e.key === 'Enter') activate(this.value, $('licStatus2')); });
   $('licOff').addEventListener('click', function () { try { localStorage.removeItem(K_PRO); } catch (e) {} paintPro(); paint(); });
 
+  /* ---------------- share loop: 1 share a day → +3 free checks today ---------------- */
+  var SHARE_KEY = 'tr_share_bonus_used', SHARE_GLOBAL_KEY = 'share_bonus_used', SHARE_BONUS = 3, SHARE_TOOL = 'us-export-tariff-calculator';
+  function shareDateKey() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function shareRecordBonus(k) {
+    try {
+      var s = JSON.parse(localStorage.getItem(k) || 'null');
+      if (s && s.date === shareDateKey() && (s.share_bonus_used === true || s.share_bonus_used === 1)) return SHARE_BONUS;
+    } catch (e) {}
+    return 0;
+  }
+  function getShareBonus() {
+    var b = shareRecordBonus(SHARE_KEY);
+    if (b) return b;
+    try {
+      var g = JSON.parse(localStorage.getItem(SHARE_GLOBAL_KEY) || 'null');
+      if (g && g.date === shareDateKey() && g.share_bonus_used && (!g.tool || g.tool === SHARE_TOOL)) return SHARE_BONUS;
+    } catch (e) {}
+    return 0;
+  }
+  function shareBonusActive() { return getShareBonus() > 0; }
+  function buildShareUrl() { return location.href.split('#')[0].split('?')[0] + '?utm_source=tool_share&utm_medium=referral'; }
+  function markShareBonus() {
+    if (getShareBonus() > 0) return false;
+    var rec = { date: shareDateKey(), share_bonus_used: true, bonus: SHARE_BONUS, tool: SHARE_TOOL };
+    try { localStorage.setItem(SHARE_KEY, JSON.stringify(rec)); localStorage.setItem(SHARE_GLOBAL_KEY, JSON.stringify(rec)); } catch (e) {}
+    return true;
+  }
+  function fallbackShareCopy(txt) {
+    var ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} ta.remove();
+  }
+  function afterShareSuccess() {
+    markShareBonus();
+    paintShareUi();
+    if (typeof onShareBonusApplied === 'function') onShareBonusApplied();
+  }
+  function doShare() {
+    var url = buildShareUrl();
+    if (navigator.share) {
+      navigator.share({ title: document.title, url: url }).then(afterShareSuccess, function (err) {
+        if (err && err.name === 'AbortError') return;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(afterShareSuccess, function () { fallbackShareCopy(url); afterShareSuccess(); });
+        else { fallbackShareCopy(url); afterShareSuccess(); }
+      });
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(afterShareSuccess, function () { fallbackShareCopy(url); afterShareSuccess(); });
+    } else { fallbackShareCopy(url); afterShareSuccess(); }
+  }
+  function freeHtsPerDay() { return FREE_HTS_PER_DAY + getShareBonus(); }
+  function paintShareUi() {
+    var active = shareBonusActive(), bonus = getShareBonus();
+    var html = active
+      ? '오늘 공유 보너스 <b>+' + bonus + '회</b> 적용됨 — 오늘 무료 품목 <b>' + freeHtsPerDay() + '개</b>(기본 ' + FREE_HTS_PER_DAY + ' + 공유 ' + bonus + ') · 내일 다시 공유할 수 있어요.'
+      : '링크를 공유하면 오늘 무료 품목이 <b>' + FREE_HTS_PER_DAY + '개 → ' + (FREE_HTS_PER_DAY + SHARE_BONUS) + '개</b>로 늘어납니다 · 1일 1회';
+    Array.prototype.forEach.call(document.querySelectorAll('#shareStatus, [data-share-status]'), function (s) { s.innerHTML = html; });
+    Array.prototype.forEach.call(document.querySelectorAll('#shareBtn, [data-share-btn]'), function (b) { b.classList.toggle('is-active', active); });
+  }
+  function onShareBonusApplied() { registerHts(readInputs().hts); }
+
+  function bindShareLoop() {
+    Array.prototype.forEach.call(document.querySelectorAll('#shareBtn, [data-share-btn]'), function (b) { b.addEventListener('click', doShare); });
+    paintShareUi();
+  }
+
   /* init */
   var saved = loadInputs();
   if (saved) {
@@ -2162,6 +2261,7 @@ window.TR_DATA = {
   } else writeInputs(DEFAULTS);
   paintPro();
   paint();
+  bindShareLoop();
 
   /* silent licence re-check every 6h — never demote on a network error */
   (function recheck() {
@@ -2179,7 +2279,8 @@ window.TR_DATA = {
   window.TRApp = {
     readInputs: readInputs, paint: paint, loadDemo: loadDemo, summaryText: summaryText, applyPreset: applyPreset,
     usd: usd, krw: krw, pct: pct, isLocked: function () { return lockedNow; }, isPro: isPro,
-    buildPack: buildPack, printPack: printPack, openModal: openModal, closeModal: closeModal
+    buildPack: buildPack, printPack: printPack, openModal: openModal, closeModal: closeModal,
+    shareBonus: shareBonusActive, shareUrl: buildShareUrl, share: doShare, freeHtsPerDay: freeHtsPerDay
   };
 })();
 </script>

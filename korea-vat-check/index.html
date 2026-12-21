@@ -488,6 +488,20 @@
   .mini-tbl td.small{font-size:11.5px;color:var(--muted);white-space:normal}
   @media (max-width:600px){.ws-grid,.ws-out{grid-template-columns:1fr}}
 
+
+  /* share loop: editorial hairline button (1px border, square corners, no emoji) */
+  .share-loop{margin:16px 0 0;padding:16px 18px;border:1px solid var(--line);background:var(--paper);display:flex;align-items:center;justify-content:space-between;gap:12px 18px;flex-wrap:wrap}
+  .share-loop > div{min-width:0;flex:1 1 260px}
+  .share-loop-kicker{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
+  .share-loop-title{font-family:var(--serif);font-size:17px;line-height:1.3;letter-spacing:-.005em;margin:0}
+  .share-btn{font:inherit;font-size:13px;line-height:1.35;cursor:pointer;border:1px solid var(--ink);border-radius:0;background:transparent;color:var(--ink);padding:10px 16px;text-align:left;transition:background .15s ease,color .15s ease}
+  .share-btn:hover,.share-btn:focus-visible{background:var(--ink);color:#fff}
+  .share-btn.is-active{border-color:var(--accent);color:var(--accent)}
+  .share-btn.is-active:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .share-loop-status{flex-basis:100%;margin:0;font-size:12px;line-height:1.55;color:var(--muted)}
+  .share-loop-status b{color:var(--ink)}
+  .share-loop-inline{margin-top:12px;padding:12px 14px;background:var(--fill)}
+  .share-loop-inline .share-loop-title{font-size:15px}
 </style>
 </head>
 <body>
@@ -763,6 +777,15 @@
             <a class="btn accent" href="https://rosybloomstudio.com/services/custom-setup/?utm_source=webtool&amp;utm_medium=dfy&amp;utm_campaign=korea-vat-check" data-i18n="dfy.btn1">See done-for-you setup →</a>
             <a class="btn ghost small" href="https://kmong.com/gig/922913" target="_blank" rel="noopener" data-i18n="dfy.btn2">자동화 외주 (크몽) — 250,000원~</a>
           </div>
+        </section>
+
+        <section class="share-loop" id="shareLoop" aria-label="Share bonus">
+          <div>
+            <span class="share-loop-kicker" data-i18n="share.kicker">Share bonus · once a day</span>
+            <p class="share-loop-title" data-i18n="share.title">Share it with a colleague and open +3 free checks today</p>
+          </div>
+          <button class="share-btn" type="button" id="shareBtn" data-i18n="share.btn">Share this tool with a colleague → +3 free checks today</button>
+          <p class="share-loop-status" id="shareStatus" role="status" aria-live="polite"></p>
         </section>
       </div>
     </div>
@@ -1086,6 +1109,10 @@ window.__KVAT__ = {"product": {"id": "wEGKQOGVAHCJL-wgTXarDA==", "url": "https:/
       'dfy.h3': 'We build <em>your Korea VAT ledger, filing calendar and transaction-statement template</em> in your Google Sheets — <em>from $100 · 72 hours</em>',
       'dfy.p': 'Your quarterly supply-value and VAT ledger (B2C and B2B separated), the filing-calendar reminders, the 5-field transaction statement with USD conversion at the period-end rate, and the registration checklist filled with your facts. Tax positions stay subject to your Korean tax adviser\'s review.',
       'dfy.btn1': 'See done-for-you setup →', 'dfy.btn2': 'Automation outsourcing (Kmong) — from ₩250,000',
+      'share.kicker': 'Share bonus · once a day', 'share.title': 'Share it with a colleague and open +3 free checks today',
+      'share.btn': 'Share this tool with a colleague → +3 free checks today',
+      'share.note': 'Share the link to open +3 free checks today (once a day, this browser).',
+      'share.done': 'Share bonus applied: <b>+3 free checks</b> today — share again tomorrow.',
       'guide.h2': 'What the law says — VAT Act §53-2 in six points', 'guide.sub': 'In force since 1 July 2015 · current text 2 January 2026 (Act No. 21065) · Enforcement Decree §96-2',
       'cal.h2': 'Quarterly VAT & filing calendar', 'cal.sub': 'Simplified registrants file four times a year on the simplified Hometax system — by the 25th of the month after each quarter.',
       'cal.th.q': 'Quarter', 'cal.th.period': 'Period', 'cal.th.due': 'Filing & payment deadline',
@@ -1304,6 +1331,10 @@ window.__KVAT__ = {"product": {"id": "wEGKQOGVAHCJL-wgTXarDA==", "url": "https:/
       'dfy.h3': '이 사업의 <em>한국 부가세 장부·신고 캘린더·거래명세 양식</em>을 고객님 Google Sheets에 제작해 드립니다 — <em>$100부터 · 72시간</em>',
       'dfy.p': '분기별 공급가액·부가세 장부(B2C·B2B 분리), 신고 캘린더 알림, 기말 기준환율 환산이 붙은 5항목 거래명세 양식, 고객님 사실관계로 채운 등록 체크리스트를 만듭니다. 세무 판단은 담당 세무사 확인을 전제로 합니다.',
       'dfy.btn1': '맞춤 세팅 보기 →', 'dfy.btn2': '자동화 외주 (크몽) — 250,000원~',
+      'share.kicker': '공유 보너스 · 1일 1회', 'share.title': '동료에게 공유하고 오늘 무료 조회 +3회 받기',
+      'share.btn': '동료에게 링크 공유하고 오늘 무료 조회 +3회 열기',
+      'share.note': '링크를 공유하면 오늘 무료 조회 +3회가 열립니다 (1일 1회 · 같은 브라우저).',
+      'share.done': '오늘 공유 보너스 <b>+3회</b>가 적용되었습니다 — 내일 다시 공유할 수 있어요.',
       'guide.h2': '제도 요약 — 부가가치세법 §53조의2, 여섯 가지', 'guide.sub': '2015-07-01 시행 · 현행 2026-01-02 (법률 제21065호) · 시행령 §96조의2',
       'cal.h2': '분기 부가세 신고·납부 일정', 'cal.sub': '간편사업자등록자는 간편사업자용 홈택스에서 분기마다 신고합니다 — 분기 종료 다음 달 25일까지.',
       'cal.th.q': '분기', 'cal.th.period': '기간', 'cal.th.due': '신고·납부 기한',
@@ -1954,6 +1985,7 @@ window.__KVAT__ = {"product": {"id": "wEGKQOGVAHCJL-wgTXarDA==", "url": "https:/
     $('langKo').setAttribute('aria-pressed', state.lang === 'ko' ? 'true' : 'false');
     document.title = t('docTitle');
     render();
+    paintShareUi();
   }
 
   /* ===================================================================== URL params & events */
@@ -2050,6 +2082,7 @@ window.__KVAT__ = {"product": {"id": "wEGKQOGVAHCJL-wgTXarDA==", "url": "https:/
         .catch(function () { btn.disabled = false; btn.textContent = old; msg.className = 'rwl-msg err'; msg.textContent = t('lead.err'); });
     });
 
+    bindShareLoop();
     applyLang(state.lang);
   }
 
@@ -2058,7 +2091,71 @@ window.__KVAT__ = {"product": {"id": "wEGKQOGVAHCJL-wgTXarDA==", "url": "https:/
   }
   function showToast(msg) { var el = $('flag'); if (!el) return; el.hidden = false; el.textContent = msg; el.scrollIntoView({ block: 'center' }); setTimeout(function () { el.hidden = true; }, 3500); }
 
+  /* ---------------- share loop: 1 share a day → +3 free checks today ---------------- */
+  var SHARE_KEY = 'kv_share_bonus_used', SHARE_GLOBAL_KEY = 'share_bonus_used', SHARE_BONUS = 3, SHARE_TOOL = 'korea-vat-check';
+  function shareDateKey() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function shareRecordBonus(k) {
+    try {
+      var s = JSON.parse(localStorage.getItem(k) || 'null');
+      if (s && s.date === shareDateKey() && (s.share_bonus_used === true || s.share_bonus_used === 1)) return SHARE_BONUS;
+    } catch (e) {}
+    return 0;
+  }
+  function getShareBonus() {
+    var b = shareRecordBonus(SHARE_KEY);
+    if (b) return b;
+    try {
+      var g = JSON.parse(localStorage.getItem(SHARE_GLOBAL_KEY) || 'null');
+      if (g && g.date === shareDateKey() && g.share_bonus_used && (!g.tool || g.tool === SHARE_TOOL)) return SHARE_BONUS;
+    } catch (e) {}
+    return 0;
+  }
+  function shareBonusActive() { return getShareBonus() > 0; }
+  function buildShareUrl() { return location.href.split('#')[0].split('?')[0] + '?utm_source=tool_share&utm_medium=referral'; }
+  function markShareBonus() {
+    if (getShareBonus() > 0) return false;
+    var rec = { date: shareDateKey(), share_bonus_used: true, bonus: SHARE_BONUS, tool: SHARE_TOOL };
+    try { localStorage.setItem(SHARE_KEY, JSON.stringify(rec)); localStorage.setItem(SHARE_GLOBAL_KEY, JSON.stringify(rec)); } catch (e) {}
+    return true;
+  }
+  function fallbackShareCopy(txt) {
+    var ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} ta.remove();
+  }
+  function afterShareSuccess() {
+    markShareBonus();
+    paintShareUi();
+    if (typeof onShareBonusApplied === 'function') onShareBonusApplied();
+  }
+  function doShare() {
+    var url = buildShareUrl();
+    if (navigator.share) {
+      navigator.share({ title: document.title, url: url }).then(afterShareSuccess, function (err) {
+        if (err && err.name === 'AbortError') return;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(afterShareSuccess, function () { fallbackShareCopy(url); afterShareSuccess(); });
+        else { fallbackShareCopy(url); afterShareSuccess(); }
+      });
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(afterShareSuccess, function () { fallbackShareCopy(url); afterShareSuccess(); });
+    } else { fallbackShareCopy(url); afterShareSuccess(); }
+  }
+  function paintShareUi() {
+    var active = shareBonusActive(), el = $('shareStatus'), btn = $('shareBtn');
+    if (el) el.innerHTML = active ? t('share.done') : t('share.note');
+    if (btn) btn.classList.toggle('is-active', active);
+    Array.prototype.forEach.call(document.querySelectorAll('[data-share-status]'), function (s) { s.innerHTML = active ? t('share.done') : t('share.note'); });
+  }
+
+  function bindShareLoop() {
+    Array.prototype.forEach.call(document.querySelectorAll('#shareBtn, [data-share-btn]'), function (b) { b.addEventListener('click', doShare); });
+    paintShareUi();
+  }
+
   window.KvatApp = {
+    shareBonus: shareBonusActive, shareUrl: buildShareUrl, share: doShare,
     state: state, evaluate: evaluate, calcWs: calcWs, summaryText: summaryText, render: render, applyLang: applyLang,
     buildPrintReport: function () { buildPrintReport(lastResult || evaluate(state)); }, isPro: isPro, verifyKey: verifyKey, activate: activate,
     getLastResult: function () { return lastResult; }

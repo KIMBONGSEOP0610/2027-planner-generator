@@ -377,6 +377,20 @@
   .dfy-side{display:flex;flex-direction:column;gap:8px;min-width:0}
   .dfy-side .btn{width:100%;text-align:center}
   @media (max-width:760px){.dfy-cta{grid-template-columns:1fr;padding:16px}}
+
+  /* share loop: editorial hairline button (1px border, square corners, no emoji) */
+  .share-loop{margin:16px 0 0;padding:16px 18px;border:1px solid var(--line);background:var(--paper);display:flex;align-items:center;justify-content:space-between;gap:12px 18px;flex-wrap:wrap}
+  .share-loop > div{min-width:0;flex:1 1 260px}
+  .share-loop-kicker{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
+  .share-loop-title{font-family:var(--serif);font-size:17px;line-height:1.3;letter-spacing:-.005em;margin:0}
+  .share-btn{font:inherit;font-size:13px;line-height:1.35;cursor:pointer;border:1px solid var(--ink);border-radius:0;background:transparent;color:var(--ink);padding:10px 16px;text-align:left;transition:background .15s ease,color .15s ease}
+  .share-btn:hover,.share-btn:focus-visible{background:var(--ink);color:#fff}
+  .share-btn.is-active{border-color:var(--accent);color:var(--accent)}
+  .share-btn.is-active:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .share-loop-status{flex-basis:100%;margin:0;font-size:12px;line-height:1.55;color:var(--muted)}
+  .share-loop-status b{color:var(--ink)}
+  .share-loop-inline{margin-top:12px;padding:12px 14px;background:var(--fill)}
+  .share-loop-inline .share-loop-title{font-size:15px}
 </style>
 </head>
 <body>
@@ -662,6 +676,15 @@
       <p class="rwl-upsell">조금 더 깊게: <a href="https://rosybloom01.gumroad.com/l/1688-supplier-verification-margin-audit?utm_source=webtool&amp;utm_medium=lead_box&amp;utm_campaign=1688-margin-pro" target="_blank" rel="noopener">1688 공급사 검증·마진 감사 다이제스트 — $49</a> (18항목 체크리스트 · 중국어 협상 스크립트 · 엑셀 워크북)</p>
     </form>
   </section>
+
+        <section class="share-loop" id="shareLoop" aria-label="공유 보너스">
+          <div>
+            <span class="share-loop-kicker">공유 보너스 · 1일 1회</span>
+            <p class="share-loop-title">동료에게 공유하고 오늘 무료 조회 +3회 받기</p>
+          </div>
+          <button class="share-btn" type="button" id="shareBtn">동료에게 링크 공유하고 오늘 무료 조회 +3회 열기</button>
+          <p class="share-loop-status" id="shareStatus" role="status" aria-live="polite"></p>
+        </section>
     <div class="ad-slot" id="adMid" data-label="AdSense · 계산기 아래" data-slot="mid"></div>
   </section>
 
@@ -701,6 +724,15 @@
         </div>
       </div>
     </div>
+
+          <div class="share-loop share-loop-inline" aria-label="공유 보너스">
+            <div>
+              <span class="share-loop-kicker">공유 보너스 · 1일 1회</span>
+              <p class="share-loop-title">공유하면 오늘 무료 번역이 3회 더 열립니다</p>
+            </div>
+            <button class="share-btn" type="button" data-share-btn>동료에게 링크 공유하고 오늘 무료 조회 +3회 열기</button>
+            <p class="share-loop-status" data-share-status role="status" aria-live="polite"></p>
+          </div>
   </section>
 
   <div class="ad-slot" id="adTr" data-label="AdSense · 번역 아래" data-slot="tr"></div>
@@ -1542,8 +1574,9 @@ var MP = MP || {};
   function setTrUsed(n) { store(K_QUOTA, { date: todayKey(), used: n }); }
   function paintQuota() {
     if (isPro()) { $('trQuota').innerHTML = '<b>Pro</b> · 무제한'; return; }
-    var left = Math.max(0, FREE_TR_TIMES - getTrUsed());
-    $('trQuota').innerHTML = '오늘 ' + FREE_TR_TIMES + '회 중 <b>' + left + '회</b> 남음 · 1회 <b>' + FREE_TR_LINES + '줄</b>' + (left === 0 ? ' · 내일 다시 ' + FREE_TR_TIMES + '회' : '');
+    var lim = freeTrTimes();
+    var left = Math.max(0, lim - getTrUsed());
+    $('trQuota').innerHTML = '오늘 ' + lim + '회 중 <b>' + left + '회</b> 남음 · 1회 <b>' + FREE_TR_LINES + '줄</b>' + (getShareBonus() ? ' · 공유 보너스 +' + getShareBonus() + ' 포함' : '') + (left === 0 ? ' · 내일 다시 ' + FREE_TR_TIMES + '회' : '');
   }
   function bindTrOut() {
     var pb = $('trValuePro'); if (pb) pb.addEventListener('click', function () { openModal('quota'); });
@@ -1559,8 +1592,10 @@ var MP = MP || {};
       lastTrHtml = '';
       return;
     }
-    if (!isPro() && getTrUsed() >= FREE_TR_TIMES) {
-      $('trOut').innerHTML = '<div class="value-note" id="trQuotaLock"><b>오늘 무료 번역 ' + FREE_TR_TIMES + '회를 다 썼어요.</b><br>' +
+    var trLim = freeTrTimes();
+    if (!isPro() && getTrUsed() >= trLim) {
+      $('trOut').innerHTML = '<div class="value-note" id="trQuotaLock"><b>오늘 무료 번역 ' + trLim + '회를 다 썼어요.</b><br>' +
+        '동료에게 공유하면 오늘 <b>+' + SHARE_BONUS + '회</b>가 더 열립니다(1일 1회).<br>' +
         'Pro면 <b>옵션 40줄도 한 번에</b> 번역하고 결과를 <b>CSV(엑셀)</b>로 저장합니다 — US$7/월(₩9,900) 또는 평생 US$14.99(1회). 내일 다시 ' + FREE_TR_TIMES + '회 무료.' +
         '<div class="value-actions">' +
         '<button class="btn accent small" type="button" id="trQuotaPro">Pro로 열기 →</button>' +
@@ -1594,7 +1629,7 @@ var MP = MP || {};
     });
     if (truncated) {
       html += '<div class="value-note" id="trValue"><b>요청하신 ' + lines.length + '줄 중 ' + FREE_TR_LINES + '줄을 무료로 보여 드렸어요.</b><br>' +
-        'Pro면 <b>옵션 전체를 한 번에</b> 번역하고 결과를 <b>CSV(엑셀)</b>로 저장합니다 — US$7/월(₩9,900) 또는 평생 US$14.99(1회). 무료는 하루 ' + FREE_TR_TIMES + '회 · 1회 ' + FREE_TR_LINES + '줄.' +
+        'Pro면 <b>옵션 전체를 한 번에</b> 번역하고 결과를 <b>CSV(엑셀)</b>로 저장합니다 — US$7/월(₩9,900) 또는 평생 US$14.99(1회). 무료는 하루 ' + freeTrTimes() + '회 · 1회 ' + FREE_TR_LINES + '줄.' +
         '<div class="value-actions">' +
         '<button class="btn accent small" type="button" id="trValuePro">Pro로 열기 →</button>' +
         '<button class="btn ghost small" type="button" id="trValueContinue">무료로 계속</button>' +
@@ -1749,6 +1784,77 @@ var MP = MP || {};
     });
   })();
 
+  /* ---------------- share loop: 1 share a day → +3 free checks today ---------------- */
+  var SHARE_KEY = 'mp_share_bonus_used', SHARE_GLOBAL_KEY = 'share_bonus_used', SHARE_BONUS = 3, SHARE_TOOL = '1688-margin-pro';
+  function shareDateKey() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function shareRecordBonus(k) {
+    try {
+      var s = JSON.parse(localStorage.getItem(k) || 'null');
+      if (s && s.date === shareDateKey() && (s.share_bonus_used === true || s.share_bonus_used === 1)) return SHARE_BONUS;
+    } catch (e) {}
+    return 0;
+  }
+  function getShareBonus() {
+    var b = shareRecordBonus(SHARE_KEY);
+    if (b) return b;
+    try {
+      var g = JSON.parse(localStorage.getItem(SHARE_GLOBAL_KEY) || 'null');
+      if (g && g.date === shareDateKey() && g.share_bonus_used && (!g.tool || g.tool === SHARE_TOOL)) return SHARE_BONUS;
+    } catch (e) {}
+    return 0;
+  }
+  function shareBonusActive() { return getShareBonus() > 0; }
+  function buildShareUrl() { return location.href.split('#')[0].split('?')[0] + '?utm_source=tool_share&utm_medium=referral'; }
+  function markShareBonus() {
+    if (getShareBonus() > 0) return false;
+    var rec = { date: shareDateKey(), share_bonus_used: true, bonus: SHARE_BONUS, tool: SHARE_TOOL };
+    try { localStorage.setItem(SHARE_KEY, JSON.stringify(rec)); localStorage.setItem(SHARE_GLOBAL_KEY, JSON.stringify(rec)); } catch (e) {}
+    return true;
+  }
+  function fallbackShareCopy(txt) {
+    var ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} ta.remove();
+  }
+  function afterShareSuccess() {
+    markShareBonus();
+    paintShareUi();
+    if (typeof onShareBonusApplied === 'function') onShareBonusApplied();
+  }
+  function doShare() {
+    var url = buildShareUrl();
+    if (navigator.share) {
+      navigator.share({ title: document.title, url: url }).then(afterShareSuccess, function (err) {
+        if (err && err.name === 'AbortError') return;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(afterShareSuccess, function () { fallbackShareCopy(url); afterShareSuccess(); });
+        else { fallbackShareCopy(url); afterShareSuccess(); }
+      });
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(afterShareSuccess, function () { fallbackShareCopy(url); afterShareSuccess(); });
+    } else { fallbackShareCopy(url); afterShareSuccess(); }
+  }
+  function freeTrTimes() { return FREE_TR_TIMES + getShareBonus(); }
+  function paintShareUi() {
+    var active = shareBonusActive(), bonus = getShareBonus();
+    var html = active
+      ? '오늘 공유 보너스 <b>+' + bonus + '회</b> 적용됨 — 오늘 무료 번역 <b>' + freeTrTimes() + '회</b>(기본 ' + FREE_TR_TIMES + ' + 공유 ' + bonus + ') · 내일 다시 공유할 수 있어요.'
+      : '링크를 공유하면 오늘 무료 번역이 <b>' + FREE_TR_TIMES + '회 → ' + (FREE_TR_TIMES + SHARE_BONUS) + '회</b>로 늘어납니다 · 1일 1회';
+    Array.prototype.forEach.call(document.querySelectorAll('#shareStatus, [data-share-status]'), function (s) { s.innerHTML = html; });
+    Array.prototype.forEach.call(document.querySelectorAll('#shareBtn, [data-share-btn]'), function (b) { b.classList.toggle('is-active', active); });
+  }
+  function onShareBonusApplied() {
+    paintQuota();
+    paintShareUi();
+    if ($('trQuotaLock')) runTranslate();
+  }
+
+  function bindShareLoop() {
+    Array.prototype.forEach.call(document.querySelectorAll('#shareBtn, [data-share-btn]'), function (b) { b.addEventListener('click', doShare); });
+    paintShareUi();
+  }
+
   /* ---------- boot ---------- */
   var saved = load(K_INPUTS, null);
   if (saved) writeInputs(saved); else writeInputs(DEFAULTS);
@@ -1763,6 +1869,9 @@ var MP = MP || {};
   paintPro();
   paintSkus();
   paintQuota();
+  bindShareLoop();
+
+  window.MarginApp = { shareBonus: shareBonusActive, shareUrl: buildShareUrl, share: doShare, freeTrTimes: freeTrTimes, paintQuota: paintQuota };
 
   /* silent re-verify of a stored license (never revokes on network error) */
   (function recheck() {

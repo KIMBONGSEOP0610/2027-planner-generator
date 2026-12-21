@@ -496,6 +496,20 @@
   .flag-tbl td.l{white-space:normal}
   @media (max-width:600px){ .grp-in.name{min-width:76px} }
 
+
+  /* share loop: editorial hairline button (1px border, square corners, no emoji) */
+  .share-loop{margin:16px 0 0;padding:16px 18px;border:1px solid var(--line);background:var(--paper);display:flex;align-items:center;justify-content:space-between;gap:12px 18px;flex-wrap:wrap}
+  .share-loop > div{min-width:0;flex:1 1 260px}
+  .share-loop-kicker{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 5px}
+  .share-loop-title{font-family:var(--serif);font-size:17px;line-height:1.3;letter-spacing:-.005em;margin:0}
+  .share-btn{font:inherit;font-size:13px;line-height:1.35;cursor:pointer;border:1px solid var(--ink);border-radius:0;background:transparent;color:var(--ink);padding:10px 16px;text-align:left;transition:background .15s ease,color .15s ease}
+  .share-btn:hover,.share-btn:focus-visible{background:var(--ink);color:#fff}
+  .share-btn.is-active{border-color:var(--accent);color:var(--accent)}
+  .share-btn.is-active:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .share-loop-status{flex-basis:100%;margin:0;font-size:12px;line-height:1.55;color:var(--muted)}
+  .share-loop-status b{color:var(--ink)}
+  .share-loop-inline{margin-top:12px;padding:12px 14px;background:var(--fill)}
+  .share-loop-inline .share-loop-title{font-size:15px}
 </style>
 </head>
 <body>
@@ -817,6 +831,15 @@
             <a class="btn accent" href="https://rosybloomstudio.com/services/custom-setup/?utm_source=webtool&amp;utm_medium=dfy&amp;utm_campaign=global-statutory-audit-check" data-i18n="dfy.btn1">See done-for-you setup →</a>
             <a class="btn ghost small" href="https://kmong.com/gig/922913" target="_blank" rel="noopener" data-i18n="dfy.btn2">자동화 외주 (크몽) — 250,000원~</a>
           </div>
+        </section>
+
+        <section class="share-loop" id="shareLoop" aria-label="Share bonus">
+          <div>
+            <span class="share-loop-kicker" data-i18n="share.kicker">Share bonus · once a day</span>
+            <p class="share-loop-title" data-i18n="share.title">Share it with a colleague and open +3 free checks today</p>
+          </div>
+          <button class="share-btn" type="button" id="shareBtn" data-i18n="share.btn">Share this tool with a colleague → +3 free checks today</button>
+          <p class="share-loop-status" id="shareStatus" role="status" aria-live="polite"></p>
         </section>
       </div>
     </div>
@@ -1607,6 +1630,10 @@ var GSA_ORDER = ['kr', 'jp', 'sg', 'hk', 'au', 'us', 'uk', 'ie', 'fr', 'de', 'nl
       'dfy.h3': 'We build <em>your group audit-threshold tracker, entity register and appointment calendar</em> in your Google Sheets — <em>from $100 · 72 hours</em>',
       'dfy.p': 'Every entity with its country, legal form, balance-sheet total, turnover and headcount; the 2-of-3 count recalculated each year; the two-year history; appointment and filing deadlines per country. Legal positions stay subject to your local auditor\'s review.',
       'dfy.btn1': 'See done-for-you setup →', 'dfy.btn2': 'Automation outsourcing (Kmong) — from ₩250,000',
+      'share.kicker': 'Share bonus · once a day', 'share.title': 'Share it with a colleague and open +3 free checks today',
+      'share.btn': 'Share this tool with a colleague → +3 free checks today',
+      'share.note': 'Share the link to open +3 free checks today (once a day, this browser).',
+      'share.done': 'Share bonus applied: <b>+3 free checks</b> today — share again tomorrow.',
       'guide.h2': 'How statutory audit rules fit together — three families in one page',
       'guide.sub': 'Thresholds checked 21 December 2026 against statutes and regulator guidance · EU Accounting Directive (2023/2775) · CSRD (2026/470)',
       'faq.h2': 'Frequently asked questions', 'faq.sub': 'Answers checked 21 December 2026 against the statutes and regulator guidance cited in the sources section.',
@@ -1741,6 +1768,10 @@ var GSA_ORDER = ['kr', 'jp', 'sg', 'hk', 'au', 'us', 'uk', 'ie', 'fr', 'de', 'nl
       'dfy.h3': '귀사의 <em>그룹 감사 기준 트래커, 법인 등록부, 선임 캘린더</em>를 Google Sheets로 만들어 드립니다 — <em>$100부터 · 72시간</em>',
       'dfy.p': '법인별 국가·법적 형태·자산총액·매출·종업원, 해마다 다시 계산하는 2개/3개 판정, 2년 이력, 국가별 선임·제출 기한. 법적 판단은 현지 감사인 검토가 전제입니다.',
       'dfy.btn1': '맞춤 제작 안내 보기 →', 'dfy.btn2': '자동화 외주 (크몽) — 250,000원~',
+      'share.kicker': '공유 보너스 · 1일 1회', 'share.title': '동료에게 공유하고 오늘 무료 조회 +3회 받기',
+      'share.btn': '동료에게 링크 공유하고 오늘 무료 조회 +3회 열기',
+      'share.note': '링크를 공유하면 오늘 무료 조회 +3회가 열립니다 (1일 1회 · 같은 브라우저).',
+      'share.done': '오늘 공유 보너스 <b>+3회</b>가 적용되었습니다 — 내일 다시 공유할 수 있어요.',
       'guide.h2': '법정 외부감사 규칙 한 장 정리 — 세 갈래',
       'guide.sub': '기준 확인일 2026-12-21 (조문·감독기관 안내) · EU 회계지침(2023/2775) · CSRD(2026/470)',
       'faq.h2': '자주 묻는 질문', 'faq.sub': '답변은 2026-12-21 기준으로 출처의 조문·감독기관 안내와 대조했습니다.',
@@ -2383,6 +2414,7 @@ var GSA_ORDER = ['kr', 'jp', 'sg', 'hk', 'au', 'us', 'uk', 'ie', 'fr', 'de', 'nl
     $('langKo').setAttribute('aria-pressed', state.lang === 'ko' ? 'true' : 'false');
     document.title = t('docTitle');
     render();
+    paintShareUi();
   }
 
   /* ===================================================================== URL params & events */
@@ -2528,10 +2560,75 @@ var GSA_ORDER = ['kr', 'jp', 'sg', 'hk', 'au', 'us', 'uk', 'ie', 'fr', 'de', 'nl
         .catch(function () { btn.disabled = false; btn.textContent = old; msg.className = 'rwl-msg err'; msg.textContent = t('lead.err'); });
     });
 
+    bindShareLoop();
     applyLang(state.lang);
   }
 
+  /* ---------------- share loop: 1 share a day → +3 free checks today ---------------- */
+  var SHARE_KEY = 'gsa_share_bonus_used', SHARE_GLOBAL_KEY = 'share_bonus_used', SHARE_BONUS = 3, SHARE_TOOL = 'global-statutory-audit-check';
+  function shareDateKey() {
+    var d = new Date();
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function shareRecordBonus(k) {
+    try {
+      var s = JSON.parse(localStorage.getItem(k) || 'null');
+      if (s && s.date === shareDateKey() && (s.share_bonus_used === true || s.share_bonus_used === 1)) return SHARE_BONUS;
+    } catch (e) {}
+    return 0;
+  }
+  function getShareBonus() {
+    var b = shareRecordBonus(SHARE_KEY);
+    if (b) return b;
+    try {
+      var g = JSON.parse(localStorage.getItem(SHARE_GLOBAL_KEY) || 'null');
+      if (g && g.date === shareDateKey() && g.share_bonus_used && (!g.tool || g.tool === SHARE_TOOL)) return SHARE_BONUS;
+    } catch (e) {}
+    return 0;
+  }
+  function shareBonusActive() { return getShareBonus() > 0; }
+  function buildShareUrl() { return location.href.split('#')[0].split('?')[0] + '?utm_source=tool_share&utm_medium=referral'; }
+  function markShareBonus() {
+    if (getShareBonus() > 0) return false;
+    var rec = { date: shareDateKey(), share_bonus_used: true, bonus: SHARE_BONUS, tool: SHARE_TOOL };
+    try { localStorage.setItem(SHARE_KEY, JSON.stringify(rec)); localStorage.setItem(SHARE_GLOBAL_KEY, JSON.stringify(rec)); } catch (e) {}
+    return true;
+  }
+  function fallbackShareCopy(txt) {
+    var ta = document.createElement('textarea'); ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} ta.remove();
+  }
+  function afterShareSuccess() {
+    markShareBonus();
+    paintShareUi();
+    if (typeof onShareBonusApplied === 'function') onShareBonusApplied();
+  }
+  function doShare() {
+    var url = buildShareUrl();
+    if (navigator.share) {
+      navigator.share({ title: document.title, url: url }).then(afterShareSuccess, function (err) {
+        if (err && err.name === 'AbortError') return;
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(afterShareSuccess, function () { fallbackShareCopy(url); afterShareSuccess(); });
+        else { fallbackShareCopy(url); afterShareSuccess(); }
+      });
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(afterShareSuccess, function () { fallbackShareCopy(url); afterShareSuccess(); });
+    } else { fallbackShareCopy(url); afterShareSuccess(); }
+  }
+  function paintShareUi() {
+    var active = shareBonusActive(), el = $('shareStatus'), btn = $('shareBtn');
+    if (el) el.innerHTML = active ? t('share.done') : t('share.note');
+    if (btn) btn.classList.toggle('is-active', active);
+    Array.prototype.forEach.call(document.querySelectorAll('[data-share-status]'), function (s) { s.innerHTML = active ? t('share.done') : t('share.note'); });
+  }
+
+  function bindShareLoop() {
+    Array.prototype.forEach.call(document.querySelectorAll('#shareBtn, [data-share-btn]'), function (b) { b.addEventListener('click', doShare); });
+    paintShareUi();
+  }
+
   window.GsaApp = {
+    shareBonus: shareBonusActive, shareUrl: buildShareUrl, share: doShare,
     state: state, evaluate: evaluate, summaryText: summaryText, summaryRows: summaryRows, render: render, applyLang: applyLang,
     buildPrintReport: function () { buildPrintReport(lastResult || evaluate(state.ctry, state)); }, isPro: isPro, verifyKey: verifyKey, activate: activate,
     getLastResult: function () { return lastResult; }, order: ORDER, data: C

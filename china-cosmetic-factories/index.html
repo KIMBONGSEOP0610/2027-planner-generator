@@ -297,6 +297,23 @@
     </form>
   </section>
 
+  <section class="rwl-lead alert-net" id="topicAlertBox" aria-labelledby="topicAlertTitle">
+    <div>
+      <span class="rwl-kicker">Free alert · no signup · one email when the data changes</span>
+      <h3 id="topicAlertTitle">Email me when the <em>China cosmetic rules or factory list</em> change</h3>
+      <p>We email you when the NMPA rule notes or the 7,194-facility FDA MoCRA factory list are refreshed — including the 2027-01-01 and 2028-01-01 ingredient deadlines (4-MBC, ZPT, Lilial, D4). One confirmation email first; an unsubscribe link in every email.</p>
+    </div>
+    <form class="rwl-form" id="topicAlertForm" novalidate>
+      <div class="rwl-row">
+        <label for="topicAlertEmail" class="sr-only">Email</label>
+        <input id="topicAlertEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
+        <button class="btn" type="submit" id="topicAlertBtn">Email me when this changes — free</button>
+      </div>
+      <p class="rwl-msg" id="topicAlertMsg" role="status" aria-live="polite"></p>
+      <p class="rwl-priv">We store only your email and this topic in Cloudflare Workers KV. Nothing is sent until you confirm; the unsubscribe link in every email deletes the record. <a href="https://rosybloomstudio.com/privacy/">Privacy policy</a></p>
+    </form>
+  </section>
+
   <section class="dfy-cta" aria-label="Done-for-you setup">
     <div>
       <span class="dfy-kicker">Done for you · from $100 · 72 hours</span>
@@ -645,6 +662,41 @@
 
   init();
   initLead();
+})();
+</script>
+<script id="topic-alert">
+(function () {
+  'use strict';
+  var API = 'https://mcp.rosybloomstudio.com/cosing-watch/api/topic/watch';
+  var TOPIC = 'china_beauty_updates';
+  var form = document.getElementById('topicAlertForm');
+  if (!form) return;
+  var MSG = {
+    invalid: 'Please check the email address.',
+    sending: 'Sending…',
+    ok: 'Confirmation email sent — click "Confirm my email alerts" in your inbox to activate it. Check spam if it has not arrived in a minute.',
+    already: 'You are already subscribed — we will email this address when the calculator data changes.',
+    err: 'Could not subscribe right now. Please try again shortly.'
+  };
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var emailEl = document.getElementById('topicAlertEmail');
+    var btn = document.getElementById('topicAlertBtn');
+    var msg = document.getElementById('topicAlertMsg');
+    var email = (emailEl.value || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg.className = 'rwl-msg err'; msg.textContent = MSG.invalid; emailEl.focus(); return; }
+    var old = btn.getAttribute('data-label') || btn.textContent;
+    btn.setAttribute('data-label', old);
+    btn.disabled = true; btn.textContent = MSG.sending; msg.className = 'rwl-msg'; msg.textContent = '';
+    fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: email, topic: TOPIC, source: 'china-cosmetic-factories', page: location.href.split('?')[0].split('#')[0] }) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (!d || !d.ok) throw new Error((d && d.error) || 'failed');
+        btn.disabled = false; btn.textContent = old;
+        msg.className = 'rwl-msg ok'; msg.textContent = d.already ? MSG.already : MSG.ok;
+      })
+      .catch(function () { btn.disabled = false; btn.textContent = old; msg.className = 'rwl-msg err'; msg.textContent = MSG.err; });
+  });
 })();
 </script>
 <!-- Cloudflare Web Analytics -->

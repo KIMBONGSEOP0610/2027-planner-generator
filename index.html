@@ -314,11 +314,18 @@
     font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);
     display:block;margin-bottom:5px;
   }
+  .hub-line{
+    margin:0 0 4px;padding:13px 20px;border:1px solid var(--hair);border-radius:14px;background:#fff;
+    font-size:13px;line-height:1.65;color:#4d4f48;
+  }
+  .hub-line b{font-weight:600}
+  .hub-line a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--line)}
+  .hub-line a:hover{border-bottom-color:var(--accent)}
 
   /* ---------------- print ---------------- */
   @media print{
     html,body{background:#fff !important}
-    .site-head,.hero,.controls,.preview-bar,.upsell,.ad-slot,.prose,.site-foot,.empty-note{display:none !important}
+    .site-head,.hero,.controls,.preview-bar,.upsell,.ad-slot,.prose,.hub-line,.site-foot,.empty-note{display:none !important}
     .wrap{width:auto;margin:0}
     .tool{display:block;padding:0;gap:0}
     .preview-wrap{min-width:0}
@@ -530,6 +537,8 @@
     <h3>Can I sell or share the pages I print?</h3>
     <p>Print as many copies as you like for yourself, your family or your team. Please don't resell the file or the generator itself.</p>
   </section>
+
+  <p class="hub-line"><b>Trade briefs &amp; calculators:</b> <a href="/us-tariff/">미국 수출 관세 브리프 10종</a> · <a href="/treaty-wht/">조세조약 원천징수 브리프 10개국</a> · <a href="/landed-cost/">Landed-Cost &amp; Margin 계산기</a></p>
 </main>
 
 <footer class="site-foot">

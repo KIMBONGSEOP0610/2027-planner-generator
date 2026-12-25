@@ -336,6 +336,48 @@
   }
 </style>
 <style id="pageSize">@page{size:210mm 297mm;margin:0}</style>
+<!-- rb-lead CSS · 2027 planner generator email capture (deployed 2026-12-25) -->
+<style id="rb-lead-css">
+  /* rb-lead : 2027 planner generator — free checklist email capture (lead magnet) */
+  .rb-lead{
+    margin:26px 0 10px;padding:26px 28px;border:1px solid var(--line);border-left:4px solid var(--accent);
+    border-radius:16px;background:#fff;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+    gap:22px;align-items:center;
+  }
+  .rb-lead-kicker{
+    font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);
+    font-weight:600;display:block;margin:0 0 6px;
+  }
+  .rb-lead h2{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.2;margin:0 0 8px}
+  .rb-lead-copy p{font-size:13.5px;color:#4d4f48;line-height:1.55;margin:0 0 10px;max-width:52ch}
+  .rb-lead-list{list-style:none;margin:0;padding:0;font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:5px}
+  .rb-lead-list li{display:flex;gap:8px;align-items:baseline}
+  .rb-lead-list li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent-soft);flex:0 0 auto;transform:translateY(-2px)}
+  .rb-lead-form{display:flex;flex-direction:column;gap:7px;min-width:0}
+  .rb-lead-lbl{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .rb-lead-row{display:flex;gap:8px}
+  .rb-lead-row input[type=email]{
+    flex:1 1 auto;min-width:0;font:inherit;font-size:14px;padding:10px 13px;border:1px solid var(--line);
+    border-radius:999px;background:#fff;color:var(--ink);
+  }
+  .rb-lead-row input[type=email]:focus{outline:2px solid var(--accent-soft);outline-offset:1px}
+  .rb-lead-row .btn{flex:0 0 auto;white-space:nowrap}
+  .rb-lead-row .btn[disabled]{opacity:.6;cursor:default}
+  .rb-lead-msg{font-size:12px;line-height:1.5;min-height:1.1em;margin:0;color:var(--muted)}
+  .rb-lead-msg.ok{color:var(--accent);font-weight:600}
+  .rb-lead-msg.err{color:#a23b2a}
+  .rb-lead-priv{font-size:10.5px;color:var(--muted);line-height:1.5;margin:0}
+  .rb-lead-priv a{color:inherit;text-decoration:underline}
+  /* honeypot — bots fill it, humans never see it */
+  .rb-lead-hp{position:absolute !important;left:-9999px !important;width:1px !important;height:1px !important;opacity:0 !important}
+  @media (max-width:760px){
+    .rb-lead{grid-template-columns:1fr;padding:20px 18px;gap:16px}
+    .rb-lead-row{flex-direction:column}
+    .rb-lead-row .btn{width:100%;justify-content:center}
+  }
+  /* the page's own print rule hides .upsell/.ad-slot/...; hide this box on print too */
+  @media print{ .rb-lead{display:none !important} }
+</style>
 </head>
 <body>
 
@@ -494,6 +536,36 @@
       </div>
     </div>
   </section>
+
+  <!-- rb-lead : free 1-page checklist email capture · backend = RosyBloom webtool-leads Apps Script (v7) -->
+  <section class="rb-lead" id="rb-lead" aria-labelledby="rb-lead-h">
+  <div class="rb-lead-copy">
+    <span class="rb-lead-kicker" data-rbl="kicker">Free · 1-page PDF</span>
+    <h2 id="rb-lead-h" data-rbl="h2">The 2027 Planner Setup Checklist</h2>
+    <p data-rbl="p">Twelve steps to set up a 2027 planner that survives February — plus habit ideas — in one printable checklist. We email you the link; the planner generator stays free.</p>
+    <ul class="rb-lead-list">
+      <li data-rbl="li1">1-page PDF, A4 + US Letter</li>
+      <li data-rbl="li2">12 setup steps, monthly &amp; habit review</li>
+      <li data-rbl="li3">No newsletter signup — just the checklist email</li>
+    </ul>
+  </div>
+
+  <form class="rb-lead-form" id="rb-lead-form" method="post" action="#" novalidate>
+    <label class="rb-lead-lbl" for="rb-lead-email" data-rbl="label">Email address</label>
+    <div class="rb-lead-row">
+      <input id="rb-lead-email" name="email" type="email" inputmode="email" autocomplete="email"
+             maxlength="254" required placeholder="you@example.com" data-rbl-ph="ph">
+      <button class="btn accent" type="submit" id="rb-lead-btn" data-rbl="btn">Email me the checklist</button>
+    </div>
+    <!-- honeypot: leave empty; real visitors never see or touch it -->
+    <input class="rb-lead-hp" type="text" name="website" id="rb-lead-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="rb-lead-msg" id="rb-lead-msg" role="status" aria-live="polite"></p>
+    <p class="rb-lead-priv">
+      <span data-rbl="priv">We use your email only to send the checklist. No newsletter signup. Reply to the email to remove your address.</span>
+      <a href="https://rosybloomstudio.com/privacy/" target="_blank" rel="noopener" data-rbl="privLink">Privacy policy</a>
+    </p>
+  </form>
+</section>
 
   <div class="ad-slot" id="adBottom" data-label="Ad slot · footer 970×250"></div>
 
@@ -1254,6 +1326,249 @@
   render();
   bind();
   initAds();
+})();
+</script>
+
+<!-- rb-lead JS · mode apps-script · live endpoint (RosyBloom Studio) -->
+<script id="rb-lead-js">
+(function () {
+  'use strict';
+
+  /* ── CONFIG — 2026-12-25 라이브: 기존 RosyBloom 웹툴 리드 Apps Script(v7) 재사용 (mode: apps-script, 키 0)
+     mode: 'worker' | 'buttondown' | 'apps-script' — 지금은 'apps-script' 하나만 채워져 있다.
+     ※ 어떤 키도 페이지에 넣지 않는다. */
+  var LEAD_CONFIG = {
+    mode: 'apps-script',                             // live 2026-12-25: existing RosyBloom webtool-leads Apps Script (v7)
+    workerEndpoint: '',                              // not used
+    buttondownAction: '',                            // not used
+    buttondownTag: '2027-planner-checklist',
+    appsScriptEndpoint: 'https://script.google.com/macros/s/AKfycbywAGFomKtMAJHTRlhOrzko7GDEWAV7o2YilumT-of-bZOqcucLQx5bUUGMM9WKRJuwGQ/exec',
+    source: '2027-planner-generator',
+    tool: '2027-planner-generator'
+  };
+
+  /* ── 7 languages (the page's #lang select already has: en ko es fr de pt ja) ── */
+  var I18N = {
+    en: {
+      kicker: 'Free · 1-page PDF', h2: 'The 2027 Planner Setup Checklist',
+      p: 'Twelve steps to set up a 2027 planner that survives February — plus habit ideas — in one printable checklist. We email you the link; the planner generator stays free.',
+      li1: '1-page PDF, A4 + US Letter', li2: '12 setup steps, monthly & habit review', li3: 'No newsletter signup — just the checklist email',
+      label: 'Email address', ph: 'you@example.com', btn: 'Email me the checklist', sending: 'Sending…',
+      ok: 'Check your inbox — the checklist link is on its way. (Look in spam/promotions if you don\'t see it within 2 minutes.)',
+      okBd: 'Almost there — confirm your address in the new tab to get the checklist.',
+      errInvalid: 'Please enter a valid email address.', errFail: 'Something went wrong. Please try again in a minute.',
+      priv: 'We use your email only to send the checklist. No newsletter signup. Reply to the email to remove your address.', privLink: 'Privacy policy'
+    },
+    ko: {
+      kicker: '무료 · 1페이지 PDF', h2: '2027 플래너 세팅 체크리스트',
+      p: '2027년 플래너가 2월에도 살아남도록 세팅하는 12단계와 습관 아이디어를 1페이지 체크리스트로 정리했습니다. 이메일로 링크를 보내 드리고, 플래너 생성기는 계속 무료입니다.',
+      li1: '1페이지 PDF · A4 + US Letter', li2: '12단계 세팅 + 월간·습관 리뷰', li3: '뉴스레터 가입 없음 · 체크리스트 메일 한 통만',
+      label: '이메일 주소', ph: 'you@example.com', btn: '체크리스트 받기', sending: '보내는 중…',
+      ok: '받은편지함을 확인해 주세요 — 체크리스트 링크를 보냈습니다. (2분 안에 안 보이면 스팸·프로모션함을 확인해 주세요.)',
+      okBd: '거의 끝났습니다 — 새 탭에서 주소를 확인해 주시면 체크리스트를 보내 드립니다.',
+      errInvalid: '이메일 주소를 다시 확인해 주세요.', errFail: '잠시 문제가 생겼습니다. 1분 뒤 다시 시도해 주세요.',
+      priv: '이메일은 체크리스트 발송에만 사용합니다. 뉴스레터 가입 없음. 삭제를 원하시면 받은 메일에 답장해 주세요.', privLink: '개인정보처리방침'
+    },
+    es: {
+      kicker: 'Gratis · PDF de 1 página', h2: 'La lista de preparación del planificador 2027',
+      p: 'Doce pasos para que tu planificador 2027 siga vivo en febrero, más ideas de hábitos, en una lista imprimible de una página. Te enviamos el enlace por email; el generador sigue siendo gratis.',
+      li1: 'PDF de 1 página, A4 + US Letter', li2: '12 pasos y revisión mensual de hábitos', li3: 'Sin suscripción a boletín — solo el correo de la lista',
+      label: 'Correo electrónico', ph: 'tu@ejemplo.com', btn: 'Recibir la lista', sending: 'Enviando…',
+      ok: 'Revisa tu bandeja de entrada: te enviamos el enlace de la lista. Si no lo ves en 2 minutos, mira en spam o promociones.',
+      okBd: 'Ya casi está — confirma tu dirección en la pestaña nueva para recibir la lista.',
+      errInvalid: 'Introduce un correo válido.', errFail: 'Algo ha fallado. Inténtalo de nuevo en un minuto.',
+      priv: 'Usamos tu correo solo para enviarte la lista. Sin suscripción a boletín. Responde al correo para que borremos tu dirección.', privLink: 'Política de privacidad'
+    },
+    fr: {
+      kicker: 'Gratuit · PDF d\'une page', h2: 'La checklist de préparation de l\'agenda 2027',
+      p: 'Douze étapes pour un agenda 2027 qui tient encore en février, plus des idées d\'habitudes, dans une checklist imprimable d\'une page. Nous vous envoyons le lien par e-mail ; le générateur reste gratuit.',
+      li1: 'PDF d\'une page, A4 + US Letter', li2: '12 étapes et revue mensuelle des habitudes', li3: 'Pas d\'inscription à une newsletter — juste l\'e-mail de la checklist',
+      label: 'Adresse e-mail', ph: 'vous@exemple.fr', btn: 'Recevoir la checklist', sending: 'Envoi…',
+      ok: 'Vérifiez votre boîte de réception : le lien de la checklist arrive. Sans nouvelles d\'ici 2 minutes, regardez dans les spams.',
+      okBd: 'Presque terminé — confirmez votre adresse dans le nouvel onglet pour recevoir la checklist.',
+      errInvalid: 'Veuillez saisir une adresse e-mail valide.', errFail: 'Un problème est survenu. Réessayez dans une minute.',
+      priv: 'Votre e-mail sert uniquement à vous envoyer la checklist. Pas d\'inscription à une newsletter. Répondez à l\'e-mail pour supprimer votre adresse.', privLink: 'Politique de confidentialité'
+    },
+    de: {
+      kicker: 'Kostenlos · 1-Seiten-PDF', h2: 'Die 2027-Planer-Setup-Checkliste',
+      p: 'Zwölf Schritte, damit dein 2027-Planer auch im Februar noch lebt — plus Gewohnheits-Ideen — auf einer druckbaren Checkliste. Wir schicken dir den Link per E-Mail; der Planer-Generator bleibt kostenlos.',
+      li1: '1 Seite PDF, A4 + US Letter', li2: '12 Setup-Schritte, Monats- und Gewohnheits-Review', li3: 'Kein Newsletter-Abo — nur die Checklisten-E-Mail',
+      label: 'E-Mail-Adresse', ph: 'du@beispiel.de', btn: 'Checkliste per E-Mail', sending: 'Wird gesendet…',
+      ok: 'Schau in dein Postfach — der Checklisten-Link ist unterwegs. (Wenn du nach 2 Minuten nichts siehst, prüfe Spam/Werbung.)',
+      okBd: 'Fast fertig — bestätige deine Adresse im neuen Tab, um die Checkliste zu erhalten.',
+      errInvalid: 'Bitte gib eine gültige E-Mail-Adresse ein.', errFail: 'Etwas ist schiefgelaufen. Bitte versuche es in einer Minute erneut.',
+      priv: 'Wir nutzen deine E-Mail nur für die Checkliste. Kein Newsletter-Abo. Antworte auf die E-Mail, um deine Adresse löschen zu lassen.', privLink: 'Datenschutzerklärung'
+    },
+    pt: {
+      kicker: 'Grátis · PDF de 1 página', h2: 'A lista de preparação do planejador 2027',
+      p: 'Doze passos para o seu planejador 2027 continuar vivo em fevereiro — mais ideias de hábitos — em uma lista imprimível de uma página. Enviamos o link por e-mail; o gerador continua grátis.',
+      li1: 'PDF de 1 página, A4 + US Letter', li2: '12 passos e revisão mensal de hábitos', li3: 'Sem inscrição em newsletter — só o e-mail da lista',
+      label: 'E-mail', ph: 'voce@exemplo.com', btn: 'Receber a lista', sending: 'Enviando…',
+      ok: 'Confira sua caixa de entrada — o link da lista está a caminho. (Se não aparecer em 2 minutos, olhe em spam/promoções.)',
+      okBd: 'Quase lá — confirme seu endereço na nova aba para receber a lista.',
+      errInvalid: 'Digite um e-mail válido.', errFail: 'Algo deu errado. Tente de novo em um minuto.',
+      priv: 'Usamos seu e-mail apenas para enviar a lista. Sem inscrição em newsletter. Responda ao e-mail para remover seu endereço.', privLink: 'Política de privacidade'
+    },
+    ja: {
+      kicker: '無料・1ページPDF', h2: '2027年プランナー セットアップ・チェックリスト',
+      p: '2月にも生き残る2027年プランナーのための12ステップと習慣アイデアを、印刷できる1ページのチェックリストにまとめました。リンクをメールでお送りします。ジェネレーターは無料のままです。',
+      li1: '1ページPDF・A4 + US Letter', li2: '12のセットアップ手順 + 月次・習慣レビュー', li3: 'ニュースレター登録なし — チェックリストのメール1通だけ',
+      label: 'メールアドレス', ph: 'you@example.com', btn: 'チェックリストを受け取る', sending: '送信中…',
+      ok: '受信トレイをご確認ください — チェックリストのリンクをお送りしました。（2分以内に届かない場合は迷惑メール・プロモーションをご確認ください。）',
+      okBd: 'あと少しです — 新しいタブでアドレスを確認するとチェックリストが届きます。',
+      errInvalid: '正しいメールアドレスを入力してください。', errFail: '問題が発生しました。1分後にもう一度お試しください。',
+      priv: 'メールはチェックリストの送付にのみ使用します。ニュースレターの登録はありません。削除をご希望の場合はメールに返信してください。', privLink: 'プライバシーポリシー'
+    }
+  };
+
+  var form = document.getElementById('rb-lead-form');
+  if (!form) return;
+  var emailEl = document.getElementById('rb-lead-email');
+  var btn = document.getElementById('rb-lead-btn');
+  var msg = document.getElementById('rb-lead-msg');
+  var hp = document.getElementById('rb-lead-hp');
+  var sending = false;
+  var done = false;
+
+  function currentLang() {
+    var sel = document.getElementById('lang');
+    var v = sel ? sel.value : 'en';
+    return I18N[v] ? v : 'en';
+  }
+
+  function renderTexts() {
+    var d = I18N[currentLang()];
+    var nodes = document.querySelectorAll('#rb-lead [data-rbl]');
+    for (var i = 0; i < nodes.length; i++) {
+      var k = nodes[i].getAttribute('data-rbl');
+      if (d[k] != null) nodes[i].textContent = d[k];
+    }
+    var ph = document.querySelector('#rb-lead [data-rbl-ph]');
+    if (ph && d.ph) ph.setAttribute('placeholder', d.ph);
+    if (!sending && !done) btn.textContent = d.btn;
+    if (!msg.getAttribute('data-state')) msg.textContent = '';
+  }
+
+  function setMsg(state, text) {
+    msg.setAttribute('data-state', state);
+    msg.className = 'rb-lead-msg' + (state ? ' ' + state : '');
+    msg.textContent = text || '';
+  }
+
+  function utm() {
+    var out = {};
+    try {
+      var q = new URLSearchParams(location.search);
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) {
+        var v = q.get(k);
+        if (v) out[k.replace('utm_', '')] = String(v).slice(0, 80);
+      });
+    } catch (e) { /* old browser */ }
+    return out;
+  }
+
+  function finishOk(text) {
+    done = true;
+    sending = false;
+    btn.disabled = true;
+    btn.textContent = I18N[currentLang()].btn;   // label stays readable; box already shows the result
+    setMsg('ok', text);
+  }
+
+  function finishErr(text) {
+    sending = false;
+    btn.disabled = false;
+    btn.textContent = I18N[currentLang()].btn;
+    setMsg('err', text);
+  }
+
+  function submitButtondown(email, d) {
+    var f = document.createElement('form');
+    f.method = 'post';
+    f.action = LEAD_CONFIG.buttondownAction;
+    f.target = '_blank';
+    f.rel = 'noopener';
+    f.style.display = 'none';
+    var fields = { email: email, embed: '1', tag: LEAD_CONFIG.buttondownTag };
+    Object.keys(fields).forEach(function (k) {
+      var i = document.createElement('input');
+      i.type = 'hidden'; i.name = k; i.value = fields[k];
+      f.appendChild(i);
+    });
+    document.body.appendChild(f);
+    f.submit();
+    setTimeout(function () { if (f.parentNode) f.parentNode.removeChild(f); }, 1500);
+    finishOk(d.okBd);
+  }
+
+  function submitWorker(email, d) {
+    fetch(LEAD_CONFIG.workerEndpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: email,
+        lang: currentLang(),
+        source: LEAD_CONFIG.source,
+        page: location.pathname,
+        ref: document.referrer || '',
+        utm: utm(),
+        website: ''
+      })
+    }).then(function (r) { return r.json(); }).then(function (data) {
+      if (!data || !data.ok) throw new Error((data && data.error) || 'failed');
+      finishOk(d.ok);
+    }).catch(function () { finishErr(d.errFail); });
+  }
+
+  function submitAppsScript(email, d) {
+    fetch(LEAD_CONFIG.appsScriptEndpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({
+        tool: LEAD_CONFIG.tool,
+        email: email,
+        lang: currentLang(),
+        url: location.href.split('?')[0],
+        ref: document.referrer || '',
+        ua: navigator.userAgent,
+        source: LEAD_CONFIG.source,
+        utm: utm()
+      })
+    }).then(function (r) { return r.json(); }).then(function (data) {
+      if (!data || !data.ok) throw new Error((data && data.error) || 'failed');
+      finishOk(d.ok);
+    }).catch(function () { finishErr(d.errFail); });
+  }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (sending || done) return;
+    var d = I18N[currentLang()];
+    var email = (emailEl.value || '').trim();
+
+    // bots fill the honeypot: silently pretend success, send nothing
+    if (hp && hp.value) { finishOk(d.ok); return; }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.length > 254) {
+      setMsg('err', d.errInvalid);
+      emailEl.focus();
+      return;
+    }
+
+    sending = true;
+    btn.disabled = true;
+    btn.textContent = d.sending;
+    setMsg('', '');
+
+    if (LEAD_CONFIG.mode === 'buttondown') submitButtondown(email, d);
+    else if (LEAD_CONFIG.mode === 'apps-script') submitAppsScript(email, d);
+    else submitWorker(email, d);
+  });
+
+  // keep the box in the page's current language (the page's own #lang select)
+  var sel = document.getElementById('lang');
+  if (sel) sel.addEventListener('change', renderTexts);
+  renderTexts();
 })();
 </script>
 <!-- Cloudflare Web Analytics -->
